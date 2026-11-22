@@ -1,10 +1,10 @@
-# Radar de Vagas — 17/11/2026
+# Radar de Vagas — 22/11/2026
 
-**165 vagas novas** · 264 na janela de 7 dias · gerado 17/11/2026 16:43  
-Fontes (brutas): Gupy 826 · Indeed 722 · LinkedIn 868  
+**139 vagas novas** · 208 na janela de 7 dias · gerado 22/11/2026 15:23  
+Fontes (brutas): Gupy 604 · Indeed 672 · LinkedIn 868  
 Cidades: Itajaí, Navegantes, Balneário Camboriú, Gaspar, Blumenau, Joinville, Jaraguá do Sul, Brusque · Remoto (Brasil) incluído  
-Por categoria: Agentes de IA 10 · Dados 92 · IA / LLMs 34 · Full Stack / Dev 61 · Sistemas e ERP 39 · DevOps e Automação 28  
-Por local: Itajaí 10 · Balneário Camboriú 5 · Gaspar 1 · Blumenau 17 · Joinville 13 · Jaraguá do Sul 1 · Brusque 2 · Remoto 215
+Por categoria: Agentes de IA 12 · Dados 52 · IA / LLMs 25 · Full Stack / Dev 61 · Sistemas e ERP 29 · DevOps e Automação 29  
+Por local: Itajaí 4 · Balneário Camboriú 1 · Gaspar 2 · Blumenau 28 · Joinville 11 · Remoto 162
 
 > ⚠️ Problemas nesta rodada: **Avaliação por IA** — Gemini: modelo não encontrado — ajuste `avaliacao.gemini.modelo`: models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to s
 
@@ -12,524 +12,465 @@ Por local: Itajaí 10 · Balneário Camboriú 5 · Gaspar 1 · Blumenau 17 · Jo
 
 | Score | Vaga | Empresa | Local | Nível | Categoria | Fonte | Publicada |
 |---:|---|---|---|---|---|---|---|
-| **100** | [Estágio de Dados (Comunicação)](https://br.indeed.com/viewjob?jk=2ac7028135e1bb0a) 🆕 | Radix Engenharia e Software | Remoto | Júnior | Dados | Indeed | 17/11 (hoje) |
-| **100** | [Engenheiro (a)  de IA Júnior](https://br.linkedin.com/jobs/view/engenheiro-a-de-ia-j%C3%BAnior-at-ey-4491402907) 🆕 | EY | Blumenau | Júnior | IA / LLMs | LinkedIn | 17/11 (hoje) |
-| **99** | [Estagiário(a) - Agentes IA](https://br.indeed.com/viewjob?jk=175469113bf06da4) 🆕 | MJV Innovation | Remoto | Júnior | Agentes de IA | Indeed | 13/11 (4d) |
-| **94** | [Assistente de Dados (LAVINIA SOUZA QUEIROZ)](https://cortextech.gupy.io/job/eyJqb2JJZCI6MTI4NDEyMDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Teste | Remoto | Júnior | Dados | Gupy | 13/11 (4d) |
-| **94** | [Pessoa Analista de Dados Júnior](https://br.indeed.com/viewjob?jk=9c1bb09cb97c5dd7) 🆕 | Datum Software | Remoto | Júnior | Dados | Indeed | 13/11 (4d) |
-| **93** | [Software Developer II - Javascript (Serviços)](https://br.linkedin.com/jobs/view/software-developer-ii-javascript-servi%C3%A7os-at-senior-sistemas-4490755744) 🆕 | Senior Sistemas | Blumenau | Júnior | Full Stack / Dev | LinkedIn | 13/11 (4d) |
-| **93** | [Estagio](https://br.indeed.com/viewjob?jk=aa5a761ae2b123ed) 🆕 | Polistamp | Blumenau | Júnior | Dados | Indeed | 16/11 (1d) |
-| **93** | [Desenvolvedor Web Junior – Itajaí/SC](https://br.indeed.com/viewjob?jk=9a5705f5bfb278d9) 🆕 | Conectaa | Itajaí | Júnior | Full Stack / Dev | Indeed | 17/11 (hoje) |
-| **88** | [Vaga Afirmativa para Pessoas com Deficiência (PcD) - Trainee em Desenvolvimento de Software (Java, Python)](https://br.indeed.com/viewjob?jk=8a217625d384e3bd) 🆕 | Exadel | Remoto | Júnior | Full Stack / Dev | Indeed | 11/11 (6d) |
-| **88** | [AI Engineer BizTech - Vendas Parceiros](https://br.indeed.com/viewjob?jk=a438e3541a8e68e3) 🆕 | Conta Azul | Remoto | — | Agentes de IA | Indeed | 12/11 (5d) |
-| **87** | [Desenvolvedor(a) Full Stack Júnior/Pleno](https://br.linkedin.com/jobs/view/desenvolvedor-a-full-stack-j%C3%BAnior-pleno-at-culture-designer-4489757415) 🆕 | Culture Designer | Joinville | Júnior | Full Stack / Dev | LinkedIn | 16/11 (1d) |
-| **86** | [Python Data Science / Mid (Remote)](https://br.indeed.com/viewjob?jk=ab6b8ed2e9e859c6) 🆕 | Compass Uol | Remoto | — | Dados | Indeed | 13/11 (4d) |
-| **86** | [Risk, Data & AI Software Engineer (Remote, US)](https://www.linkedin.com/jobs/view/risk-data-ai-software-engineer-remote-us-at-allstate-4489842163) 🆕 | Allstate | Remoto | — | Dados | LinkedIn | 13/11 (4d) |
-| **85** | [Analista de Dados - GMO](https://br.indeed.com/viewjob?jk=687cd10050440f26) 🆕 | recrutamentoGMO | Itajaí | — | Dados | Indeed | 13/11 (4d) |
-| **85** | [Analista de Dados - GMO](https://br.linkedin.com/jobs/view/analista-de-dados-gmo-at-gmo-facilities-4488966146) 🆕 | GMO Facilities | Itajaí | — | Dados | LinkedIn | 13/11 (4d) |
-| **83** | [Cientista de Dados](https://br.indeed.com/viewjob?jk=516598de59e0df50) 🆕 | MUNDIALE | Remoto | — | Dados | Indeed | 13/11 (4d) |
-| **83** | [Analytics Engineer III (Diretoria de Dados - FP&A)](https://br.indeed.com/viewjob?jk=a91a3a1fa39a895f) 🆕 | Grupo Boticário | Remoto | — | Dados | Indeed | 14/11 (3d) |
-| **82** | [Bolsista em Inteligência de Dados e Automação Financeira](https://br.linkedin.com/jobs/view/bolsista-em-intelig%C3%AAncia-de-dados-e-automa%C3%A7%C3%A3o-financeira-at-schulz-s-a-4489561833) 🆕 | Schulz S.A. | Joinville | — | Dados | LinkedIn | 13/11 (4d) |
-| **82** | [Hering / Analista de Dados III (Itororó/SC)](https://br.indeed.com/viewjob?jk=e01d26ead07cd71a) 🆕 | Hering Store | Blumenau | — | Dados | Indeed | 14/11 (3d) |
-| **79** | [React + TypeScript Developer - Remote Work / REF#309881](https://br.linkedin.com/jobs/view/react-%2B-typescript-developer-remote-work-ref%23309881-at-bairesdev-4491709510) 🆕 | BairesDev | Remoto | Júnior | Full Stack / Dev | LinkedIn | 17/11 (hoje) |
+| **100** | [Desenvolvedor(a) de Software JR/PL - Inteligência Artificial & LLMs / Remoto](https://br.indeed.com/viewjob?jk=9667503bb5c02e00) 🆕 | Objective | Remoto | Júnior | IA / LLMs | Indeed | 18/11 (4d) |
+| **100** | [ANALISTA DE PLANEJAMENTO E DADOS JR - BUSINESS INTELLIGENCE (BI)](https://br.indeed.com/viewjob?jk=7861c03a2f5ed3a4) 🆕 | TUPY | Joinville | Júnior | Dados | Indeed | 19/11 (3d) |
+| **99** | [Junior Forward Deployed AI Engineer - Application Engineering - Remote - USA](https://www.linkedin.com/jobs/view/junior-forward-deployed-ai-engineer-application-engineering-remote-usa-at-fullstack-4493226256) 🆕 | FullStack | Remoto | Júnior | Agentes de IA | LinkedIn | 20/11 (2d) |
+| **95** | [Engenheiro (a) de IA - Pleno](https://br.linkedin.com/jobs/view/engenheiro-a-de-ia-pleno-at-ey-4491459509) 🆕 | EY | Blumenau | Pleno | IA / LLMs | LinkedIn | 18/11 (4d) |
+| **91** | [Analista BI Pl.](https://br.linkedin.com/jobs/view/analista-bi-pl-at-atrio-hot%C3%A9is-4490905542) 🆕 | Atrio Hotéis | Joinville | Pleno | Dados | LinkedIn | 16/11 (6d) |
+| **88** | [Engenheiro de IA Pleno](https://br.indeed.com/viewjob?jk=4b34afd0e801c090) 🆕 | Distrito | Remoto | Pleno | Agentes de IA | Indeed | 19/11 (3d) |
+| **83** | [[1332] Pessoa Desenvolvedora Fullstack Pl (Híbrido - Manaus)](https://br.indeed.com/viewjob?jk=dbb072edea172793) 🆕 | Venturus Centro de Inovação Tecnológica | Remoto | Pleno | Full Stack / Dev | Indeed | 18/11 (4d) |
+| **83** | [Engenheiro de Dados](https://br.indeed.com/viewjob?jk=f14c1b8e7f284753) 🆕 | GRUPO H&W PUBLISHING | Remoto | — | Dados | Indeed | 20/11 (2d) |
+| **81** | [Modelador Python / Machine Learning / T.O Brasil](https://br.indeed.com/viewjob?jk=1ef1fda2a01100f7) 🆕 | To Brasil | Remoto | — | IA / LLMs | Indeed | 18/11 (4d) |
+| **80** | [Analista de Infraestrutura Cloud Júnior - Sta Catarina / Blumenau - Híbrido](https://br.linkedin.com/jobs/view/analista-de-infraestrutura-cloud-j%C3%BAnior-sta-catarina-blumenau-h%C3%ADbrido-at-bionexo-4492503101) 🆕 | Bionexo | Blumenau (híbrido) | Júnior | DevOps e Automação | LinkedIn | 19/11 (3d) |
+| **79** | [Desenvolvedor .NET Pleno](https://br.indeed.com/viewjob?jk=33c3947e000e8fc1) 🆕 | JOYn RH | Blumenau | Pleno | Full Stack / Dev | Indeed | 18/11 (4d) |
+| **79** | [Analista de Desenvolvimento de Software Pleno (Go/Python)](https://br.indeed.com/viewjob?jk=5e58cd32f2667752) 🆕 | Experian | Blumenau (remoto) | Pleno | Full Stack / Dev | Indeed | 19/11 (3d) |
+| **79** | [Analista de Desenvolvimento de Software Pleno (Go/Python)](https://br.indeed.com/viewjob?jk=2597881a736643c9) 🆕 | Serasa | Blumenau | Pleno | Full Stack / Dev | Indeed | 19/11 (3d) |
+| **78** | [Machine Learning Enginner](https://memed.gupy.io/job/eyJqb2JJZCI6MTI5MjE4NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Memed ativo | Remoto | — | IA / LLMs | Gupy | 19/11 (3d) |
+| **77** | [Desenvolvedor(a) Full Stack Pleno](https://br.indeed.com/viewjob?jk=7191fbd2eee7632a) 🆕 | Grupo Primo | Remoto | Pleno | Full Stack / Dev | Indeed | 20/11 (2d) |
+| **76** | [Business Analyst III (Plataforma de Dados) - 12047](https://br.indeed.com/viewjob?jk=d28cbe6b2ce9a1d8) 🆕 | Senior Sistemas | Blumenau | — | Dados | Indeed | 18/11 (4d) |
+| **76** | [AI Engineer Mid-level, Brazil](https://br.indeed.com/viewjob?jk=c24fddf8b51245a4) 🆕 | Ci&T | Remoto | Pleno | Agentes de IA | Indeed | 19/11 (3d) |
+| **74** | [Desenvolvedor .NET PL](https://br.indeed.com/viewjob?jk=9f00526d809b0a1d) 🆕 | Mirante Tecnologia | Remoto | Pleno | Full Stack / Dev | Indeed | 17/11 (5d) |
+| **74** | [Desenvolvedor Fullstack Pleno - DevOps & Infraestrutura](https://br.indeed.com/viewjob?jk=0cfe0feef49fc488) 🆕 | TTMS Technologies | Remoto | Pleno | Full Stack / Dev | Indeed | 17/11 (5d) |
+| **74** | [Data Engineer](https://br.indeed.com/viewjob?jk=4e6bf257c9112acc) 🆕 | Softdesign | Remoto | — | Dados | Indeed | 18/11 (4d) |
 
 ## Tecnologias mais pedidas
 
-Em quantas vagas cada tecnologia aparece, contando uma vez por vaga, sobre as **264** vagas com descrição (de 264 no escopo): 49 na região e 215 remotas.
+Em quantas vagas cada tecnologia aparece, contando uma vez por vaga, sobre as **208** vagas com descrição (de 208 no escopo): 46 na região e 162 remotas.
 
 | # | Tecnologia | Vagas | % | Região | Remoto |
 |---:|---|---:|---:|---:|---:|
-| 1 | **SQL** | 115 | 44% | 23 | 92 |
-| 2 | **Python** | 106 | 40% | 15 | 91 |
-| 3 | **Inglês** | 91 | 34% | 9 | 82 |
-| 4 | **CI/CD** | 80 | 30% | 7 | 73 |
-| 5 | **Git** | 79 | 30% | 15 | 64 |
-| 6 | **AWS** | 70 | 26% | 8 | 62 |
-| 7 | **LLMs** | 65 | 25% | 5 | 60 |
-| 8 | **Azure** | 58 | 22% | 9 | 49 |
-| 9 | **Power BI** | 51 | 19% | 13 | 38 |
-| 10 | **Docker** | 49 | 19% | 10 | 39 |
-| 11 | **Agentes de IA** | 45 | 17% | 2 | 43 |
-| 12 | **Metodologias ágeis** | 45 | 17% | 6 | 39 |
-| 13 | **IA Generativa** | 43 | 16% | 3 | 40 |
-| 14 | **Modelagem de dados** | 41 | 16% | 7 | 34 |
-| 15 | **APIs REST** | 40 | 15% | 8 | 32 |
-| 16 | **Claude (Anthropic)** | 40 | 15% | 4 | 36 |
-| 17 | **Google Cloud** | 40 | 15% | 3 | 37 |
-| 18 | **Kubernetes** | 40 | 15% | 5 | 35 |
-| 19 | **React** | 39 | 15% | 7 | 32 |
-| 20 | **Testes automatizados** | 34 | 13% | 4 | 30 |
-| 21 | **Governança de dados** | 33 | 12% | 2 | 31 |
-| 22 | **PostgreSQL** | 33 | 12% | 8 | 25 |
-| 23 | **RAG** | 32 | 12% | 5 | 27 |
-| 24 | **Databricks** | 31 | 12% | 2 | 29 |
-| 25 | **Segurança da informação** | 30 | 11% | 9 | 21 |
-| 26 | **Code review** | 29 | 11% | 3 | 26 |
-| 27 | **Machine Learning** | 29 | 11% | 2 | 27 |
-| 28 | **Microsserviços** | 29 | 11% | 2 | 27 |
-| 29 | **SAP** | 28 | 11% | 4 | 24 |
-| 30 | **Terraform** | 28 | 11% | 4 | 24 |
+| 1 | **Python** | 92 | 44% | 18 | 74 |
+| 2 | **Inglês** | 89 | 43% | 20 | 69 |
+| 3 | **SQL** | 82 | 39% | 19 | 63 |
+| 4 | **AWS** | 75 | 36% | 13 | 62 |
+| 5 | **CI/CD** | 74 | 36% | 10 | 64 |
+| 6 | **Git** | 72 | 35% | 18 | 54 |
+| 7 | **Docker** | 51 | 24% | 15 | 36 |
+| 8 | **Azure** | 50 | 24% | 12 | 38 |
+| 9 | **LLMs** | 44 | 21% | 6 | 38 |
+| 10 | **Agentes de IA** | 42 | 20% | 4 | 38 |
+| 11 | **APIs REST** | 42 | 20% | 12 | 30 |
+| 12 | **Kubernetes** | 42 | 20% | 10 | 32 |
+| 13 | **Metodologias ágeis** | 35 | 17% | 7 | 28 |
+| 14 | **Claude (Anthropic)** | 34 | 16% | 5 | 29 |
+| 15 | **TypeScript** | 34 | 16% | 3 | 31 |
+| 16 | **Power BI** | 33 | 16% | 10 | 23 |
+| 17 | **React** | 32 | 15% | 6 | 26 |
+| 18 | **Testes automatizados** | 32 | 15% | 11 | 21 |
+| 19 | **Google Cloud** | 31 | 15% | 5 | 26 |
+| 20 | **Microsserviços** | 31 | 15% | 7 | 24 |
+| 21 | **SAP** | 31 | 15% | 9 | 22 |
+| 22 | **Java** | 30 | 14% | 7 | 23 |
+| 23 | **Code review** | 29 | 14% | 8 | 21 |
+| 24 | **JavaScript** | 29 | 14% | 6 | 23 |
+| 25 | **PostgreSQL** | 28 | 14% | 10 | 18 |
+| 26 | **RAG** | 28 | 14% | 5 | 23 |
+| 27 | **Terraform** | 28 | 14% | 5 | 23 |
+| 28 | **C#/.NET** | 24 | 12% | 4 | 20 |
+| 29 | **Node.js** | 23 | 11% | 1 | 22 |
+| 30 | **Governança de dados** | 22 | 11% | 2 | 20 |
 
-<details><summary>Mais 118 tecnologias citadas</summary>
+<details><summary>Mais 115 tecnologias citadas</summary>
 
 | # | Tecnologia | Vagas | % | Região | Remoto |
 |---:|---|---:|---:|---:|---:|
-| 31 | **TypeScript** | 28 | 11% | 2 | 26 |
-| 32 | **Estatística** | 27 | 10% | 6 | 21 |
-| 33 | **Excel** | 27 | 10% | 11 | 16 |
-| 34 | **KPIs** | 27 | 10% | 8 | 19 |
-| 35 | **Pipelines de dados** | 27 | 10% | 1 | 26 |
-| 36 | **Java** | 26 | 10% | 2 | 24 |
-| 37 | **JavaScript** | 25 | 10% | 4 | 21 |
-| 38 | **Scrum** | 25 | 10% | 5 | 20 |
-| 39 | **ERP** | 24 | 9% | 9 | 15 |
-| 40 | **Node.js** | 24 | 9% | 4 | 20 |
-| 41 | **Data Lake** | 23 | 9% | 3 | 20 |
-| 42 | **OpenAI/GPT** | 23 | 9% | 1 | 22 |
-| 43 | **Prompt engineering** | 23 | 9% | 3 | 20 |
-| 44 | **Kafka** | 22 | 8% | 2 | 20 |
-| 45 | **Claude Code** | 21 | 8% | 1 | 20 |
-| 46 | **ETL/ELT** | 20 | 8% | 3 | 17 |
-| 47 | **Kanban** | 20 | 8% | 3 | 17 |
-| 48 | **LangChain** | 20 | 8% | 4 | 16 |
-| 49 | **Airflow** | 19 | 7% | 0 | 19 |
-| 50 | **SQL Server** | 19 | 7% | 6 | 13 |
-| 51 | **GitHub Copilot** | 18 | 7% | 0 | 18 |
-| 52 | **Spark** | 18 | 7% | 1 | 17 |
-| 53 | **Jira** | 17 | 6% | 0 | 17 |
-| 54 | **LGPD** | 17 | 6% | 5 | 12 |
-| 55 | **GitHub Actions** | 16 | 6% | 1 | 15 |
-| 56 | **Linux** | 16 | 6% | 4 | 12 |
-| 57 | **Looker** | 16 | 6% | 1 | 15 |
-| 58 | **MLOps** | 16 | 6% | 2 | 14 |
-| 59 | **Tableau** | 16 | 6% | 2 | 14 |
-| 60 | **Azure DevOps** | 15 | 6% | 0 | 15 |
-| 61 | **Bash/Shell** | 15 | 6% | 3 | 12 |
-| 62 | **BigQuery** | 15 | 6% | 0 | 15 |
-| 63 | **MCP** | 15 | 6% | 2 | 13 |
-| 64 | **Angular** | 14 | 5% | 5 | 9 |
-| 65 | **Banco vetorial** | 14 | 5% | 0 | 14 |
-| 66 | **Embeddings** | 14 | 5% | 1 | 13 |
-| 67 | **NoSQL** | 14 | 5% | 1 | 13 |
-| 68 | **Salesforce** | 14 | 5% | 1 | 13 |
-| 69 | **C#/.NET** | 13 | 5% | 4 | 9 |
-| 70 | **MongoDB** | 13 | 5% | 2 | 11 |
-| 71 | **Cursor** | 12 | 4% | 1 | 11 |
-| 72 | **Data Warehouse** | 12 | 4% | 2 | 10 |
-| 73 | **dbt** | 12 | 4% | 0 | 12 |
-| 74 | **Gemini** | 12 | 4% | 0 | 12 |
-| 75 | **HTML/CSS** | 12 | 4% | 3 | 9 |
-| 76 | **Snowflake** | 12 | 4% | 0 | 12 |
-| 77 | **Design Patterns** | 11 | 4% | 1 | 10 |
-| 78 | **Fine-tuning** | 11 | 4% | 1 | 10 |
-| 79 | **Jenkins** | 11 | 4% | 1 | 10 |
-| 80 | **LangGraph** | 11 | 4% | 3 | 8 |
-| 81 | **MySQL** | 11 | 4% | 1 | 10 |
-| 82 | **CRM** | 10 | 4% | 3 | 7 |
-| 83 | **Espanhol** | 10 | 4% | 1 | 9 |
-| 84 | **Mapeamento de processos** | 10 | 4% | 2 | 8 |
-| 85 | **Clean Code** | 9 | 3% | 0 | 9 |
-| 86 | **Redis** | 9 | 3% | 0 | 9 |
-| 87 | **Spring Boot** | 9 | 3% | 0 | 9 |
-| 88 | **FastAPI** | 8 | 3% | 0 | 8 |
-| 89 | **Pandas** | 8 | 3% | 0 | 8 |
-| 90 | **PyTorch** | 8 | 3% | 0 | 8 |
-| 91 | **scikit-learn** | 8 | 3% | 0 | 8 |
-| 92 | **TensorFlow** | 8 | 3% | 0 | 8 |
-| 93 | **TOTVS/Protheus** | 8 | 3% | 5 | 3 |
-| 94 | **Vue.js** | 8 | 3% | 4 | 4 |
-| 95 | **Function calling** | 7 | 3% | 1 | 6 |
-| 96 | **NLP** | 7 | 3% | 1 | 6 |
-| 97 | **ABAP** | 6 | 2% | 1 | 5 |
-| 98 | **DAX** | 6 | 2% | 3 | 3 |
-| 99 | **GitLab CI** | 6 | 2% | 0 | 6 |
-| 100 | **ITIL** | 6 | 2% | 1 | 5 |
-| 101 | **Jest** | 6 | 2% | 1 | 5 |
-| 102 | **MLflow** | 6 | 2% | 1 | 5 |
-| 103 | **n8n** | 6 | 2% | 2 | 4 |
-| 104 | **PHP** | 6 | 2% | 1 | 5 |
-| 105 | **Power Automate** | 6 | 2% | 2 | 4 |
-| 106 | **Chatbots** | 5 | 2% | 0 | 5 |
-| 107 | **Clean Architecture** | 5 | 2% | 0 | 5 |
-| 108 | **Deep Learning** | 5 | 2% | 1 | 4 |
-| 109 | **Django** | 5 | 2% | 0 | 5 |
-| 110 | **Figma** | 5 | 2% | 0 | 5 |
-| 111 | **Next.js** | 5 | 2% | 1 | 4 |
-| 112 | **Pinecone** | 5 | 2% | 0 | 5 |
-| 113 | **React Native** | 5 | 2% | 0 | 5 |
-| 114 | **SOLID** | 5 | 2% | 0 | 5 |
-| 115 | **Weaviate** | 5 | 2% | 0 | 5 |
-| 116 | **CrewAI** | 4 | 2% | 1 | 3 |
-| 117 | **Cypress** | 4 | 2% | 0 | 4 |
-| 118 | **DDD** | 4 | 2% | 0 | 4 |
-| 119 | **GraphQL** | 4 | 2% | 0 | 4 |
-| 120 | **Hugging Face** | 4 | 2% | 1 | 3 |
-| 121 | **Laravel** | 4 | 2% | 1 | 3 |
-| 122 | **LlamaIndex** | 4 | 2% | 1 | 3 |
-| 123 | **Microsoft Fabric** | 4 | 2% | 0 | 4 |
-| 124 | **NestJS** | 4 | 2% | 0 | 4 |
-| 125 | **RPA** | 4 | 2% | 2 | 2 |
-| 126 | **Flask** | 3 | 1% | 0 | 3 |
-| 127 | **Hibernate/JPA** | 3 | 1% | 0 | 3 |
-| 128 | **Power Apps** | 3 | 1% | 1 | 2 |
-| 129 | **Power Query** | 3 | 1% | 2 | 1 |
-| 130 | **Qdrant** | 3 | 1% | 1 | 2 |
-| 131 | **Qlik** | 3 | 1% | 1 | 2 |
-| 132 | **Tailwind CSS** | 3 | 1% | 2 | 1 |
-| 133 | **Visão computacional** | 3 | 1% | 0 | 3 |
-| 134 | **XGBoost** | 3 | 1% | 0 | 3 |
-| 135 | **FAISS** | 2 | 1% | 0 | 2 |
-| 136 | **Flutter** | 2 | 1% | 0 | 2 |
-| 137 | **Go** | 2 | 1% | 0 | 2 |
-| 138 | **Kotlin** | 2 | 1% | 0 | 2 |
-| 139 | **Lean/Six Sigma** | 2 | 1% | 1 | 1 |
-| 140 | **NumPy** | 2 | 1% | 0 | 2 |
-| 141 | **pgvector** | 2 | 1% | 1 | 1 |
-| 142 | **Prisma** | 2 | 1% | 0 | 2 |
-| 143 | **pytest** | 2 | 1% | 0 | 2 |
-| 144 | **VBA** | 2 | 1% | 1 | 1 |
-| 145 | **Azure Data Factory** | 1 | 0% | 0 | 1 |
-| 146 | **Chroma** | 1 | 0% | 0 | 1 |
-| 147 | **Oracle Database** | 1 | 0% | 0 | 1 |
-| 148 | **Selenium** | 1 | 0% | 0 | 1 |
+| 31 | **Modelagem de dados** | 22 | 11% | 5 | 17 |
+| 32 | **Airflow** | 21 | 10% | 3 | 18 |
+| 33 | **Angular** | 21 | 10% | 6 | 15 |
+| 34 | **SQL Server** | 20 | 10% | 6 | 14 |
+| 35 | **Claude Code** | 19 | 9% | 1 | 18 |
+| 36 | **Prompt engineering** | 19 | 9% | 2 | 17 |
+| 37 | **Databricks** | 18 | 9% | 2 | 16 |
+| 38 | **IA Generativa** | 18 | 9% | 2 | 16 |
+| 39 | **Machine Learning** | 18 | 9% | 2 | 16 |
+| 40 | **OpenAI/GPT** | 18 | 9% | 4 | 14 |
+| 41 | **Jira** | 17 | 8% | 4 | 13 |
+| 42 | **Pipelines de dados** | 17 | 8% | 0 | 17 |
+| 43 | **Segurança da informação** | 17 | 8% | 6 | 11 |
+| 44 | **Bash/Shell** | 16 | 8% | 4 | 12 |
+| 45 | **Scrum** | 16 | 8% | 7 | 9 |
+| 46 | **Data Warehouse** | 15 | 7% | 2 | 13 |
+| 47 | **Excel** | 15 | 7% | 10 | 5 |
+| 48 | **GitHub Actions** | 15 | 7% | 1 | 14 |
+| 49 | **Kanban** | 15 | 7% | 7 | 8 |
+| 50 | **LGPD** | 15 | 7% | 6 | 9 |
+| 51 | **KPIs** | 14 | 7% | 5 | 9 |
+| 52 | **LangChain** | 14 | 7% | 5 | 9 |
+| 53 | **Linux** | 14 | 7% | 4 | 10 |
+| 54 | **dbt** | 13 | 6% | 0 | 13 |
+| 55 | **Estatística** | 13 | 6% | 5 | 8 |
+| 56 | **ETL/ELT** | 13 | 6% | 2 | 11 |
+| 57 | **HTML/CSS** | 13 | 6% | 5 | 8 |
+| 58 | **Kafka** | 13 | 6% | 1 | 12 |
+| 59 | **MCP** | 13 | 6% | 2 | 11 |
+| 60 | **Data Lake** | 12 | 6% | 1 | 11 |
+| 61 | **GitHub Copilot** | 12 | 6% | 1 | 11 |
+| 62 | **MySQL** | 12 | 6% | 1 | 11 |
+| 63 | **Azure DevOps** | 11 | 5% | 2 | 9 |
+| 64 | **Banco vetorial** | 11 | 5% | 1 | 10 |
+| 65 | **Clean Architecture** | 11 | 5% | 6 | 5 |
+| 66 | **Cursor** | 11 | 5% | 0 | 11 |
+| 67 | **Design Patterns** | 11 | 5% | 4 | 7 |
+| 68 | **ERP** | 11 | 5% | 7 | 4 |
+| 69 | **Looker** | 11 | 5% | 0 | 11 |
+| 70 | **Clean Code** | 10 | 5% | 5 | 5 |
+| 71 | **Embeddings** | 10 | 5% | 2 | 8 |
+| 72 | **Espanhol** | 10 | 5% | 3 | 7 |
+| 73 | **Jenkins** | 10 | 5% | 1 | 9 |
+| 74 | **Redis** | 10 | 5% | 5 | 5 |
+| 75 | **Snowflake** | 10 | 5% | 0 | 10 |
+| 76 | **SOLID** | 10 | 5% | 7 | 3 |
+| 77 | **Tableau** | 10 | 5% | 1 | 9 |
+| 78 | **BigQuery** | 9 | 4% | 0 | 9 |
+| 79 | **GraphQL** | 9 | 4% | 0 | 9 |
+| 80 | **MongoDB** | 9 | 4% | 4 | 5 |
+| 81 | **Salesforce** | 9 | 4% | 1 | 8 |
+| 82 | **Gemini** | 8 | 4% | 1 | 7 |
+| 83 | **GitLab CI** | 8 | 4% | 2 | 6 |
+| 84 | **LangGraph** | 8 | 4% | 4 | 4 |
+| 85 | **MLOps** | 8 | 4% | 1 | 7 |
+| 86 | **Spark** | 8 | 4% | 0 | 8 |
+| 87 | **Vue.js** | 8 | 4% | 4 | 4 |
+| 88 | **CRM** | 7 | 3% | 1 | 6 |
+| 89 | **n8n** | 7 | 3% | 2 | 5 |
+| 90 | **Spring Boot** | 7 | 3% | 1 | 6 |
+| 91 | **Function calling** | 6 | 3% | 2 | 4 |
+| 92 | **NoSQL** | 6 | 3% | 1 | 5 |
+| 93 | **Pandas** | 6 | 3% | 1 | 5 |
+| 94 | **PHP** | 6 | 3% | 1 | 5 |
+| 95 | **ABAP** | 5 | 2% | 1 | 4 |
+| 96 | **Cypress** | 5 | 2% | 0 | 5 |
+| 97 | **Fine-tuning** | 5 | 2% | 0 | 5 |
+| 98 | **Jest** | 5 | 2% | 1 | 4 |
+| 99 | **PyTorch** | 5 | 2% | 1 | 4 |
+| 100 | **scikit-learn** | 5 | 2% | 0 | 5 |
+| 101 | **Chatbots** | 4 | 2% | 0 | 4 |
+| 102 | **FastAPI** | 4 | 2% | 3 | 1 |
+| 103 | **Hibernate/JPA** | 4 | 2% | 0 | 4 |
+| 104 | **Kotlin** | 4 | 2% | 2 | 2 |
+| 105 | **pytest** | 4 | 2% | 2 | 2 |
+| 106 | **Tailwind CSS** | 4 | 2% | 1 | 3 |
+| 107 | **TensorFlow** | 4 | 2% | 1 | 3 |
+| 108 | **Zapier** | 4 | 2% | 1 | 3 |
+| 109 | **DAX** | 3 | 1% | 2 | 1 |
+| 110 | **DDD** | 3 | 1% | 0 | 3 |
+| 111 | **Deep Learning** | 3 | 1% | 1 | 2 |
+| 112 | **Go** | 3 | 1% | 2 | 1 |
+| 113 | **Laravel** | 3 | 1% | 1 | 2 |
+| 114 | **Microsoft Fabric** | 3 | 1% | 0 | 3 |
+| 115 | **MLflow** | 3 | 1% | 0 | 3 |
+| 116 | **Next.js** | 3 | 1% | 0 | 3 |
+| 117 | **NLP** | 3 | 1% | 0 | 3 |
+| 118 | **pgvector** | 3 | 1% | 2 | 1 |
+| 119 | **Pinecone** | 3 | 1% | 1 | 2 |
+| 120 | **Qdrant** | 3 | 1% | 2 | 1 |
+| 121 | **Qlik** | 3 | 1% | 2 | 1 |
+| 122 | **Azure Data Factory** | 2 | 1% | 0 | 2 |
+| 123 | **Django** | 2 | 1% | 2 | 0 |
+| 124 | **Figma** | 2 | 1% | 0 | 2 |
+| 125 | **Lean/Six Sigma** | 2 | 1% | 1 | 1 |
+| 126 | **LlamaIndex** | 2 | 1% | 2 | 0 |
+| 127 | **Mapeamento de processos** | 2 | 1% | 0 | 2 |
+| 128 | **NestJS** | 2 | 1% | 0 | 2 |
+| 129 | **NumPy** | 2 | 1% | 0 | 2 |
+| 130 | **Power Automate** | 2 | 1% | 0 | 2 |
+| 131 | **Power Query** | 2 | 1% | 2 | 0 |
+| 132 | **React Native** | 2 | 1% | 0 | 2 |
+| 133 | **Selenium** | 2 | 1% | 0 | 2 |
+| 134 | **TOTVS/Protheus** | 2 | 1% | 1 | 1 |
+| 135 | **VBA** | 2 | 1% | 2 | 0 |
+| 136 | **Visão computacional** | 2 | 1% | 1 | 1 |
+| 137 | **Weaviate** | 2 | 1% | 0 | 2 |
+| 138 | **FAISS** | 1 | 0% | 0 | 1 |
+| 139 | **Flutter** | 1 | 0% | 1 | 0 |
+| 140 | **Hugging Face** | 1 | 0% | 0 | 1 |
+| 141 | **ITIL** | 1 | 0% | 1 | 0 |
+| 142 | **OpenCV** | 1 | 0% | 1 | 0 |
+| 143 | **Power Apps** | 1 | 0% | 0 | 1 |
+| 144 | **RPA** | 1 | 0% | 1 | 0 |
+| 145 | **XGBoost** | 1 | 0% | 0 | 1 |
 
 </details>
 
-## Agentes de IA (10)
+## Agentes de IA (12)
 
-### Na região (1)
-
-| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
-|---:|---|---|---|---|---|---|
-| **61** | [Engenheiro de IA (Senior)](https://br.linkedin.com/jobs/view/engenheiro-de-ia-senior-at-ey-4454136357) | EY | Blumenau | Sênior | LinkedIn | 15/11 (2d) |
-
-### Remoto (9)
+### Na região (2)
 
 | Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
 |---:|---|---|---|---|---|---|
-| **99** | [Estagiário(a) - Agentes IA](https://br.indeed.com/viewjob?jk=175469113bf06da4) 🆕 | MJV Innovation | Remoto | Júnior | Indeed | 13/11 (4d) |
-| **88** | [AI Engineer BizTech - Vendas Parceiros](https://br.indeed.com/viewjob?jk=a438e3541a8e68e3) 🆕 | Conta Azul | Remoto | — | Indeed | 12/11 (5d) |
-| **70** | [Pessoa Engenheira de IA](https://br.indeed.com/viewjob?jk=a6b261af82cca837) 🆕 | MJV Innovation | Remoto | — | Indeed | 13/11 (4d) |
-| **50** | [Senior AI/ML Platform Engineer (AWS & Agentic AI)](https://br.indeed.com/viewjob?jk=13539fd618241907) 🆕 | Zallpy Digital | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **50** | [Engenheiro de IA Sênior](https://br.indeed.com/viewjob?jk=74cb6ff935a69001) 🆕 | Somos BHS | Remoto | Sênior | Indeed | 14/11 (3d) |
-| **41** | [AI Engineer Sênior - REMOTO](https://br.indeed.com/viewjob?jk=abdc55c6ea8ab9d7) 🆕 | Verity | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **35** | [Sr. AI Engineer (Remote US)](https://www.linkedin.com/jobs/view/sr-ai-engineer-remote-us-at-harpercollins-christian-publishing-4491724060) 🆕 | HarperCollins Christian Publishing | Remoto | Sênior | LinkedIn | 17/11 (hoje) |
-| **32** | [Arquiteto de Solução Especialista em SuperApp & Inteligência Aplicada](https://br.indeed.com/viewjob?jk=bf48627f485d870b) 🆕 | Mooven | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **29** | [Tech Lead](https://br.indeed.com/viewjob?jk=0e07dfb98531f19b) 🆕 | Enumerate | Remoto | Sênior | Indeed | 13/11 (4d) |
+| **61** | [Engenheiro De Ia Sênior / Híbrido / Blumenau/Sc Ou São Paulo/Sp](https://br.linkedin.com/jobs/view/engenheiro-de-ia-s%C3%AAnior-h%C3%ADbrido-blumenau-sc-ou-s%C3%A3o-paulo-sp-at-premiersoft-4492707471) 🆕 | Premiersoft | Blumenau (híbrido) | Sênior | LinkedIn | 19/11 (3d) |
+| **61** | [Ai Engineer Sênior / Presencial Em Blumenau/Sc Ou Em São Paulo/Sc](https://br.linkedin.com/jobs/view/ai-engineer-s%C3%AAnior-presencial-em-blumenau-sc-ou-em-s%C3%A3o-paulo-sc-at-premiersoft-4492714317) 🆕 | Premiersoft | Blumenau | Sênior | LinkedIn | 19/11 (3d) |
 
-## Dados (92)
-
-### Na região (15)
+### Remoto (10)
 
 | Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
 |---:|---|---|---|---|---|---|
-| **93** | [Estagio](https://br.indeed.com/viewjob?jk=aa5a761ae2b123ed) 🆕 | Polistamp | Blumenau | Júnior | Indeed | 16/11 (1d) |
-| **85** | [Analista de Dados - GMO](https://br.indeed.com/viewjob?jk=687cd10050440f26) 🆕 | recrutamentoGMO | Itajaí | — | Indeed | 13/11 (4d) |
-| **85** | [Analista de Dados - GMO](https://br.linkedin.com/jobs/view/analista-de-dados-gmo-at-gmo-facilities-4488966146) 🆕 | GMO Facilities | Itajaí | — | LinkedIn | 13/11 (4d) |
-| **82** | [Bolsista em Inteligência de Dados e Automação Financeira](https://br.linkedin.com/jobs/view/bolsista-em-intelig%C3%AAncia-de-dados-e-automa%C3%A7%C3%A3o-financeira-at-schulz-s-a-4489561833) 🆕 | Schulz S.A. | Joinville | — | LinkedIn | 13/11 (4d) |
-| **82** | [Hering / Analista de Dados III (Itororó/SC)](https://br.indeed.com/viewjob?jk=e01d26ead07cd71a) 🆕 | Hering Store | Blumenau | — | Indeed | 14/11 (3d) |
-| **76** | [Bolsista em Controladoria Digital e Business Intelligence](https://br.linkedin.com/jobs/view/bolsista-em-controladoria-digital-e-business-intelligence-at-schulz-s-a-4489577412) 🆕 | Schulz S.A. | Joinville | — | LinkedIn | 13/11 (4d) |
-| **61** | [ANALISTA DE INTELIGÊNCIA DE MERCADO - ESTRATÉGIA COMERCIAL](https://br.indeed.com/viewjob?jk=dd95ac0528983512) 🆕 | TEX COTTON INDUSTRIA DE CONFECCOES LTDA | Blumenau | — | Indeed | 14/11 (3d) |
-| **58** | [Auxiliar Administrativo (Planejamento Digital) - Joinville/SC](https://br.indeed.com/viewjob?jk=005b464b5974b066) 🆕 | Schulze Recuperação de Crédito Ltda | Joinville | — | Indeed | 13/11 (4d) |
-| **41** | [DBA Oracle Sênior](https://br.linkedin.com/jobs/view/dba-oracle-s%C3%AAnior-at-quick-soft-tecnologia-4489829970) 🆕 | Quick Soft Tecnologia | Blumenau | Sênior | LinkedIn | 13/11 (4d) |
-| **100** | [Analista de TI JR. - Com foco em Dados e Plataformas Digitais](https://br.indeed.com/viewjob?jk=29621e183aef1d85) | TUPY | Joinville | Júnior | Indeed | 11/11 (6d) |
-| **100** | [Analista de Dados JR](https://br.indeed.com/viewjob?jk=67016c7aa5097c4b) | multilog s/a | Itajaí | Júnior | Indeed | 12/11 (5d) |
-| **91** | [Analista de BI PL](https://br.linkedin.com/jobs/view/analista-de-bi-pl-at-manchester-investimentos-4488244177) | Manchester Investimentos | Joinville | Pleno | LinkedIn | 11/11 (6d) |
-| **88** | [Analista de Dados I - Recuperação de Crédito](https://br.indeed.com/viewjob?jk=b4814cf7d5dab6f9) | Viacredi | Blumenau | — | Indeed | 11/11 (6d) |
-| **82** | [Analista de Power BI](https://br.indeed.com/viewjob?jk=b5c16f9a195c6b40) | Grupo Breitkopf | Blumenau | — | Indeed | 11/11 (6d) |
-| **81** | [Analista Processos e Projetos Jr](https://br.indeed.com/viewjob?jk=eb36d9ca9103d764) | CISER | Joinville | Júnior | Indeed | 17/11 (hoje) |
+| **99** | [Junior Forward Deployed AI Engineer - Application Engineering - Remote - USA](https://www.linkedin.com/jobs/view/junior-forward-deployed-ai-engineer-application-engineering-remote-usa-at-fullstack-4493226256) 🆕 | FullStack | Remoto | Júnior | LinkedIn | 20/11 (2d) |
+| **88** | [Engenheiro de IA Pleno](https://br.indeed.com/viewjob?jk=4b34afd0e801c090) 🆕 | Distrito | Remoto | Pleno | Indeed | 19/11 (3d) |
+| **76** | [AI Engineer Mid-level, Brazil](https://br.indeed.com/viewjob?jk=c24fddf8b51245a4) 🆕 | Ci&T | Remoto | Pleno | Indeed | 19/11 (3d) |
+| **73** | [System Engineer](https://br.indeed.com/viewjob?jk=ad27bba575c924f9) 🆕 | Ben Fatto | Remoto | — | Indeed | 18/11 (4d) |
+| **73** | [AI Engineer (Agentic Workflows)](https://br.indeed.com/viewjob?jk=61d8388368b8a13d) 🆕 | EPAM Systems | Remoto | — | Indeed | 20/11 (2d) |
+| **47** | [pessoa engenheira de IA sênior](https://br.indeed.com/viewjob?jk=0cc901d9355cbbff) 🆕 | grupo enjoei | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **47** | [Principal Quality Engineer (AI-Assisted & Agentic Testing)](https://br.indeed.com/viewjob?jk=bece6272c3443c99) 🆕 | Modus Create | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **38** | [AI Engineer Senior, Brazil](https://br.indeed.com/viewjob?jk=af8997cab0ad50be) 🆕 | Ci&T | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **41** | [AI Engineer Sênior - REMOTO](https://br.indeed.com/viewjob?jk=abdc55c6ea8ab9d7) | Verity | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **35** | [Sr. AI Engineer (Remote US)](https://www.linkedin.com/jobs/view/sr-ai-engineer-remote-us-at-harpercollins-christian-publishing-4491724060) | HarperCollins Christian Publishing | Remoto | Sênior | LinkedIn | 18/11 (4d) |
 
-### Remoto (77)
+## Dados (52)
+
+### Na região (11)
 
 | Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
 |---:|---|---|---|---|---|---|
-| **100** | [Estágio de Dados (Comunicação)](https://br.indeed.com/viewjob?jk=2ac7028135e1bb0a) 🆕 | Radix Engenharia e Software | Remoto | Júnior | Indeed | 17/11 (hoje) |
-| **94** | [Assistente de Dados (LAVINIA SOUZA QUEIROZ)](https://cortextech.gupy.io/job/eyJqb2JJZCI6MTI4NDEyMDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Teste | Remoto | Júnior | Gupy | 13/11 (4d) |
-| **94** | [Pessoa Analista de Dados Júnior](https://br.indeed.com/viewjob?jk=9c1bb09cb97c5dd7) 🆕 | Datum Software | Remoto | Júnior | Indeed | 13/11 (4d) |
-| **86** | [Python Data Science / Mid (Remote)](https://br.indeed.com/viewjob?jk=ab6b8ed2e9e859c6) 🆕 | Compass Uol | Remoto | — | Indeed | 13/11 (4d) |
-| **86** | [Risk, Data & AI Software Engineer (Remote, US)](https://www.linkedin.com/jobs/view/risk-data-ai-software-engineer-remote-us-at-allstate-4489842163) 🆕 | Allstate | Remoto | — | LinkedIn | 13/11 (4d) |
-| **83** | [Cientista de Dados](https://br.indeed.com/viewjob?jk=516598de59e0df50) 🆕 | MUNDIALE | Remoto | — | Indeed | 13/11 (4d) |
-| **83** | [Analytics Engineer III (Diretoria de Dados - FP&A)](https://br.indeed.com/viewjob?jk=a91a3a1fa39a895f) 🆕 | Grupo Boticário | Remoto | — | Indeed | 14/11 (3d) |
-| **77** | [Analista BI Pleno- Drivers](https://br.indeed.com/viewjob?jk=42c7986bbd1728b5) 🆕 | iFood | Remoto | Pleno | Indeed | 13/11 (4d) |
-| **74** | [Business Analyst / Power BI Developer](https://br.indeed.com/viewjob?jk=5a1e5b31b1645e8e) 🆕 | SIGMA SOFTWARE | Remoto | — | Indeed | 13/11 (4d) |
-| **74** | [ENGENHEIRO DE DADOS PL](https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4OTk5NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Stefanini Group | Remoto | Pleno | Gupy | 17/11 (hoje) |
-| **71** | [Analista de People Analytics - Afirmativa PCD](https://br.indeed.com/viewjob?jk=81cad3292947b20c) 🆕 | Demarco | Remoto | — | Indeed | 12/11 (5d) |
-| **71** | [Analista Pleno BI- Devlog](https://br.indeed.com/viewjob?jk=59dea1e3322bd938) 🆕 | iFood | Remoto | Pleno | Indeed | 16/11 (1d) |
-| **71** | [Analista de Dados Pleno](https://br.indeed.com/viewjob?jk=d5b29b881f9c5d66) 🆕 | CREDIMORAR SERVICOS FINANCEIROS LTDA | Remoto | Pleno | Indeed | 17/11 (hoje) |
-| **68** | [Desenvolvedor DBA SQL - Trabalho Remoto](https://br.indeed.com/viewjob?jk=2646d2a25885651f) 🆕 | BairesDev | Remoto | — | Indeed | 10/11 (7d) |
-| **68** | [Ingeniero Big Data - Integración de Datos y CDC](https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI4ODQwNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Stefanini Latam | Remoto | — | Gupy | 13/11 (4d) |
-| **68** | [Rail BI Advisor](https://br.indeed.com/viewjob?jk=147a0545f6a63f85) 🆕 | Pantheon Inc | Remoto | — | Indeed | 17/11 (hoje) |
-| **65** | [Assessor Técnico/a - Gestor/a do Escritório de Governança de Dados (DGO) - CTI](https://br.indeed.com/viewjob?jk=2d692aeadbf05233) 🆕 | Defensoria Pública do Estado de São Paulo | Remoto | — | Indeed | 16/11 (1d) |
-| **65** | [Datenmanager (m/w/d) Data Governance Office - 261144](https://br.indeed.com/viewjob?jk=9de4c4483675eb9a) 🆕 | Diehl Gruppe | Remoto | — | Indeed | 16/11 (1d) |
-| **45** | [Analista de Dados Sênior](https://bhs.gupy.io/job/eyJqb2JJZCI6MTI4OTIzNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Somos BHS 💚 | Remoto | Sênior | Gupy | 13/11 (4d) |
-| **45** | [Cientista de Dados Sênior (Machine Learning & IA) Senior / Remote](https://br.indeed.com/viewjob?jk=6e1e1ae16dbcce47) 🆕 | Compass Uol | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **45** | [Senior Data Analyst - Remote - Latin America](https://br.linkedin.com/jobs/view/senior-data-analyst-remote-latin-america-at-kake-4488942251) 🆕 | Kake | Remoto | Sênior | LinkedIn | 13/11 (4d) |
-| **45** | [ESPECIALISTA DE ENGENHARIA DE DADOS - REMOTO](https://inmetrics.gupy.io/job/eyJqb2JJZCI6MTI5MDM2OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Vagas Inmetrics | Remoto | Sênior | Gupy | 17/11 (hoje) |
-| **45** | [Engenheiro de Dados GCP Especialista](https://br.indeed.com/viewjob?jk=9c9d57c741fcfe7d) 🆕 | Leega Consultoria | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **42** | [Senior Data Platform Engineer ID92207](https://br.indeed.com/viewjob?jk=d498099d2772b720) 🆕 | AgileEngine | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **39** | [Engenheiro de Dados Sênior (70149)](https://br.indeed.com/viewjob?jk=0a95d9badd331ad2) 🆕 | EVT | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **39** | [Lead Business Intelligence Developer- Remote](https://www.linkedin.com/jobs/view/lead-business-intelligence-developer-remote-at-upmc-4489787831) 🆕 | UPMC | Remoto | Sênior | LinkedIn | 16/11 (1d) |
-| **39** | [Engenheiro de Dados Sênior – Foco em Operações](https://br.indeed.com/viewjob?jk=5f2485e8b5c33585) 🆕 | Extractta | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **36** | [Cientista de Dados SR](https://br.indeed.com/viewjob?jk=bce61a13a4bdf94b) 🆕 | Estadão | Remoto | Sênior | Indeed | 14/11 (3d) |
-| **36** | [ENGENHARIA DE DADOS SÊNIOR/ REMOTO](https://localiza.gupy.io/job/eyJqb2JJZCI6MTI4ODAwMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Localiza&Co | Remoto | Sênior | Gupy | 16/11 (1d) |
-| **36** | [Analytics Engineering Manager, Data Platform & Governance](https://br.indeed.com/viewjob?jk=ebb9955757b9ae91) 🆕 | LawnStarter | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **33** | [Engenheiro de Dados Azure Sênior - Remoto](https://br.indeed.com/viewjob?jk=1179e88563337e3b) 🆕 | Dataside | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **33** | [Business Analytics Sênior - Pagamentos](https://br.indeed.com/viewjob?jk=8b2874956da4bc2e) 🆕 | Caju | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **33** | [Senior Data Engineer](https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI4ODc2MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | VENHA SER #SANGUELARANJA 🧡🚀 | Remoto | Sênior | Gupy | 13/11 (4d) |
-| **33** | [Data Product Manager (Analista Sr)](https://br.indeed.com/viewjob?jk=d35f7ed92eea1628) 🆕 | banco BV | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **30** | [Lead Analytics Engineer, Data Governance & Platform](https://br.indeed.com/viewjob?jk=fe1bd919998ce606) 🆕 | LawnStarter | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **30** | [Profissional Especialista de Engenharia de Dados](https://br.indeed.com/viewjob?jk=5b8ff9d7447b528a) 🆕 | Radix Engenharia e Software | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **27** | [Gerente de Projetos SR - Infraestrutura & Data Center / Remoto](https://br.indeed.com/viewjob?jk=c25ada654ee47039) 🆕 | Objective | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **27** | [Analista de Governança de Dados SR](https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5MDQ4NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Grupo SysMap | Remoto | Sênior | Gupy | 17/11 (hoje) |
-| **27** | [Engenheiro(a) de Dados Sênior](https://br.indeed.com/viewjob?jk=a87d0fc9aaa7f568) 🆕 | ALWAYS ON DIGITAL | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **21** | [ANALISTA PLANEJAMENTO FINANCEIRO SR](https://br.indeed.com/viewjob?jk=dc22b61bfca356c2) 🆕 | Cogna | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **21** | [Especialista de PCP](https://br.indeed.com/viewjob?jk=d5f7341e6b3b7a33) 🆕 | Libbs Farmacêutica Ltda | Remoto | Sênior | Indeed | 14/11 (3d) |
-| **21** | [Product Manager (Reporting Team)](https://br.indeed.com/viewjob?jk=142e61ebcac8e27f) 🆕 | AI Digital | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **15** | [Especialista de CX Intelligence](https://br.indeed.com/viewjob?jk=ae2a271f4a9fba12) 🆕 | GRUPO OLX | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **15** | [Product Manager - Especialista I (Fidelidade)](https://br.indeed.com/viewjob?jk=582bf32eed008115) 🆕 | Grupo Boticário | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **100** | [Analista de Governança de Dados JR](https://br.indeed.com/viewjob?jk=299dc8834a04d15b) | Grupo SysMap | Remoto | Júnior | Indeed | 13/11 (4d) |
-| **94** | [Estagiário em Dados e Auditoria Interna](https://br.indeed.com/viewjob?jk=cb365daad3f03991) | Amarante Hospitalidade | Remoto | Júnior | Indeed | 12/11 (5d) |
-| **91** | [Consultor(a) SAP Analytics Cloud BI/Planning - Júnior/Pleno](https://solveplan.gupy.io/job/eyJqb2JJZCI6MTI4NjM0MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | SolvePlan | Remoto | Júnior | Gupy | 10/11 (7d) |
-| **91** | [ANALISTA DE WEB ANALYTICS JR](https://br.indeed.com/viewjob?jk=d5dc8d14d3f122d2) | Magazine Luiza | Remoto | Júnior | Indeed | 12/11 (5d) |
-| **88** | [Consultor GRC e Governança de Dados Jr](https://br.indeed.com/viewjob?jk=b099b6fcc550dec5) | SOLOR TECNOLOGIA | Remoto | Júnior | Indeed | 11/11 (6d) |
-| **86** | [CIENTISTA DE DADOS IV](https://br.indeed.com/viewjob?jk=4d683ee1fe957d3a) | Grupo SBF | Remoto | — | Indeed | 12/11 (5d) |
-| **85** | [ANALISTA CONTABIL JR - MASTER DATA](https://br.indeed.com/viewjob?jk=d5d2369d27391988) | Arteris Administrativo | Remoto | Júnior | Indeed | 12/11 (5d) |
-| **83** | [CAS / Analista de Dados, Automação e Inteligência Artificial (IA) / Risco de Crédito](https://br.indeed.com/viewjob?jk=015d83b23d2295a0) | Sicredi | Remoto | — | Indeed | 11/11 (6d) |
-| **83** | [Data Scientist](https://ioasys.gupy.io/job/eyJqb2JJZCI6MTI4Nzg1MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | ioasys | Remoto | — | Gupy | 12/11 (5d) |
-| **80** | [Hitss / Analista de Dados PL](https://br.indeed.com/viewjob?jk=ab57a18585f879c8) | HITSS | Remoto | Pleno | Indeed | 12/11 (5d) |
-| **77** | [Profissional Engenheiro de Dados Pleno](https://br.indeed.com/viewjob?jk=0d6b32ce540e36e4) | Radix Engenharia e Software | Remoto | Pleno | Indeed | 16/11 (1d) |
-| **74** | [Analista Pleno em Power BI e Power Apps](https://br.indeed.com/viewjob?jk=328da2bee1ae9576) | Nestlé | Remoto | Pleno | Indeed | 12/11 (5d) |
-| **71** | [Talent Data Analytics - Trabalho Remoto](https://br.indeed.com/viewjob?jk=b1392dbbc8a3f5e1) | BairesDev | Remoto | — | Indeed | 10/11 (7d) |
-| **71** | [Python Developer & Data Engineer - Remote Work](https://br.indeed.com/viewjob?jk=c345f42e29962500) | BairesDev | Remoto | — | Indeed | 10/11 (7d) |
-| **68** | [ADMINISTRADOR DE DADOS](https://certsys.gupy.io/job/eyJqb2JJZCI6MTI3OTQyMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Certsys | Remoto | — | Gupy | 11/11 (6d) |
-| **68** | [ANALISTA DADOS](https://br.indeed.com/viewjob?jk=cef2c646297d1752) | Bernoulli Educação | Remoto | — | Indeed | 11/11 (6d) |
-| **65** | [ENGENHEIRO DADOS](https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4NzE4NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Stefanini Group | Remoto | — | Gupy | 11/11 (6d) |
-| **65** | [Hitss / Engenheiro de Dados Multicloud](https://br.indeed.com/viewjob?jk=2b8fe5c80d1bccde) | HITSS | Remoto | — | Indeed | 12/11 (5d) |
-| **56** | [Product Ops Engineer](https://br.indeed.com/viewjob?jk=64d3d9e1533c778a) | Conta Azul | Remoto | — | Indeed | 10/11 (7d) |
-| **51** | [CIENTISTA DADOS SR](https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4MzcyODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Stefanini Group | Remoto | Sênior | Gupy | 16/11 (1d) |
-| **48** | [Cientista de Dados Sênior - Remoto](https://br.indeed.com/viewjob?jk=ba0874c49e9e425d) | Dataside | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **48** | [Senior Data Scientist - IntelliScript (Remote)](https://www.linkedin.com/jobs/view/senior-data-scientist-intelliscript-remote-at-milliman-intelliscript-4473183778) | Milliman IntelliScript | Remoto | Sênior | LinkedIn | 14/11 (3d) |
-| **45** | [Engenheiro de Dados GCP Sênior - Remoto](https://br.indeed.com/viewjob?jk=d4f7d3ac0c30f0b2) | Dataside | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **42** | [Data Analysis Team Lead](https://br.indeed.com/viewjob?jk=e302b63079a831fc) | Viseven | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **39** | [Analista BI Sr/Especialista (4831)](https://keepsimple.gupy.io/job/eyJqb2JJZCI6MTI4Njc5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Keep Simple | Remoto | Sênior | Gupy | 10/11 (7d) |
-| **39** | [Analista de Dados SR](https://br.indeed.com/viewjob?jk=dd93509cb61b46a5) | Grupo SysMap | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **39** | [Manager, Data Architect (Remote)](https://www.linkedin.com/jobs/view/manager-data-architect-remote-at-rtx-4446740475) | RTX | Remoto | Sênior | LinkedIn | 15/11 (2d) |
-| **36** | [Líder de Análise de Dados - Trabalho Remoto](https://br.indeed.com/viewjob?jk=6406bdbc0ed0372c) | BairesDev | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **36** | [ANALISTA DE WEB ANALYTICS SR](https://br.indeed.com/viewjob?jk=65e5021ce769b0b4) | Magazine Luiza | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **36** | [Analista de Segurança da Informação Sênior - Proteção de Dados e Identidade](https://br.indeed.com/viewjob?jk=1f0bd1827c59ffa0) | CashMe | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **36** | [GIS Data Administrator (Oracle) / SR (Remote)](https://br.indeed.com/viewjob?jk=e3f9492ca1798a80) | Compass Uol | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **30** | [Administrador de Dados SR](https://br.indeed.com/viewjob?jk=3c82ea0e9ab87c1c) | Join / Creative Tech | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **24** | [Analista Senior de Estratégia - Pós Vendas](https://br.indeed.com/viewjob?jk=755b060a0a2a761e) | Conta Azul | Remoto | Sênior | Indeed | 11/11 (6d) |
+| **100** | [ANALISTA DE PLANEJAMENTO E DADOS JR - BUSINESS INTELLIGENCE (BI)](https://br.indeed.com/viewjob?jk=7861c03a2f5ed3a4) 🆕 | TUPY | Joinville | Júnior | Indeed | 19/11 (3d) |
+| **91** | [Analista BI Pl.](https://br.linkedin.com/jobs/view/analista-bi-pl-at-atrio-hot%C3%A9is-4490905542) 🆕 | Atrio Hotéis | Joinville | Pleno | LinkedIn | 16/11 (6d) |
+| **76** | [Business Analyst III (Plataforma de Dados) - 12047](https://br.indeed.com/viewjob?jk=d28cbe6b2ce9a1d8) 🆕 | Senior Sistemas | Blumenau | — | Indeed | 18/11 (4d) |
+| **67** | [Analista de Pricing Pleno - Consumo](https://br.indeed.com/viewjob?jk=ceeabaa8966019cc) 🆕 | buschle e lepper | Joinville | Pleno | Indeed | 19/11 (3d) |
+| **67** | [Analista de Crédito II -Foco em Precificação de Crédito PF e PJ](https://br.indeed.com/viewjob?jk=570c23a8d70065d6) 🆕 | Central Ailos | Blumenau | — | Indeed | 19/11 (3d) |
+| **67** | [Analista Pleno de Planejamento de Materiais](https://br.indeed.com/viewjob?jk=acbbf7a64c7d900b) 🆕 | Whirlpool Corporation | Joinville | Pleno | Indeed | 20/11 (2d) |
+| **41** | [DBA Oracle Sênior - SC](https://br.linkedin.com/jobs/view/dba-oracle-s%C3%AAnior-sc-at-quick-soft-tecnologia-4491662851) 🆕 | Quick Soft Tecnologia | Blumenau | Sênior | LinkedIn | 20/11 (2d) |
+| **93** | [Estagio](https://br.indeed.com/viewjob?jk=aa5a761ae2b123ed) | Polistamp | Blumenau | Júnior | Indeed | 16/11 (6d) |
+| **88** | [Analista de BI](https://br.linkedin.com/jobs/view/analista-de-bi-at-par-rh%C2%AE%EF%B8%8F-4492927436) | Par RH®️ | Joinville | — | LinkedIn | 20/11 (2d) |
+| **79** | [Analista de Cadastro Pleno (Master Data)](https://br.linkedin.com/jobs/view/analista-de-cadastro-pleno-master-data-at-bunge-4468342295) | Bunge | Gaspar | Pleno | LinkedIn | 20/11 (2d) |
+| **47** | [Hering / Gerente de Dados (Blumenau/SC)](https://br.linkedin.com/jobs/view/hering-gerente-de-dados-blumenau-sc-at-cia-hering-4484287046) | Cia. Hering | Blumenau | Sênior | LinkedIn | 18/11 (4d) |
 
-## IA / LLMs (34)
-
-### Na região (5)
+### Remoto (41)
 
 | Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
 |---:|---|---|---|---|---|---|
-| **100** | [Engenheiro (a)  de IA Júnior](https://br.linkedin.com/jobs/view/engenheiro-a-de-ia-j%C3%BAnior-at-ey-4491402907) 🆕 | EY | Blumenau | Júnior | LinkedIn | 17/11 (hoje) |
-| **68** | [Professor(a) Inteligência Artificial e Aprendizado de Máquina / UniSociesc - Anita Garibaldi](https://br.indeed.com/viewjob?jk=4dc12cf57f214275) 🆕 | ANIMA EDUCAÇÃO | Joinville | — | Indeed | 13/11 (4d) |
-| **68** | [Criador(a) de conteúdo digital e páginas com IA](https://br.indeed.com/viewjob?jk=783583f674b856a0) 🆕 | Rainbow Solucoes Inteligentes | Brusque | — | Indeed | 15/11 (2d) |
-| **95** | [Analista de Automação e Inteligência Artificial](https://br.indeed.com/viewjob?jk=73b162eedb1cafff) | WeScale SAS | Balneário Camboriú | — | Indeed | 12/11 (5d) |
-| **65** | [Programação, suporte de informática e manutenção](https://br.indeed.com/viewjob?jk=b54f2d3388ab2a04) | Alpha Comex Brasil LTDA | Balneário Camboriú | — | Indeed | 11/11 (6d) |
+| **83** | [Engenheiro de Dados](https://br.indeed.com/viewjob?jk=f14c1b8e7f284753) 🆕 | GRUPO H&W PUBLISHING | Remoto | — | Indeed | 20/11 (2d) |
+| **74** | [Data Engineer](https://br.indeed.com/viewjob?jk=4e6bf257c9112acc) 🆕 | Softdesign | Remoto | — | Indeed | 18/11 (4d) |
+| **74** | [Engenheiro(a) de dados (100% remoto)](https://br.indeed.com/viewjob?jk=b141fd23e3b95429) 🆕 | Cargill | Remoto | — | Indeed | 20/11 (2d) |
+| **71** | [Data Engineer ID99990](https://br.indeed.com/viewjob?jk=b6ed25635601a506) 🆕 | AgileEngine | Remoto | — | Indeed | 18/11 (4d) |
+| **68** | [Data Strategy Coordinator](https://br.indeed.com/viewjob?jk=dea0928bb0c36688) 🆕 | Blip | Remoto | — | Indeed | 18/11 (4d) |
+| **68** | [Analista de CRO](https://br.indeed.com/viewjob?jk=6361961291d08b02) 🆕 | Compass Uol | Remoto | — | Indeed | 19/11 (3d) |
+| **50** | [Analista de Conteudo](https://br.indeed.com/viewjob?jk=b93213e664f8f35b) 🆕 | RANKMYAPP | Remoto | — | Indeed | 18/11 (4d) |
+| **48** | [Senior Software Development Engineer in Test, Data & AI Platforms](https://br.indeed.com/viewjob?jk=34870f0ce4dcdbb7) 🆕 | Motorola Solutions | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **48** | [CIENTISTA DE DADOS SR](https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5MjMxMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Stefanini Group | Remoto | Sênior | Gupy | 19/11 (3d) |
+| **45** | [pessoa engenheira de dados sênior](https://br.indeed.com/viewjob?jk=3f480a2f19953cd1) 🆕 | grupo enjoei | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **45** | [Sr Data Analyst - Driving Empire](https://br.indeed.com/viewjob?jk=fad9e0af1e06f8c6) 🆕 | Voldex Games | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **42** | [Cientista de Dados Sr](https://br.indeed.com/viewjob?jk=aa1507997b07ae53) 🆕 | Nestlé | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **42** | [Arquiteto(a) de Dados - Consultor(a)](https://br.indeed.com/viewjob?jk=f5682e21ab7b2468) 🆕 | Vivo (Telefônica Brasil) | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **42** | [Melhor Envio I Engenheiro de Dados Sênior I Remoto](https://br.indeed.com/viewjob?jk=817bfc0415227fcb) 🆕 | LWSA | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **42** | [ANALISTA DE DADOS SÊNIOR](https://br.indeed.com/viewjob?jk=7ead7b25ba2c3b59) 🆕 | Lojas Torra | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **39** | [Engenheiro de Dados Sr.](https://br.indeed.com/viewjob?jk=087d72e662e3c08a) 🆕 | PagBank | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **39** | [Business Strategy Specialist / Analytics](https://br.indeed.com/viewjob?jk=fd521a42ed1fe80d) 🆕 | Skeelo | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **36** | [Líder de Projetos Pleno - Dados](https://br.indeed.com/viewjob?jk=6e308d6a493f0682) 🆕 | Dot Digital Group | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **33** | [Analista de Dados e Business Inteligence Sênior/ Remoto](https://br.indeed.com/viewjob?jk=ac5c93073fbad56d) 🆕 | Solutis Tecnologias | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **33** | [ESPECIALISTA EM DADOS (Certificados Elastic) - RHA4687](https://br.indeed.com/viewjob?jk=d66994bc53cd058c) 🆕 | Spread Tecnologia | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **30** | [Pessoa PO de Dados Sênior](https://br.indeed.com/viewjob?jk=57599d8d961b1518) 🆕 | Datum Software | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **30** | [Cientista de Dados Especialista - Prevenção à Fraude](https://br.indeed.com/viewjob?jk=9abebb945c37a9d2) 🆕 | Grupo SysMap | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **21** | [Especialista de Estratégia](https://br.indeed.com/viewjob?jk=dde5236802a9f858) 🆕 | Conta Azul | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **100** | [Estágio de Dados (Comunicação)](https://br.indeed.com/viewjob?jk=2ac7028135e1bb0a) | Radix Engenharia e Software | Remoto | Júnior | Indeed | 17/11 (5d) |
+| **74** | [ENGENHEIRO DE DADOS PL](https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4OTk5NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Stefanini Group | Remoto | Pleno | Gupy | 17/11 (5d) |
+| **71** | [Analista Pleno BI- Devlog](https://br.indeed.com/viewjob?jk=59dea1e3322bd938) | iFood | Remoto | Pleno | Indeed | 16/11 (6d) |
+| **71** | [Analista de Dados Pleno](https://br.indeed.com/viewjob?jk=d5b29b881f9c5d66) | CREDIMORAR SERVICOS FINANCEIROS LTDA | Remoto | Pleno | Indeed | 17/11 (5d) |
+| **68** | [Rail BI Advisor](https://br.indeed.com/viewjob?jk=147a0545f6a63f85) | Pantheon Inc | Remoto | — | Indeed | 17/11 (5d) |
+| **65** | [Assessor Técnico/a - Gestor/a do Escritório de Governança de Dados (DGO) - CTI](https://br.indeed.com/viewjob?jk=2d692aeadbf05233) | Defensoria Pública do Estado de São Paulo | Remoto | — | Indeed | 16/11 (6d) |
+| **65** | [Datenmanager (m/w/d) Data Governance Office - 261144](https://br.indeed.com/viewjob?jk=9de4c4483675eb9a) | Diehl Gruppe | Remoto | — | Indeed | 16/11 (6d) |
+| **51** | [CIENTISTA DADOS SR](https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4MzcyODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Stefanini Group | Remoto | Sênior | Gupy | 16/11 (6d) |
+| **45** | [Engenheiro de Dados GCP Especialista](https://leega.gupy.io/job/eyJqb2JJZCI6MTI4ODg0NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Leega Consultoria | Remoto | Sênior | Gupy | 16/11 (6d) |
+| **45** | [Especialista de Engenharia de Dados - Remoto](https://inmetrics.gupy.io/job/eyJqb2JJZCI6MTI5MDM2OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Vagas Inmetrics | Remoto | Sênior | Gupy | 17/11 (5d) |
+| **36** | [ENGENHARIA DE DADOS SÊNIOR/ REMOTO](https://localiza.gupy.io/job/eyJqb2JJZCI6MTI4ODAwMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Localiza&Co | Remoto | Sênior | Gupy | 16/11 (6d) |
+| **36** | [Analytics Engineering Manager, Data Platform & Governance](https://br.indeed.com/viewjob?jk=ebb9955757b9ae91) | LawnStarter | Remoto | Sênior | Indeed | 16/11 (6d) |
+| **30** | [Lead Analytics Engineer, Data Governance & Platform](https://br.indeed.com/viewjob?jk=fe1bd919998ce606) | LawnStarter | Remoto | Sênior | Indeed | 16/11 (6d) |
+| **27** | [Gerente de Projetos SR - Infraestrutura & Data Center / Remoto](https://br.indeed.com/viewjob?jk=c25ada654ee47039) | Objective | Remoto | Sênior | Indeed | 16/11 (6d) |
+| **27** | [Analista de Governança de Dados SR](https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5MDQ4NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Grupo SysMap | Remoto | Sênior | Gupy | 17/11 (5d) |
+| **27** | [Engenheiro(a) de Dados Sênior](https://br.indeed.com/viewjob?jk=a87d0fc9aaa7f568) | ALWAYS ON DIGITAL | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **21** | [Product Manager (Reporting Team)](https://br.indeed.com/viewjob?jk=142e61ebcac8e27f) | AI Digital | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **15** | [Product Manager - Especialista I (Fidelidade)](https://br.indeed.com/viewjob?jk=582bf32eed008115) | Grupo Boticário | Remoto | Sênior | Indeed | 16/11 (6d) |
 
-### Remoto (29)
+## IA / LLMs (25)
 
-| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
-|---:|---|---|---|---|---|---|
-| **66** | [Engenheiro de Machine Learning - Remoto](https://inmetrics.gupy.io/job/eyJqb2JJZCI6MTI5MDAzODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Vagas Inmetrics | Remoto | — | Gupy | 16/11 (1d) |
-| **66** | [Director AI Native Product Builder / New Ventures](https://br.indeed.com/viewjob?jk=0e52374a97ea92bf) 🆕 | Wellhub | Remoto | — | Indeed | 16/11 (1d) |
-| **66** | [[1331] Pesquisador de IA (Híbrido - Manaus)](https://br.indeed.com/viewjob?jk=36c2115dc0ba0294) 🆕 | Venturus Centro de Inovação Tecnológica | Remoto | — | Indeed | 17/11 (hoje) |
-| **66** | [Product Owner, AI Pod](https://br.indeed.com/viewjob?jk=2586b38b18e73a19) 🆕 | Enumerate | Remoto | — | Indeed | 17/11 (hoje) |
-| **48** | [Pessoa Analista de Remuneração Pl (Remoto) - 2157](https://br.indeed.com/viewjob?jk=7d26df95235c5cd7) 🆕 | SOFTPLAN | Remoto | Pleno | Indeed | 11/11 (6d) |
-| **46** | [Senior Machine Learning Engineer Python & SQL](https://br.indeed.com/viewjob?jk=c9fc5e891a842791) 🆕 | Helpware | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **43** | [AI /ML Developer / SR (Remote)](https://br.indeed.com/viewjob?jk=b124e22f658d60be) 🆕 | Compass Uol | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **42** | [Consultor Sistemas](https://br.indeed.com/viewjob?jk=bb571336f5900147) 🆕 | Vivo (Telefônica Brasil) | Remoto | — | Indeed | 12/11 (5d) |
-| **37** | [Desenvolvedor(a) Node.js Sênior / IA Generativa (GenAI) / Remoto / CLT](https://br.indeed.com/viewjob?jk=b8015580a20583a0) 🆕 | Vonbz | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **34** | [Back-end Sênior (Python / IA)](https://br.indeed.com/viewjob?jk=54c30005899d595f) 🆕 | Culttivo | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **31** | [Engineering Manager, ChatBots and AI](https://br.indeed.com/viewjob?jk=ce359d08f8efc6ae) 🆕 | Workato | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **28** | [Hitss / Arquiteto de Soluções de IA Generativa](https://br.indeed.com/viewjob?jk=8c7f3bc7f56cf7a8) 🆕 | HITSS | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **13** | [[Contractor] Designer de Produto Sênior](https://br.indeed.com/viewjob?jk=2329733b5af9a085) 🆕 | Cheesecake Labs | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **13** | [Tech Lead, IoT Device-to-Cloud Platform](https://br.indeed.com/viewjob?jk=f695f6c419b6307e) 🆕 | Svitla Systems | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **10** | [Analista de Soluções de Assistência Sr.](https://br.indeed.com/viewjob?jk=440b48ade10181bd) 🆕 | MadeiraMadeira | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **87** | [Engenheiro(a) de IA - Pleno](https://br.indeed.com/viewjob?jk=8280d371416c6a1d) | Rethink Recruitment Solutions Ltd | Remoto | Pleno | Indeed | 11/11 (6d) |
-| **71** | [Estágio de Performance e Processos](https://br.indeed.com/viewjob?jk=43494144f18cb400) | Equanimus | Remoto | Júnior | Indeed | 10/11 (7d) |
-| **69** | [Machine Learning Engineer - AWS](https://br.indeed.com/viewjob?jk=06fa73b82d541b33) | _coderio | Remoto | — | Indeed | 12/11 (5d) |
-| **49** | [Engenheiro(a) de IA - Sênior](https://br.indeed.com/viewjob?jk=ad570eab27d54389) | Rethink Recruitment Solutions Ltd | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **49** | [Senior Software Engineer - AI Engineering (Remote)](https://www.linkedin.com/jobs/view/senior-software-engineer-ai-engineering-remote-at-the-home-depot-4486785547) | The Home Depot | Remoto | Sênior | LinkedIn | 11/11 (6d) |
-| **46** | [Tech Lead AI First](https://br.indeed.com/viewjob?jk=d389840a729fdc96) | NTconsult | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **43** | [Desenvolvimento Python Com Foco Em IA Sênior](https://br.indeed.com/viewjob?jk=0bbb015d1f1f237b) | NTconsult | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **43** | [ARQUITETO DE SOFTWARE - INTELIGÊNCIA ARTIFICIAL](https://br.indeed.com/viewjob?jk=c14a5a247f2f921e) | Dot Digital Group | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **37** | [[Tech] Engenharia de Software Backend Sênior - Go / Inteligência Artificial (Remoto)](https://br.indeed.com/viewjob?jk=f1d606ff28078ff8) | TOTVS | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **37** | [Staff Software Engineer (AI-Native Platform) - Remote](https://www.linkedin.com/jobs/view/staff-software-engineer-ai-native-platform-remote-at-first-american-4471642128) | First American | Remoto | Sênior | LinkedIn | 11/11 (6d) |
-| **37** | [Lead AI Software Engineer (Remote)](https://www.linkedin.com/jobs/view/lead-ai-software-engineer-remote-at-inspira-financial-4482124791) | Inspira Financial | Remoto | Sênior | LinkedIn | 12/11 (5d) |
-| **37** | [Senior AI/ML Engineer - Remote](https://www.linkedin.com/jobs/view/senior-ai-ml-engineer-remote-at-optum-4490081970) | Optum | Remoto | Sênior | LinkedIn | 12/11 (5d) |
-| **34** | [AI Product Manager - Gen AI / Produtos Core](https://br.indeed.com/viewjob?jk=22eeedf00384fed2) | ASAAS | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **31** | [Desenvolvedor Python Sênior (Foco em IA)](https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI4NzUxNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | VENHA SER #SANGUELARANJA 🧡🚀 | Remoto | Sênior | Gupy | 12/11 (5d) |
-
-## Full Stack / Dev (61)
-
-### Na região (9)
-
-| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
-|---:|---|---|---|---|---|---|
-| **93** | [Software Developer II - Javascript (Serviços)](https://br.linkedin.com/jobs/view/software-developer-ii-javascript-servi%C3%A7os-at-senior-sistemas-4490755744) 🆕 | Senior Sistemas | Blumenau | Júnior | LinkedIn | 13/11 (4d) |
-| **93** | [Desenvolvedor Web Junior – Itajaí/SC](https://br.indeed.com/viewjob?jk=9a5705f5bfb278d9) 🆕 | Conectaa | Itajaí | Júnior | Indeed | 17/11 (hoje) |
-| **87** | [Desenvolvedor(a) Full Stack Júnior/Pleno](https://br.linkedin.com/jobs/view/desenvolvedor-a-full-stack-j%C3%BAnior-pleno-at-culture-designer-4489757415) 🆕 | Culture Designer | Joinville | Júnior | LinkedIn | 16/11 (1d) |
-| **73** | [Analista de TI - Desenvolvedor Full-Stack](https://br.indeed.com/viewjob?jk=02bcf578b703f091) 🆕 | D1 Fitness | Itajaí | — | Indeed | 16/11 (1d) |
-| **64** | [Desenvolvedor - Home office](https://br.linkedin.com/jobs/view/desenvolvedor-home-office-at-transposeg-cooperativa-de-prote%C3%A7%C3%A3o-veicular-4491037030) 🆕 | Transposeg Cooperativa de Proteção Veicular | Itajaí (remoto) | — | LinkedIn | 14/11 (3d) |
-| **41** | [Software Developer III (Senior Flow) - 12065](https://br.indeed.com/viewjob?jk=f1ac9f22bba84c13) 🆕 | Senior Sistemas | Blumenau | Sênior | Indeed | 16/11 (1d) |
-| **73** | [Databricks + Python Engineer - Remote Work](https://br.indeed.com/viewjob?jk=f9c1309bde503947) | BairesDev | Joinville (remoto) | — | Indeed | 10/11 (7d) |
-| **41** | [DESENVOLVEDOR(A) FULL STACK SENIOR](https://br.linkedin.com/jobs/view/desenvolvedor-a-full-stack-senior-at-agricopel-4488263445) | Agricopel | Jaraguá do Sul | Sênior | LinkedIn | 11/11 (6d) |
-| **38** | [Desenvolvedor(a) Especialista TOTVS Protheus](https://grupotrust.gupy.io/job/eyJqb2JJZCI6MTI4Nzg1NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Trust Group | Itajaí (presencial) | Sênior | Gupy | 12/11 (5d) |
-
-### Remoto (52)
+### Na região (4)
 
 | Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
 |---:|---|---|---|---|---|---|
-| **88** | [Vaga Afirmativa para Pessoas com Deficiência (PcD) - Trainee em Desenvolvimento de Software (Java, Python)](https://br.indeed.com/viewjob?jk=8a217625d384e3bd) 🆕 | Exadel | Remoto | Júnior | Indeed | 11/11 (6d) |
-| **79** | [React + TypeScript Developer - Remote Work / REF#309881](https://br.linkedin.com/jobs/view/react-%2B-typescript-developer-remote-work-ref%23309881-at-bairesdev-4491709510) 🆕 | BairesDev | Remoto | Júnior | LinkedIn | 17/11 (hoje) |
-| **77** | [Desenvolvedor FullStack](https://br.indeed.com/viewjob?jk=0a97ae6e9f92bc41) 🆕 | CRP Tech | Remoto | — | Indeed | 16/11 (1d) |
-| **77** | [Desenvolvedor FullStack PL](https://br.indeed.com/viewjob?jk=7c6b51dd0757d30a) 🆕 | UDS Tecnologia | Remoto | Pleno | Indeed | 17/11 (hoje) |
-| **74** | [Software Developer](https://br.indeed.com/viewjob?jk=6cd1d61f7eeb3bef) 🆕 | Intelex | Remoto | — | Indeed | 16/11 (1d) |
-| **71** | [[Job-32733] Master FDE (Forward Deployed Engineer) - React / .NET, Brazil](https://br.indeed.com/viewjob?jk=8e2684313291aebe) 🆕 | Ci&T | Remoto | — | Indeed | 16/11 (1d) |
-| **71** | [Software Engineer PL](https://br.indeed.com/viewjob?jk=fdd606e570bb5620) 🆕 | CONEXA | Remoto | Pleno | Indeed | 16/11 (1d) |
-| **71** | [Desenvolvedor(a) Full Stack Pleno — Engenharia & Sustentação (Java/Angular)](https://br.indeed.com/viewjob?jk=942b84ee81dfa1dc) 🆕 | Avantti | Remoto | Pleno | Indeed | 17/11 (hoje) |
-| **68** | [Desenvolvedor(a)](https://br.indeed.com/viewjob?jk=7dca33d5eedc6ac9) 🆕 | Haytek | Remoto | — | Indeed | 12/11 (5d) |
-| **68** | [Fullstack Engineer - Pleno](https://br.indeed.com/viewjob?jk=ddc8516f5868d8a1) 🆕 | Certta | Remoto | Pleno | Indeed | 13/11 (4d) |
-| **65** | [Backend Engineer (AWS, Node.js)](https://br.indeed.com/viewjob?jk=43421d97cf3c9e35) 🆕 | TechMagic | Remoto | — | Indeed | 11/11 (6d) |
-| **65** | [RPA Developer](https://br.indeed.com/viewjob?jk=585f287869033a53) 🆕 | vortigo | Remoto | — | Indeed | 14/11 (3d) |
-| **62** | [Desenvolvedor Full Stack](https://2024conf.gupy.io/job/eyJqb2JJZCI6MTI4OTE0NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | EMPRESA CONFIDENCIAL | Remoto | — | Gupy | 13/11 (4d) |
-| **62** | [Desenvolvedor(a) Full Stack – Remoto](https://br.indeed.com/viewjob?jk=82748d2a8b9f0049) 🆕 | Skill Consultoria Empresarial | Remoto | — | Indeed | 13/11 (4d) |
-| **62** | [Desenvolvedor III](https://br.indeed.com/viewjob?jk=5b72099481d507e7) 🆕 | Insi | Remoto | — | Indeed | 16/11 (1d) |
-| **62** | [Desenvolvedor Oracle PJ](https://br.indeed.com/viewjob?jk=85e6d56e5b4f6172) 🆕 | GIMBA | Remoto | — | Indeed | 17/11 (hoje) |
-| **42** | [Desenvolvedor Python Sr](https://br.indeed.com/viewjob?jk=a4a451eddcfed94e) 🆕 | MaisTODOS | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **39** | [Senior Backend Engineer](https://br.indeed.com/viewjob?jk=e379ab79899a9c10) 🆕 | Quartile | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **36** | [Desenvolvedor FullStack .Net/React Sênior](https://br.indeed.com/viewjob?jk=75454a91bb78b3c4) 🆕 | FCamara | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **36** | [Desenvolvedor(a) Backend Sênior / Python, PostgreSQL e Kafka](https://br.indeed.com/viewjob?jk=a3a9e8f5a51e2f29) 🆕 | Agriness | Remoto | Sênior | Indeed | 14/11 (3d) |
-| **36** | [Desenvolvedor Salesforce Sênior (Tech Lead)](https://br.indeed.com/viewjob?jk=61639651efcd3560) 🆕 | Compass Uol | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **33** | [Senior Python Developer - Remote Work](https://br.indeed.com/viewjob?jk=5ff2a6e1dc8da985) 🆕 | BairesDev | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **33** | [Pessoa Desenvolvedora Back-end Java Sênior](https://br.indeed.com/viewjob?jk=e6815cf99347c55e) 🆕 | Zallpy Digital | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **33** | [Sr. Staff Full-Stack Software Engineer – Go / JavaScript / PostgreSQL / Docker](https://br.indeed.com/viewjob?jk=fce65069550516b5) 🆕 | Motorola Solutions | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **33** | [Engenheiro(a) de Software Backend Sênior](https://br.indeed.com/viewjob?jk=2759bf3d12fe8ffb) 🆕 | NSTECH | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **33** | [Sr Fullstack Developer (Java/Python)](https://br.indeed.com/viewjob?jk=6f28a7ed59bafc11) 🆕 | _coderio | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **33** | [[Contractor] Pessoa Engenheira de Software Fullstack - Sênior](https://br.indeed.com/viewjob?jk=2d68890f65e3e1c5) 🆕 | Cheesecake Labs | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **33** | [[Job-32712] Senior Full Stack / iOS Developer, Brazil](https://br.indeed.com/viewjob?jk=e1189106f4f4dbb2) 🆕 | Ci&T | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **27** | [Desenvolvedor(a) React Especialista](https://br.indeed.com/viewjob?jk=34de5dbc912d64bf) 🆕 | Platform Builders | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **27** | [Staff Software Engineer, Product](https://br.indeed.com/viewjob?jk=24e8d3f92684d841) 🆕 | LawnStarter | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **27** | [Senior Fullstack Engineer C# + Angular](https://br.indeed.com/viewjob?jk=c8c5fbba547cfeed) 🆕 | TownSq | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **27** | [Tech Lead Software Engineer ID101085](https://br.indeed.com/viewjob?jk=a775711f9a37d451) 🆕 | AgileEngine | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **24** | [Dev Backend Java Sr - Segmento Tecnologia](https://br.indeed.com/viewjob?jk=575f472bef38849b) 🆕 | DB | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **21** | [Desenvolvedor Mobile Sênior (iOS) - Trabalho Remoto](https://br.indeed.com/viewjob?jk=1865a38a797f0416) 🆕 | BairesDev | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **21** | [[Job - 32531] Senior FullStack SDLC (React/,NET)](https://br.indeed.com/viewjob?jk=a77068840bde8659) 🆕 | Ci&T | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **3** | [Senior / Staff Product Engineer](https://br.indeed.com/viewjob?jk=319eb5a3b41251bf) 🆕 | Passionfroot | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **88** | [Desenvolvedor Backend Júnior Python / Pesquisa + Desenvolvimento - Trabalho Remoto](https://br.indeed.com/viewjob?jk=f8720ab957e200b8) | BairesDev | Remoto | Júnior | Indeed | 10/11 (7d) |
-| **85** | [Python Junior Developer - Remote Work](https://br.indeed.com/viewjob?jk=72f99aded16ab784) | BairesDev | Remoto | Júnior | Indeed | 10/11 (7d) |
-| **77** | [22647-Desenvolvedor (a) Full Stack Java](https://br.indeed.com/viewjob?jk=8575b6fa084a8e7f) | HITSS | Remoto | — | Indeed | 12/11 (5d) |
-| **71** | [Desenvolvedor(a) Full-Stack PL.(Java/React) – Remoto](https://br.indeed.com/viewjob?jk=3d23acb8582fe8e7) | ZUMMIT TECNOLOGIA LTDA | Remoto | Pleno | Indeed | 11/11 (6d) |
-| **68** | [Python Developer - Remote Work](https://br.indeed.com/viewjob?jk=06ca76c8fdc4fc94) | BairesDev | Remoto | — | Indeed | 10/11 (7d) |
-| **68** | [Desenvolvedor Python - Trabalho Remoto](https://br.indeed.com/viewjob?jk=7021bb59b8f79296) | BairesDev | Remoto | — | Indeed | 10/11 (7d) |
-| **65** | [[Tecnologia] Desenvolvedor(a) Back end Pleno](https://br.indeed.com/viewjob?jk=eac0f5b5e7a1f026) | CONTABILIZEI | Remoto | Pleno | Indeed | 10/11 (7d) |
-| **65** | [Pessoa Desenvolvedora Full Stack (Java/React/Lovable)](https://br.indeed.com/viewjob?jk=45dc10832411a185) | MJV Innovation | Remoto | — | Indeed | 12/11 (5d) |
-| **59** | [Python Developer Intern - Remote Work](https://br.indeed.com/viewjob?jk=653e9f80b7cc06ce) | BairesDev | Remoto | — | Indeed | 10/11 (7d) |
-| **59** | [Entry-Level Python Developer - Remote Work](https://br.indeed.com/viewjob?jk=e629be91cc9ff385) | BairesDev | Remoto | — | Indeed | 10/11 (7d) |
-| **45** | [Senior Full Stack Software Engineer - C# / .NET & Angular](https://br.indeed.com/viewjob?jk=6eac8351cae8fb14) | Motorola Solutions | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **39** | [Desenvolvedor Fullstack PL/SR](https://br.indeed.com/viewjob?jk=3d68541b96eafead) | UDS Tecnologia | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **30** | [Pessoa Desenvolvedora Sênior — Front-end / Full Stack (Angular/Java)](https://br.indeed.com/viewjob?jk=6d44d912ac289312) | NTconsult | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **30** | [Senior Software Engineer - Backend Legal Pros New](https://br.indeed.com/viewjob?jk=6c1582e2d3b4a026) | Jusbrasil | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **27** | [Senior Software Engineer](https://br.indeed.com/viewjob?jk=23bb1df04ae264b3) | Segura | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **27** | [Desenvolvedor(a) Full Stack Sênior](https://br.indeed.com/viewjob?jk=9ca7e9164c0f4e51) | Magazine Luiza | Remoto | Sênior | Indeed | 12/11 (5d) |
-
-## Sistemas e ERP (39)
-
-### Na região (12)
-
-| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
-|---:|---|---|---|---|---|---|
-| **50** | [ANALISTA DE TI (IM Personnel Consultoria)](https://br.indeed.com/viewjob?jk=b87b26c2222d2004) 🆕 | Jobbol | Balneário Camboriú | — | Indeed | 14/11 (3d) |
-| **50** | [Analista de TI](https://br.linkedin.com/jobs/view/analista-de-ti-at-jobbol-4491049047) 🆕 | Jobbol | Balneário Camboriú | — | LinkedIn | 14/11 (3d) |
-| **50** | [Analista de TI](https://oceanic.gupy.io/job/eyJqb2JJZCI6MTI4OTUxMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Grupo Oceanic | Balneário Camboriú (presencial) | — | Gupy | 16/11 (1d) |
-| **21** | [Especialista em Desenvolvimento TOTVs Protheus](https://br.linkedin.com/jobs/view/especialista-em-desenvolvimento-totvs-protheus-at-trust-group-4488573401) 🆕 | Trust Group | Itajaí | Sênior | LinkedIn | 12/11 (5d) |
-| **18** | [Consultor(a) SAP FI Sênior](https://br.linkedin.com/jobs/view/consultor-a-sap-fi-s%C3%AAnior-at-runtalent-4489770062) 🆕 | Runtalent | Joinville | Sênior | LinkedIn | 16/11 (1d) |
-| **18** | [Integration Specialist (ABAP)](https://br.linkedin.com/jobs/view/integration-specialist-abap-at-bunge-4491587445) 🆕 | Bunge | Gaspar | Sênior | LinkedIn | 17/11 (hoje) |
-| **3** | [ANALISTA CUSTOMER SERVICE SÊNIOR](https://br.indeed.com/viewjob?jk=9632709c937e73c2) 🆕 | Professional Work | Itajaí | Sênior | Indeed | 13/11 (4d) |
-| **73** | [BUSSCAR JOINVILE - Analista de Processos Jr](https://busscar.gupy.io/job/eyJqb2JJZCI6MTI4NjIxNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Busscar | Joinville (presencial) | Júnior | Gupy | 10/11 (7d) |
-| **56** | [Analista de Sistemas](https://br.indeed.com/viewjob?jk=0d2e319ff3ecafa6) | Central Ailos | Blumenau | — | Indeed | 13/11 (4d) |
-| **53** | [[Serviços] Analista de Serviços Pleno │ Datasul](https://br.linkedin.com/jobs/view/servi%C3%A7os-analista-de-servi%C3%A7os-pleno-%E2%94%82-datasul-at-totvs-4488228552) | TOTVS | Joinville | Pleno | LinkedIn | 11/11 (6d) |
-| **50** | [ANALISTA DE SISTEMAS DE DESENVOLVIMENTO DE APLICATIVOS - Fidélis (Semex do Brasil)](https://br.indeed.com/viewjob?jk=df51a0450d93acc3) | Jobbol | Blumenau | — | Indeed | 11/11 (6d) |
-| **15** | [Consultor de Implantação de Sistemas SR](https://br.linkedin.com/jobs/view/consultor-de-implanta%C3%A7%C3%A3o-de-sistemas-sr-at-benner-4490382291) | Benner | Blumenau | Sênior | LinkedIn | 12/11 (5d) |
-
-### Remoto (27)
-
-| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
-|---:|---|---|---|---|---|---|
-| **68** | [642- Consultor(a) SAP SD JR](https://br.indeed.com/viewjob?jk=8424582cd5e3e429) 🆕 | SEIDOR | Remoto | Júnior | Indeed | 17/11 (hoje) |
-| **54** | [Analista de Automação de Testes em SAP (Remoto)](https://br.indeed.com/viewjob?jk=4a0ce63d4f082e71) 🆕 | PLUS-IT CONSULTING | Remoto | — | Indeed | 13/11 (4d) |
-| **54** | [Analista de Negócios de TI II - Controladoria](https://br.indeed.com/viewjob?jk=4f08d0dd4d6e6e21) 🆕 | M. DIAS BRANCO | Remoto | — | Indeed | 13/11 (4d) |
-| **54** | [Analista de Integração SAP x ONESOURCE Global Trade](https://br.indeed.com/viewjob?jk=1c4af8f929327a86) 🆕 | Ben Fatto | Remoto | — | Indeed | 17/11 (hoje) |
-| **48** | [Consultor de Seguridad SAP – Compliance & GRC](https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI4ODg1NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Stefanini Latam | Remoto | — | Gupy | 17/11 (hoje) |
-| **48** | [Business Analyst – Supply Chain Planning (SAP APO/IBP or Kinaxis Maestro)](https://br.indeed.com/viewjob?jk=5c73680fde7456dc) 🆕 | Maxxidata | Remoto | — | Indeed | 17/11 (hoje) |
-| **45** | [Analista de CS Implementação PL (Omie ERP)](https://br.indeed.com/viewjob?jk=e7c0ef4b6d9e8c99) 🆕 | Omie | Remoto | Pleno | Indeed | 13/11 (4d) |
-| **45** | [ANALISTA DE PROCESSOS DE AUTOMAÇÃO (Abler)](https://br.indeed.com/viewjob?jk=ebbf45280f0d8fd6) 🆕 | Jobbol | Remoto | — | Indeed | 15/11 (2d) |
-| **45** | [Consultor SAP CS (Customer Service)](https://br.indeed.com/viewjob?jk=59a0e80f3544b843) 🆕 | Insi | Remoto | — | Indeed | 17/11 (hoje) |
-| **45** | [Analista SAP Order to Cash II](https://br.indeed.com/viewjob?jk=077f2d55e9a29e71) 🆕 | Pantheon Inc | Remoto | — | Indeed | 17/11 (hoje) |
-| **13** | [Analista de Negócios Sênior Tecnologia - Trabalho Remoto / Vaga afirmativa também p/ Pessoas Pretas e Pardas, LGBTIA+, PCD e Gerações](https://br.indeed.com/viewjob?jk=6574fb19ec3a9756) 🆕 | CCEE | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **13** | [ESPECIALISTA EM REFORMA TRIBUTÁRIA E SAP S/4HANA (Entrust IT)](https://br.indeed.com/viewjob?jk=b052703325b6fa18) 🆕 | Jobbol | Remoto | Sênior | Indeed | 14/11 (3d) |
-| **10** | [Analista de Sistemas Sênior (Sistema Função)](https://br.indeed.com/viewjob?jk=ab539e949e212ebc) 🆕 | INDT INNOVATION & TECH SERVICES | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **10** | [Analista SAP BASIS Sênior](https://br.indeed.com/viewjob?jk=652fdf7ec941af66) 🆕 | Página de Carreira | Remoto | Sênior | Indeed | 14/11 (3d) |
-| **10** | [GERENTE DE PROJETOS SAP (TRYAD Technology)](https://br.indeed.com/viewjob?jk=306ed1006ceefbac) 🆕 | Jobbol | Remoto | Sênior | Indeed | 14/11 (3d) |
-| **10** | [Analista de Sistemas (Requisitos) - Sênior](https://br.indeed.com/viewjob?jk=35d81b3e09ec29db) 🆕 | CRP Tech | Remoto | Sênior | Indeed | 16/11 (1d) |
-| **10** | [SENIOR SAP SD TECHNICAL LEAD (36210)](https://br.indeed.com/viewjob?jk=8a7946ddb41195a9) 🆕 | Bosch | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **7** | [Analista Funcional Sênior Calypso – Back Office e Gestão de Garantias](https://br.indeed.com/viewjob?jk=a7aa42e3fc2b7349) 🆕 | Grupo Data | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **0** | [INCIDENT MANAGER PLENO - RHA4580](https://br.indeed.com/viewjob?jk=3782d1bb3bce2972) 🆕 | Spread Tecnologia | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **0** | [GERENTE DE PROJETOS DE TI](https://br.indeed.com/viewjob?jk=da93080377fa6a40) 🆕 | Quality Digital | Remoto | Sênior | Indeed | 17/11 (hoje) |
-| **68** | [Analista de TI Júnior / Foco em Segurança](https://br.indeed.com/viewjob?jk=3100b924d2caba45) | Vertigo Tecnologia | Remoto | Júnior | Indeed | 10/11 (7d) |
-| **57** | [Analista de Sistemas Pleno](https://br.indeed.com/viewjob?jk=42c10c3c2d7b6a1c) | NTconsult | Remoto | Pleno | Indeed | 10/11 (7d) |
-| **45** | [CONSULTOR SAP MM (remoto) + inglês avançado](https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4NDkzMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Stefanini Group | Remoto | — | Gupy | 10/11 (7d) |
-| **45** | [CONSULTOR SAP CO/FM (ITeam)](https://br.indeed.com/viewjob?jk=6690e585b3e7bdbc) | Jobbol | Remoto | — | Indeed | 11/11 (6d) |
-| **45** | [SAP FI Consultant](https://br.indeed.com/viewjob?jk=258efb14178315b3) | Amaris Consulting | Remoto | — | Indeed | 11/11 (6d) |
-| **27** | [Analista de Onboarding - Contadores e BPOs](https://br.indeed.com/viewjob?jk=7ad6da40c4ff77b0) | Conta Azul | Remoto | — | Indeed | 10/11 (7d) |
-| **25** | [Analista de Negócios Operações Logísticas Sr](https://br.indeed.com/viewjob?jk=510cf745151a159a) | iFood | Remoto | Sênior | Indeed | 10/11 (7d) |
-
-## DevOps e Automação (28)
-
-### Na região (7)
-
-| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
-|---:|---|---|---|---|---|---|
-| **42** | [SecOps Infrastructure Analyst I (CIGAM) - 11968](https://br.indeed.com/viewjob?jk=63e034c7aed401c9) 🆕 | CIGAM CORPORATIVO | Blumenau | — | Indeed | 16/11 (1d) |
-| **42** | [SecOps Infrastructure Analyst I (CIGAM) - 11968](https://br.indeed.com/viewjob?jk=c6c980811c4a4521) 🆕 | Senior Sistemas | Blumenau | — | Indeed | 16/11 (1d) |
-| **80** | [DEVOPS ENGINEER](https://br.indeed.com/viewjob?jk=880723b06e0beb66) | TiFlux | Joinville (remoto) | Júnior | Indeed | 10/11 (7d) |
-| **60** | [DevOps](https://br.indeed.com/viewjob?jk=e17c2578d7fb4cba) | ENVOLTI SISTEMAS DE INFORMACAOENVOLTI SISTEMAS DE INFORMACAO | Blumenau | — | Indeed | 11/11 (6d) |
-| **57** | [Analista de Automação](https://br.linkedin.com/jobs/view/analista-de-automa%C3%A7%C3%A3o-at-phinia-4471902322) | PHINIA | Brusque | — | LinkedIn | 11/11 (6d) |
-| **57** | [Analista de Segurança da informação PL](https://br.linkedin.com/jobs/view/analista-de-seguran%C3%A7a-da-informa%C3%A7%C3%A3o-pl-at-nauterra-brasil-4490331373) | Nauterra Brasil | Itajaí | Pleno | LinkedIn | 12/11 (5d) |
-| **34** | [Consultor (a) DevOps Sr - Banco de Talentos](https://br.linkedin.com/jobs/view/consultor-a-devops-sr-banco-de-talentos-at-ey-4417635848) | EY | Blumenau | Sênior | LinkedIn | 16/11 (1d) |
+| **95** | [Engenheiro (a) de IA - Pleno](https://br.linkedin.com/jobs/view/engenheiro-a-de-ia-pleno-at-ey-4491459509) 🆕 | EY | Blumenau | Pleno | LinkedIn | 18/11 (4d) |
+| **56** | [Analista de Compras Pleno](https://br.indeed.com/viewjob?jk=1fbae7c0a770ee41) 🆕 | Conta Azul | Joinville | Pleno | Indeed | 19/11 (3d) |
+| **100** | [Engenheiro (a)  de IA Júnior](https://br.linkedin.com/jobs/view/engenheiro-a-de-ia-j%C3%BAnior-at-ey-4491402907) | EY | Blumenau | Júnior | LinkedIn | 17/11 (5d) |
+| **97** | [Analista de Automação / Visão Computacional](https://br.linkedin.com/jobs/view/analista-de-automa%C3%A7%C3%A3o-vis%C3%A3o-computacional-at-pollux-automation-4492344855) | Pollux | Joinville | Júnior | LinkedIn | 22/11 (hoje) |
 
 ### Remoto (21)
 
 | Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
 |---:|---|---|---|---|---|---|
-| **72** | [Cloud Network DevOps / Júnior (Remoto)](https://compass.gupy.io/job/eyJqb2JJZCI6MTI4Njg1NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Compass UOL | Remoto | Júnior | Gupy | 10/11 (7d) |
-| **66** | [Analista de Cibersegurança Júnior (Blue Team)](https://br.indeed.com/viewjob?jk=1a8f630188f4172e) 🆕 | ASAAS | Remoto | Júnior | Indeed | 17/11 (hoje) |
-| **61** | [Site Reliability Engineer ID100076](https://br.indeed.com/viewjob?jk=5b399279e19fb33e) 🆕 | AgileEngine | Remoto | — | Indeed | 17/11 (hoje) |
-| **58** | [DevOps Pleno](https://br.indeed.com/viewjob?jk=c9c1fe6d1e5a4a54) 🆕 | Platform Builders | Remoto | Pleno | Indeed | 16/11 (1d) |
-| **55** | [Analista de DevOps – IBM DevOps Deploy (UrbanCode) - Hibrido / SP](https://cxpbrasil.gupy.io/job/eyJqb2JJZCI6MTI4NDA4ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | CXP Brasil | Remoto | — | Gupy | 10/11 (7d) |
-| **55** | [DevOps Engineer (Hebrew Speaker)](https://br.indeed.com/viewjob?jk=880a07e771742490) 🆕 | AllCloud | Remoto | — | Indeed | 16/11 (1d) |
-| **52** | [[Job - 32643] Mid DevOps Engineer, Brazil](https://br.indeed.com/viewjob?jk=b48ae70c17c5017d) 🆕 | Ci&T | Remoto | — | Indeed | 14/11 (3d) |
-| **52** | [DevOps Engineer](https://br.indeed.com/viewjob?jk=43786e51f0b851c1) 🆕 | LIFERAY, INC. | Remoto | — | Indeed | 17/11 (hoje) |
-| **49** | [Analista de Infraestrutura](https://br.indeed.com/viewjob?jk=405075e111f2805e) 🆕 | Shift | Remoto | — | Indeed | 12/11 (5d) |
-| **40** | [[Job-32696]System Architect, Brazil](https://br.indeed.com/viewjob?jk=eb4d5aeb460f287a) 🆕 | Ci&T | Remoto | — | Indeed | 13/11 (4d) |
-| **20** | [Especialista em Automação de Processos](https://br.indeed.com/viewjob?jk=2cd15faef34c0fd2) 🆕 | Blip | Remoto | Sênior | Indeed | 10/11 (7d) |
-| **14** | [Analista de Infraestrutura - DBRE Sênior (Remoto)](https://br.indeed.com/viewjob?jk=ba731a5e32edd279) 🆕 | Zenvia Jobs | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **14** | [Analista DevOps - Sênior](https://br.indeed.com/viewjob?jk=58adc392c287b93f) 🆕 | Celcoin | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **8** | [QA Sênior](https://br.indeed.com/viewjob?jk=37b9b9dbcbe03b1c) 🆕 | NSTECH | Remoto | Sênior | Indeed | 13/11 (4d) |
-| **66** | [LWSA / Analista de Segurança da Informação Júnior (SOC) / Remoto](https://br.indeed.com/viewjob?jk=dbb491980980d578) | LWSA | Remoto | Júnior | Indeed | 10/11 (7d) |
-| **55** | [DevOps Analyst II](https://br.indeed.com/viewjob?jk=e1a766d688c45b3c) | Grupo Boticário | Remoto | — | Indeed | 12/11 (5d) |
-| **31** | [Infrastructure Engineer (Terraform) - Remote Work](https://br.indeed.com/viewjob?jk=e9ab58b2be67d9d6) | BairesDev | Remoto | — | Indeed | 10/11 (7d) |
-| **20** | [Staff Security Engineer](https://br.indeed.com/viewjob?jk=5c601aa9c1d1436c) | ＡＬＩＣＥ | Remoto | Sênior | Indeed | 11/11 (6d) |
-| **20** | [Sr Devops Engineer](https://br.indeed.com/viewjob?jk=066bb6c84765c605) | _coderio | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **17** | [Analista de Infraestrutura - SRE Sênior (Remoto)](https://br.indeed.com/viewjob?jk=de6eafe950c741a6) | Zenvia Jobs | Remoto | Sênior | Indeed | 12/11 (5d) |
-| **0** | [CloudOps Technical Lead](https://br.indeed.com/viewjob?jk=17f32b153513e6f8) | AllCloud | Remoto | Sênior | Indeed | 12/11 (5d) |
+| **100** | [Desenvolvedor(a) de Software JR/PL - Inteligência Artificial & LLMs / Remoto](https://br.indeed.com/viewjob?jk=9667503bb5c02e00) 🆕 | Objective | Remoto | Júnior | Indeed | 18/11 (4d) |
+| **81** | [Modelador Python / Machine Learning / T.O Brasil](https://br.indeed.com/viewjob?jk=1ef1fda2a01100f7) 🆕 | To Brasil | Remoto | — | Indeed | 18/11 (4d) |
+| **78** | [Machine Learning Enginner](https://memed.gupy.io/job/eyJqb2JJZCI6MTI5MjE4NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Memed ativo | Remoto | — | Gupy | 19/11 (3d) |
+| **66** | [Pessoa Consultora de Customer Success Pleno / Implantação - Produto IA](https://br.indeed.com/viewjob?jk=bc9314b72fe556f5) 🆕 | Vagas Simples Dental | Remoto | Pleno | Indeed | 19/11 (3d) |
+| **63** | [IA Creator](https://br.indeed.com/viewjob?jk=1660b3fc4d7a9d93) 🆕 | StormX | Remoto | — | Indeed | 18/11 (4d) |
+| **43** | [Engenheiro de Software & IA Sênior](https://br.indeed.com/viewjob?jk=abf2cf72c08cd68d) 🆕 | Associated Nerd Global | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **43** | [Pessoa Engenheira de Inteligência Artificial (IA) - Senior](https://br.indeed.com/viewjob?jk=d209a717a8fd0b27) 🆕 | BIP | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **43** | [AI Developer Sênior - REMOTO](https://br.indeed.com/viewjob?jk=ba76c5a4d44eda5e) 🆕 | #sejaveriter | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **37** | [[Job 32647] Senior IA Engineer, Brazil](https://br.indeed.com/viewjob?jk=54ac91fe0814f230) 🆕 | Ci&T | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **37** | [Staff Machine Learning Engineer](https://br.indeed.com/viewjob?jk=6388577d9a9ca95e) 🆕 | Neon Pagamentos | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **37** | [[Job - 32717] Senior Backend Developer (AI-Driven Development), Brazil](https://br.indeed.com/viewjob?jk=39e942ff2d2437b3) 🆕 | Ci&T | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **34** | [Customer Support Specialist / IA, automação e integração (Remote)](https://br.indeed.com/viewjob?jk=28cc19a26b365401) 🆕 | Involves | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **31** | [AI Operations and Automation Lead](https://br.indeed.com/viewjob?jk=04e1e39fe361f919) 🆕 | goMindSTART | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **31** | [[Contractor] Staff Software Engineer (AI-Native, Full-Stack)](https://br.indeed.com/viewjob?jk=37ed689291880917) 🆕 | Cheesecake Labs | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **25** | [Líder de Entregas Técnicas – Plataformas, Automação e Inteligência Artificial/ Remoto](https://br.indeed.com/viewjob?jk=d6823b8605cd05b9) 🆕 | Solutis Tecnologias | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **66** | [Director AI Native Product Builder / New Ventures](https://br.indeed.com/viewjob?jk=0e52374a97ea92bf) | Wellhub | Remoto | — | Indeed | 16/11 (6d) |
+| **66** | [Product Owner, AI Pod](https://br.indeed.com/viewjob?jk=2586b38b18e73a19) | Enumerate | Remoto | — | Indeed | 17/11 (5d) |
+| **46** | [Senior Machine Learning Engineer Python & SQL](https://br.indeed.com/viewjob?jk=c9fc5e891a842791) | Helpware | Remoto | Sênior | Indeed | 16/11 (6d) |
+| **43** | [AI /ML Developer / SR (Remote)](https://br.indeed.com/viewjob?jk=b124e22f658d60be) | Compass Uol | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **40** | [Senior AI/ML Engineer - Remote](https://www.linkedin.com/jobs/view/senior-ai-ml-engineer-remote-at-optum-4492796085) | Optum | Remoto | Sênior | LinkedIn | 20/11 (2d) |
+| **37** | [Staff Software Engineer (AI-Native Platform) - Remote](https://www.linkedin.com/jobs/view/staff-software-engineer-ai-native-platform-remote-at-first-american-4471642128) | First American | Remoto | Sênior | LinkedIn | 18/11 (4d) |
+
+## Full Stack / Dev (61)
+
+### Na região (17)
+
+| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
+|---:|---|---|---|---|---|---|
+| **79** | [Desenvolvedor .NET Pleno](https://br.indeed.com/viewjob?jk=33c3947e000e8fc1) 🆕 | JOYn RH | Blumenau | Pleno | Indeed | 18/11 (4d) |
+| **79** | [Analista de Desenvolvimento de Software Pleno (Go/Python)](https://br.indeed.com/viewjob?jk=5e58cd32f2667752) 🆕 | Experian | Blumenau (remoto) | Pleno | Indeed | 19/11 (3d) |
+| **79** | [Analista de Desenvolvimento de Software Pleno (Go/Python)](https://br.indeed.com/viewjob?jk=2597881a736643c9) 🆕 | Serasa | Blumenau | Pleno | Indeed | 19/11 (3d) |
+| **73** | [Desenvolvedor Java Pleno (Pl/Sql) / Híbrido / Blumenau/Sc](https://br.linkedin.com/jobs/view/desenvolvedor-java-pleno-pl-sql-h%C3%ADbrido-blumenau-sc-at-premiersoft-4492722151) 🆕 | Premiersoft | Blumenau (híbrido) | Pleno | LinkedIn | 19/11 (3d) |
+| **73** | [Desenvolvedor Pleno - Híbrido - SC / Blumenau](https://br.linkedin.com/jobs/view/desenvolvedor-pleno-h%C3%ADbrido-sc-blumenau-at-bionexo-4492500488) 🆕 | Bionexo | Blumenau (híbrido) | Pleno | LinkedIn | 19/11 (3d) |
+| **70** | [Desenvolvedor](https://br.linkedin.com/jobs/view/desenvolvedor-at-transfast-transportes-4492231270) 🆕 | TransFAST Transportes | Joinville | — | LinkedIn | 18/11 (4d) |
+| **67** | [PROGRAMADOR DE MANUTENÇÃO III](https://br.indeed.com/viewjob?jk=9fc566bafea705aa) 🆕 | TUPY | Joinville | — | Indeed | 19/11 (3d) |
+| **41** | [Desenvolvedor Java Sênior - Sta Catarina ou São Paulo - Híbrido](https://br.linkedin.com/jobs/view/desenvolvedor-java-s%C3%AAnior-sta-catarina-ou-s%C3%A3o-paulo-h%C3%ADbrido-at-bionexo-4491882164) 🆕 | Bionexo | Blumenau (híbrido) | Sênior | LinkedIn | 18/11 (4d) |
+| **35** | [Desenvolvedor Fullstack Sênior (Java, Kotlin E Vue.Js) / Remoto](https://br.linkedin.com/jobs/view/desenvolvedor-fullstack-s%C3%AAnior-java-kotlin-e-vue-js-remoto-at-premiersoft-4491736554) 🆕 | Premiersoft | Blumenau (remoto) | Sênior | LinkedIn | 17/11 (5d) |
+| **93** | [Desenvolvedor Web Junior – Itajaí/SC](https://br.indeed.com/viewjob?jk=9a5705f5bfb278d9) | Conectaa | Itajaí | Júnior | Indeed | 17/11 (5d) |
+| **87** | [Desenvolvedor(a) Full Stack Júnior/Pleno](https://br.linkedin.com/jobs/view/desenvolvedor-a-full-stack-j%C3%BAnior-pleno-at-culture-designer-4492434054) | Culture Designer | Joinville | Júnior | LinkedIn | 19/11 (3d) |
+| **85** | [Engenheiro de Software - Qgestora - SC](https://br.linkedin.com/jobs/view/engenheiro-de-software-qgestora-sc-at-quick-soft-tecnologia-4491659995) | Quick Soft Tecnologia | Blumenau | — | LinkedIn | 20/11 (2d) |
+| **76** | [Desenvolvedor/a Cobol - Pleno](https://br.linkedin.com/jobs/view/desenvolvedor-a-cobol-pleno-at-ey-4362624944) | EY | Blumenau | Pleno | LinkedIn | 22/11 (hoje) |
+| **73** | [Analista de TI - Desenvolvedor Full-Stack](https://br.indeed.com/viewjob?jk=02bcf578b703f091) | D1 Fitness | Itajaí | — | Indeed | 16/11 (6d) |
+| **41** | [Software Developer III (Senior Flow) - 12065](https://br.indeed.com/viewjob?jk=f1ac9f22bba84c13) | Senior Sistemas | Blumenau | Sênior | Indeed | 16/11 (6d) |
+| **38** | [Desenvolvedor Flutter Sênior](https://br.linkedin.com/jobs/view/desenvolvedor-flutter-s%C3%AAnior-at-premiersoft-4492724100) | Premiersoft | Blumenau | Sênior | LinkedIn | 19/11 (3d) |
+| **35** | [Senior System Developer](https://br.linkedin.com/jobs/view/senior-system-developer-at-infios-4457160771) | Infios | Blumenau | Sênior | LinkedIn | 18/11 (4d) |
+
+### Remoto (44)
+
+| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
+|---:|---|---|---|---|---|---|
+| **83** | [[1332] Pessoa Desenvolvedora Fullstack Pl (Híbrido - Manaus)](https://br.indeed.com/viewjob?jk=dbb072edea172793) 🆕 | Venturus Centro de Inovação Tecnológica | Remoto | Pleno | Indeed | 18/11 (4d) |
+| **77** | [Desenvolvedor(a) Full Stack Pleno](https://br.indeed.com/viewjob?jk=7191fbd2eee7632a) 🆕 | Grupo Primo | Remoto | Pleno | Indeed | 20/11 (2d) |
+| **74** | [Desenvolvedor .NET PL](https://br.indeed.com/viewjob?jk=9f00526d809b0a1d) 🆕 | Mirante Tecnologia | Remoto | Pleno | Indeed | 17/11 (5d) |
+| **74** | [Desenvolvedor Fullstack Pleno - DevOps & Infraestrutura](https://br.indeed.com/viewjob?jk=0cfe0feef49fc488) 🆕 | TTMS Technologies | Remoto | Pleno | Indeed | 17/11 (5d) |
+| **74** | [Software Engineer Contractor (6-month contract)](https://br.indeed.com/viewjob?jk=8dfa0c329650a69c) 🆕 | IntroHive | Remoto | — | Indeed | 19/11 (3d) |
+| **74** | [Software Engineer Contractor (6-month term)](https://br.indeed.com/viewjob?jk=0515386e807756cf) 🆕 | Introhive Services Inc. | Remoto | — | Indeed | 19/11 (3d) |
+| **71** | [Desenvolvedor Python Bilíngue](https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI4OTg3OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | ADMINISTRADOR DE REDES | Remoto | — | Gupy | 19/11 (3d) |
+| **68** | [Desenvolvedor(a) Full Stack Pleno](https://br.indeed.com/viewjob?jk=7d7565ee8042765d) 🆕 | Mooven | Remoto | Pleno | Indeed | 18/11 (4d) |
+| **65** | [Desenvolvedor Full Stack Angular/Java](https://br.indeed.com/viewjob?jk=e814db1d2c8b0732) 🆕 | CWI Software | Remoto | — | Indeed | 18/11 (4d) |
+| **65** | [Full-Stack Developer (ERP)](https://br.indeed.com/viewjob?jk=19d8cc4209fe159c) 🆕 | PRISM STUDIO | Remoto | — | Indeed | 19/11 (3d) |
+| **62** | [Desenvolvedor](https://br.indeed.com/viewjob?jk=3360925d61f45c91) 🆕 | Tallenty Rh | Remoto | — | Indeed | 19/11 (3d) |
+| **59** | [DESENVOLVEDOR .NET PYTHON AWS (Bluesix Consultoria)](https://br.indeed.com/viewjob?jk=1cb6d035c69c937e) 🆕 | Jobbol | Remoto | — | Indeed | 20/11 (2d) |
+| **56** | [DESENVOLVEDOR SERVICENOW (Innolevels)](https://br.indeed.com/viewjob?jk=3beee9ddf3421b4b) 🆕 | Jobbol | Remoto | — | Indeed | 20/11 (2d) |
+| **42** | [Full Stack Senior Software Engineer (Remote)](https://www.linkedin.com/jobs/view/full-stack-senior-software-engineer-remote-at-first-american-4485648405) 🆕 | First American | Remoto | Sênior | LinkedIn | 21/11 (1d) |
+| **39** | [Principal Software Engineer (f/m/d)](https://br.indeed.com/viewjob?jk=4b8053a695a89f98) 🆕 | Awin AG | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **39** | [Senior Software Engineer, Network as a Service](https://br.indeed.com/viewjob?jk=29254fd38f157d48) 🆕 | EPAM Systems | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **36** | [Desenvolvedor .NET Sr](https://br.indeed.com/viewjob?jk=862c37ce5c85e3be) 🆕 | Mirante Tecnologia | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **36** | [Pessoa Desenvolvedora Mobile React Native Especialista I (App do Consumidor) - Diretoria de E-comm & Marketplace](https://br.indeed.com/viewjob?jk=3e80bd2b7f1d0e87) 🆕 | Grupo Boticário | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **33** | [[Job - 32602] Senior Martech (Adobe Experience Platform) Developer, Brazil](https://br.indeed.com/viewjob?jk=c40867a585f5ecee) 🆕 | Ci&T | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **30** | [Senior Back end Developer / Adobe Commerce (Magento)](https://br.indeed.com/viewjob?jk=71e4f081310f99b8) 🆕 | Dentsu World Services Brazil | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **27** | [100% remoto / Igma - Desenvolvedor(a) Full-Stack Sênior](https://br.indeed.com/viewjob?jk=62be8103635eb045) 🆕 | IGMA | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **27** | [Kotlin Back-End Developer / Senior (Remote)](https://br.indeed.com/viewjob?jk=2ec3da4182a67dce) 🆕 | Invillia | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **27** | [Desenvolvedor(a) Full Stack .NET/Angular PL/SR](https://br.indeed.com/viewjob?jk=2efb4b3bbcca9d28) 🆕 | LIGHTHOUSE SOLUÇÕES EM INFORMÁTICA LTDA | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **27** | [Senior Laravel Developer + React - Remote, Latin America](https://br.indeed.com/viewjob?jk=d311400b71b27003) 🆕 | Bluelight Consulting | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **24** | [Desenvolvedor(a) Full Stack Java Sr.](https://br.indeed.com/viewjob?jk=3a96abefef1977c0) 🆕 | Safe Consig | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **24** | [Senior Backend Engineer](https://br.indeed.com/viewjob?jk=7c3c6ee72aae00d8) 🆕 | _coderio | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **21** | [Desenvolvedor(a) Full Stack Angular / Java Sênior - 100%Remoto](https://br.indeed.com/viewjob?jk=0d2b1d9d0c7b2764) 🆕 | Brivia | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **12** | [Tech Lead Engineering](https://br.indeed.com/viewjob?jk=d1510e6fb6309fe7) 🆕 | Hand Talk | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **12** | [Engenheiro(a) AppSec / DevSecOps Sênior](https://br.indeed.com/viewjob?jk=ad40572f9f35d342) 🆕 | LIGHTHOUSE SOLUÇÕES EM INFORMÁTICA LTDA | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **9** | [Líder Técnico / Tech Lead](https://br.indeed.com/viewjob?jk=6397b2fbf32440fd) 🆕 | 4Solution Group | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **3** | [Tech Lead Manager, Mid Market & Celebrity - LATAM (Remote)](https://br.indeed.com/viewjob?jk=9a6edeb5e20f0c76) 🆕 | Luxury Presence | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **77** | [Desenvolvedor FullStack PL](https://br.indeed.com/viewjob?jk=7c6b51dd0757d30a) | UDS Tecnologia | Remoto | Pleno | Indeed | 17/11 (5d) |
+| **71** | [[Job-32733] Master FDE (Forward Deployed Engineer) - React / .NET, Brazil](https://br.indeed.com/viewjob?jk=8e2684313291aebe) | Ci&T | Remoto | — | Indeed | 16/11 (6d) |
+| **71** | [Software Engineer PL](https://br.indeed.com/viewjob?jk=fdd606e570bb5620) | CONEXA | Remoto | Pleno | Indeed | 16/11 (6d) |
+| **71** | [Desenvolvedor(a) Full Stack Pleno — Engenharia & Sustentação (Java/Angular)](https://br.indeed.com/viewjob?jk=942b84ee81dfa1dc) | Avantti | Remoto | Pleno | Indeed | 17/11 (5d) |
+| **62** | [Desenvolvedor Oracle PJ](https://br.indeed.com/viewjob?jk=85e6d56e5b4f6172) | GIMBA | Remoto | — | Indeed | 17/11 (5d) |
+| **33** | [Engenheiro(a) de Software Backend Sênior](https://br.indeed.com/viewjob?jk=2759bf3d12fe8ffb) | NSTECH | Remoto | Sênior | Indeed | 16/11 (6d) |
+| **33** | [Sr Fullstack Developer (Java/Python)](https://br.indeed.com/viewjob?jk=6f28a7ed59bafc11) | _coderio | Remoto | Sênior | Indeed | 16/11 (6d) |
+| **33** | [[Contractor] Pessoa Engenheira de Software Fullstack - Sênior](https://br.indeed.com/viewjob?jk=2d68890f65e3e1c5) | Cheesecake Labs | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **33** | [[Job-32712] Senior Full Stack / iOS Developer, Brazil](https://br.indeed.com/viewjob?jk=e1189106f4f4dbb2) | Ci&T | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **27** | [Staff Software Engineer, Product](https://br.indeed.com/viewjob?jk=24e8d3f92684d841) | LawnStarter | Remoto | Sênior | Indeed | 16/11 (6d) |
+| **27** | [Senior Full Stack Developer React/Java](https://br.indeed.com/viewjob?jk=5b72099481d507e7) | Insi | Remoto | Sênior | Indeed | 16/11 (6d) |
+| **27** | [Senior Fullstack Engineer C# + Angular](https://br.indeed.com/viewjob?jk=c8c5fbba547cfeed) | TownSq | Remoto | Sênior | Indeed | 16/11 (6d) |
+| **27** | [Senior Full-Stack Developer](https://br.indeed.com/viewjob?jk=e9978de9a172c75c) | NTconsult | Remoto | Sênior | Indeed | 18/11 (4d) |
+
+## Sistemas e ERP (29)
+
+### Na região (7)
+
+| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
+|---:|---|---|---|---|---|---|
+| **59** | [Hering / Analista de Processos III l (Itororó/SC)](https://br.indeed.com/viewjob?jk=f32d8ca01d6d7bbd) 🆕 | Hering Store | Blumenau | — | Indeed | 20/11 (2d) |
+| **50** | [Analista de TI - Diversos benefícios - (Cesar & Rodrigues Consultoria Contábil)](https://br.indeed.com/viewjob?jk=68eed357178205b0) 🆕 | Caderno Nacional | Itajaí | — | Indeed | 18/11 (4d) |
+| **3** | [Gerente de Relacionamento e Comunicação](https://br.indeed.com/viewjob?jk=44c15b27e6550976) 🆕 | Nexdom Healthtech | Joinville | Sênior | Indeed | 19/11 (3d) |
+| **53** | [Consultor SAP FI](https://br.indeed.com/viewjob?jk=2f214ff7912e65cf) | Capitani Group | Itajaí | — | Indeed | 18/11 (4d) |
+| **50** | [Analista de TI](https://oceanic.gupy.io/job/eyJqb2JJZCI6MTI4OTUxMTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Grupo Oceanic | Balneário Camboriú (presencial) | — | Gupy | 16/11 (6d) |
+| **18** | [Integration Specialist (ABAP)](https://br.indeed.com/viewjob?jk=2a423b290b249831) | Bunge | Gaspar | Sênior | Indeed | 18/11 (4d) |
+| **15** | [Gerente Executivo de Vendas (ERP)](https://br.linkedin.com/jobs/view/gerente-executivo-de-vendas-erp-at-senior-sistemas-4492490956) | Senior Sistemas | Blumenau | Sênior | LinkedIn | 19/11 (3d) |
+
+### Remoto (22)
+
+| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
+|---:|---|---|---|---|---|---|
+| **51** | [Analista Funcional / Analista QA - Pleno](https://br.indeed.com/viewjob?jk=5f7ddd6aadfe4b40) 🆕 | Capgemini | Remoto | Pleno | Indeed | 17/11 (5d) |
+| **51** | [641- Consultor(a) SAP SD PLENO](https://br.indeed.com/viewjob?jk=761b6100968ee4f4) 🆕 | SEIDOR | Remoto | Pleno | Indeed | 18/11 (4d) |
+| **48** | [Analista de Negócios - Pleno](https://br.indeed.com/viewjob?jk=7039b40d4f904c4d) 🆕 | Capgemini | Remoto | Pleno | Indeed | 17/11 (5d) |
+| **48** | [CONSULTOR SAP FUNCIONAL GENERALISTA (Pleno) - RHA4631](https://br.indeed.com/viewjob?jk=413b23925188714c) 🆕 | Spread Tecnologia | Remoto | Pleno | Indeed | 18/11 (4d) |
+| **48** | [Consultor Funcional SAP PLENO FICO + inglês para conversação (remoto)](https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5MjAwMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) 🆕 | Stefanini Group | Remoto | Pleno | Gupy | 19/11 (3d) |
+| **48** | [CONSULTOR SAP DATASPHERE PLENO (Homine Tech)](https://br.indeed.com/viewjob?jk=f0108bb5f6974960) 🆕 | Jobbol | Remoto | Pleno | Indeed | 20/11 (2d) |
+| **45** | [Analista de DP TOTVS Datasul - BPO](https://br.indeed.com/viewjob?jk=dd951a5ef18147b1) 🆕 | ConTI Consultoria | Remoto | — | Indeed | 16/11 (6d) |
+| **45** | [CONSULTOR SAP FI - REMOTO](https://br.indeed.com/viewjob?jk=c693fe4855eb861b) 🆕 | Verus Brasil | Remoto | — | Indeed | 18/11 (4d) |
+| **45** | [CONSULTOR SAP MM (Adejo)](https://br.indeed.com/viewjob?jk=eea1fcba05232b95) 🆕 | Jobbol | Remoto | — | Indeed | 22/11 (hoje) |
+| **10** | [CONSULTOR(A) SAP FI SÊNIOR (S/4HANA & FIORI NATIVO) - REMOTO](https://br.indeed.com/viewjob?jk=f7ff53e98b16a413) 🆕 | Verus Brasil | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **10** | [488 - Consultor(a) SAP CO SR - Inglês Fluente](https://br.indeed.com/viewjob?jk=ae280fc080c67170) 🆕 | SEIDOR | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **10** | [Consultor SAP FI - AP AR Sênior (70358/3021)](https://br.indeed.com/viewjob?jk=8804b67b92076056) 🆕 | EVT | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **10** | [GERENTE DE PROJETOS SAP S4HANA (Blend IT)](https://br.indeed.com/viewjob?jk=29b4d346a8d9a865) 🆕 | Jobbol | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **10** | [649- Consultor(a) SAP MM SR](https://br.indeed.com/viewjob?jk=16db5024e567380f) 🆕 | SEIDOR | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **10** | [Consultor SAP ABAP Sr - REMOTO](https://br.indeed.com/viewjob?jk=a003be609e971033) 🆕 | Verus Brasil | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **10** | [Consultor SAP Basis Sr](https://br.indeed.com/viewjob?jk=d246e6b5f4b83a9a) 🆕 | Addvisor | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **10** | [Consultor SAP MM Sr](https://br.indeed.com/viewjob?jk=7af1132fe02c9cab) 🆕 | Addvisor | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **0** | [Analista de Soluções Tributárias Sr.](https://br.indeed.com/viewjob?jk=8137011d56c0193a) 🆕 | Libbs Farmacêutica Ltda | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **48** | [Consultor de Seguridad SAP – Compliance & GRC](https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI4ODg1NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=) | Stefanini Latam | Remoto | — | Gupy | 17/11 (5d) |
+| **48** | [Business Analyst – Supply Chain Planning (SAP APO/IBP or Kinaxis Maestro)](https://br.indeed.com/viewjob?jk=5c73680fde7456dc) | Maxxidata | Remoto | — | Indeed | 17/11 (5d) |
+| **45** | [Consultor SAP CS (Customer Service)](https://br.indeed.com/viewjob?jk=59a0e80f3544b843) | Insi | Remoto | — | Indeed | 17/11 (5d) |
+| **45** | [Analista Funcional Pleno](https://br.indeed.com/viewjob?jk=866c4eeaba2873dc) | Vivo (Telefônica Brasil) | Remoto | Pleno | Indeed | 19/11 (3d) |
+
+## DevOps e Automação (29)
+
+### Na região (5)
+
+| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
+|---:|---|---|---|---|---|---|
+| **80** | [Analista de Infraestrutura Cloud Júnior - Sta Catarina / Blumenau - Híbrido](https://br.linkedin.com/jobs/view/analista-de-infraestrutura-cloud-j%C3%BAnior-sta-catarina-blumenau-h%C3%ADbrido-at-bionexo-4492503101) 🆕 | Bionexo | Blumenau (híbrido) | Júnior | LinkedIn | 19/11 (3d) |
+| **57** | [Analista de Infraestrutura - SC](https://br.linkedin.com/jobs/view/analista-de-infraestrutura-sc-at-quick-soft-tecnologia-4491676132) | Quick Soft Tecnologia | Blumenau | — | LinkedIn | 20/11 (2d) |
+| **42** | [SecOps Infrastructure Analyst I (CIGAM) - 11968](https://br.indeed.com/viewjob?jk=63e034c7aed401c9) | CIGAM CORPORATIVO | Blumenau | — | Indeed | 16/11 (6d) |
+| **42** | [SecOps Infrastructure Analyst I (CIGAM) - 11968](https://br.indeed.com/viewjob?jk=c6c980811c4a4521) | Senior Sistemas | Blumenau | — | Indeed | 16/11 (6d) |
+| **34** | [Consultor (a) DevOps Sr - Banco de Talentos](https://br.linkedin.com/jobs/view/consultor-a-devops-sr-banco-de-talentos-at-ey-4417635848) | EY | Blumenau | Sênior | LinkedIn | 16/11 (6d) |
+
+### Remoto (24)
+
+| Score | Vaga | Empresa | Local | Nível | Fonte | Publicada |
+|---:|---|---|---|---|---|---|
+| **58** | [Security Engineer](https://br.indeed.com/viewjob?jk=d842089566babf5f) 🆕 | WRS Health | Remoto | — | Indeed | 18/11 (4d) |
+| **55** | [Application Security Engineer ID71662](https://br.indeed.com/viewjob?jk=fbe2652ac3ccfae8) 🆕 | AgileEngine | Remoto | — | Indeed | 17/11 (5d) |
+| **55** | [[Remoto] DevOps Pleno](https://br.indeed.com/viewjob?jk=f891b91250fb2c81) 🆕 | BBChain | Remoto | Pleno | Indeed | 19/11 (3d) |
+| **55** | [Security Cloud Engineer](https://br.indeed.com/viewjob?jk=3b354ae40b637b99) 🆕 | EPAM Systems | Remoto | — | Indeed | 20/11 (2d) |
+| **49** | [Analista de Infraestrutura Pleno](https://br.indeed.com/viewjob?jk=4c1c30185e44f399) 🆕 | Gera Sales Ecosystem | Remoto | Pleno | Indeed | 18/11 (4d) |
+| **49** | [Operações - SRE Cloud](https://br.indeed.com/viewjob?jk=dfa364354ef58d75) 🆕 | Grupo SysMap | Remoto | — | Indeed | 18/11 (4d) |
+| **46** | [QA Engineer (Manual and UI Automation-Playwright)](https://br.indeed.com/viewjob?jk=a1cc49bebc0e1c7f) 🆕 | COMMIT | Remoto | — | Indeed | 20/11 (2d) |
+| **37** | [Engenheiro(a) de Segurança de Aplicações (AppSec / DevSecOps) / Remoto](https://br.indeed.com/viewjob?jk=4a226e0ecf8a082d) 🆕 | Solutis Tecnologias | Remoto | — | Indeed | 18/11 (4d) |
+| **31** | [Consultor(a) Arquitetura Sistemas - Crédito](https://br.indeed.com/viewjob?jk=9ace7198446159c9) 🆕 | Vivo (Telefônica Brasil) | Remoto | — | Indeed | 19/11 (3d) |
+| **26** | [Senior Azure Platform / DevOps Engineer](https://br.indeed.com/viewjob?jk=fa8d6eea943f09aa) 🆕 | Makai Labs | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **20** | [Senior DevOps Engineer (LATAM)](https://br.indeed.com/viewjob?jk=349132f1deeb277a) 🆕 | LoanBud | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **20** | [Devops Sênior / Hibrido - BH](https://br.indeed.com/viewjob?jk=aa0b8436046a58c1) 🆕 | Novas oportunidades na Onfly! | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **20** | [Senior Security Cloud Engineer](https://br.indeed.com/viewjob?jk=d02412103245e80d) 🆕 | EPAM Systems | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **17** | [SENIOR CLOUD ENGINEER (REMOTE)](https://br.indeed.com/viewjob?jk=eb1dd168cf1650a3) 🆕 | iTRTech Group | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **17** | [[Job-32522] Senior DevOps/Platform Engineer, Brazil](https://br.indeed.com/viewjob?jk=8b171ad0b70d81d3) 🆕 | Ci&T | Remoto | Sênior | Indeed | 20/11 (2d) |
+| **14** | [Engenheiro de Plataforma Sênior - AWS, Kubernetes e DevOps](https://br.indeed.com/viewjob?jk=13a2c34d875d4c18) 🆕 | Insi | Remoto | Sênior | Indeed | 17/11 (5d) |
+| **14** | [Engenheiro DevOps/SRE Sênior (70308)](https://br.indeed.com/viewjob?jk=e1f7da2913799e42) 🆕 | EVT | Remoto | Sênior | Indeed | 18/11 (4d) |
+| **8** | [Engenheiro de Qualidade (QA)- Sênior](https://br.indeed.com/viewjob?jk=1b6fd828932f26bf) 🆕 | FCamara | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **2** | [Analista de Qualidade Funcional/Automação SR (TAX ONE e Mastersaf DW)](https://br.indeed.com/viewjob?jk=af573f65b3c933db) 🆕 | Evertec Brasil | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **0** | [Sr AWS Cloud Integration Engineer - Remote](https://br.indeed.com/viewjob?jk=576d3ada79166eb3) 🆕 | _coderio | Remoto | Sênior | Indeed | 19/11 (3d) |
+| **81** | [Jr DevOps Engineer (100% Remote)](https://www.linkedin.com/jobs/view/jr-devops-engineer-100%25-remote-at-vori-health-4483687417) | Vori Health | Remoto | Júnior | LinkedIn | 19/11 (3d) |
+| **61** | [Site Reliability Engineer ID100076](https://br.indeed.com/viewjob?jk=5b399279e19fb33e) | AgileEngine | Remoto | — | Indeed | 17/11 (5d) |
+| **55** | [DevOps Engineer (Hebrew Speaker)](https://br.indeed.com/viewjob?jk=880a07e771742490) | AllCloud | Remoto | — | Indeed | 16/11 (6d) |
+| **52** | [DevOps Engineer](https://br.indeed.com/viewjob?jk=43786e51f0b851c1) | LIFERAY, INC. | Remoto | — | Indeed | 17/11 (5d) |
 
 ---
 
