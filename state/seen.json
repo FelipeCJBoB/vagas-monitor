@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-22T15:23:22",
+ "last_run": "2026-11-27T16:52:07",
  "jobs": {
   "b7d81ca5e6882f49": {
    "key": "analista de dados junior (sql) - joinville/sc - hibrido|ultra lims",
@@ -699,7 +699,7 @@
    "source": "linkedin",
    "score": 67,
    "first_seen": "2026-09-05",
-   "last_seen": "2026-11-07"
+   "last_seen": "2026-11-27"
   },
   "4f5c6a856256f3cb": {
    "key": "desenvolvedor pleno (full-stack)|quality digital",
@@ -8304,7 +8304,7 @@
    "source": "linkedin",
    "score": 76,
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-27"
   },
   "ae9b56969846ef6a": {
    "key": "[job 31895] ai engineer ( arquitetura app sre )|ci&t",
@@ -22119,7 +22119,7 @@
    "source": "linkedin",
    "score": 37,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-27"
   },
   "675b64aaa05e8d58": {
    "key": "lider de analise de dados - trabalho remoto|bairesdev",
@@ -22533,7 +22533,9 @@
   },
   "31efae88184b27ff": {
    "key": "senior software engineer - remote|first american",
-   "aliases": [],
+   "aliases": [
+    "full stack senior software engineer (remote)|first american"
+   ],
    "ext_keys": [],
    "title": "Senior Software Engineer - Remote",
    "company": "First American",
@@ -22541,7 +22543,7 @@
    "source": "linkedin",
    "score": 27,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-11-12"
+   "last_seen": "2026-11-27"
   },
   "904391ac28a57ea5": {
    "key": "product manager fiscal - reforma tributaria e ia|conta azul",
@@ -36229,7 +36231,7 @@
    "source": "linkedin",
    "score": 65,
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-12"
+   "last_seen": "2026-11-27"
   },
   "710709d73cb96941": {
    "key": "analista de integracao junior|monkey",
@@ -40431,7 +40433,7 @@
    "source": "linkedin",
    "score": 99,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-27"
   },
   "9a78acd617cb3d9f": {
    "key": "engenheiro (a) de ia - pleno|ey",
@@ -41283,7 +41285,7 @@
    "source": "indeed",
    "score": 45,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-27"
   },
   "e355585818a023a4": {
    "key": "consultor sap mm (adejo)|jobbol",
@@ -41777,7 +41779,7 @@
    "source": "indeed",
    "score": 26,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-27"
   },
   "783e067d30098f0d": {
    "key": "lider de entregas tecnicas – plataformas, automacao e inteligencia artificial| remoto|solutis tecnologias",
@@ -42149,7 +42151,7 @@
    "source": "linkedin",
    "score": 97,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-27"
   },
   "054fb89d6edbcd79": {
    "key": "analista de bi|par rh®️",
@@ -42316,6 +42318,2975 @@
    "score": 15,
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-22"
+  },
+  "3b5cafe7f800cb48": {
+   "key": "desenvolvedor(a) full stack (java + react)|auora tecnologia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor(a) Full Stack (Java + React)",
+   "company": "Auora Tecnologia",
+   "url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-full-stack-java-%2B-react-at-auora-tecnologia-4493046929",
+   "source": "linkedin",
+   "score": 93,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f0f2a0780fa18ebc": {
+   "key": "analista de dados junior|confidencial geral",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12938825"
+   ],
+   "title": "Analista de Dados Junior",
+   "company": "Confidencial Geral",
+   "url": "https://vagasconfidenciais2023.gupy.io/job/eyJqb2JJZCI6MTI5Mzg4MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 90,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "0ddf193c2dc452e5": {
+   "key": "fde ai/ solutions architect (ai, python/data)|provectus",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "FDE AI/ Solutions Architect (AI, Python/Data)",
+   "company": "Provectus",
+   "url": "https://br.indeed.com/viewjob?jk=e0c2abc4b9db3151",
+   "source": "indeed",
+   "score": 89,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "88ef34b19c7117e5": {
+   "key": "analista de power bi|sulmedic comercio de medicamentos ltda",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Power BI",
+   "company": "Sulmedic Comercio de Medicamentos Ltda",
+   "url": "https://br.indeed.com/viewjob?jk=adaa86f915a8e38d",
+   "source": "indeed",
+   "score": 88,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "e8d25566b66cbf24": {
+   "key": "data engineer pleno – sustentacao de ambientes de dados|keyrus brazil",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Data Engineer Pleno – Sustentação de Ambientes de Dados",
+   "company": "Keyrus Brazil",
+   "url": "https://br.indeed.com/viewjob?jk=bfe7eec45cf34016",
+   "source": "indeed",
+   "score": 86,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "b9fb73a786209336": {
+   "key": "engenheiro de software - qprof|quick soft tecnologia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro de Software - Qprof",
+   "company": "Quick Soft Tecnologia",
+   "url": "https://br.linkedin.com/jobs/view/engenheiro-de-software-qprof-at-quick-soft-tecnologia-4494946684",
+   "source": "linkedin",
+   "score": 85,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "94570919946817e2": {
+   "key": "software engineer php - junior|celcoin",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Software Engineer PHP - Júnior",
+   "company": "Celcoin",
+   "url": "https://br.indeed.com/viewjob?jk=cecd6b2faf596fe1",
+   "source": "indeed",
+   "score": 85,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "6de8d43f2c30cc3c": {
+   "key": "programador junior - cordeiros - sem experiencia (sensum sistemas)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "PROGRAMADOR JÚNIOR - Cordeiros - Sem experiência (Sensum Sistemas)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=55fc8ea840b4f064",
+   "source": "indeed",
+   "score": 84,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "6b0069398fcb625b": {
+   "key": "cientista de dados|ipiranga",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12930910"
+   ],
+   "title": "Cientista de Dados",
+   "company": "Ipiranga",
+   "url": "https://br.indeed.com/viewjob?jk=ccb64436e3c290be",
+   "source": "indeed",
+   "score": 83,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "55c40e615d530712": {
+   "key": "analista de dados pleno|ntconsult",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Dados Pleno",
+   "company": "NTconsult",
+   "url": "https://br.indeed.com/viewjob?jk=89aa0217a93dd54e",
+   "source": "indeed",
+   "score": 83,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "c587c6e04c75cb94": {
+   "key": "engenheiro de dados pl - rha4725|spread tecnologia",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12949320"
+   ],
+   "title": "ENGENHEIRO DE DADOS PL - RHA4725",
+   "company": "Spread Tecnologia",
+   "url": "https://br.indeed.com/viewjob?jk=e6919c882d6d23a3",
+   "source": "indeed",
+   "score": 83,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "41d636ef4fe4e870": {
+   "key": "estagiario(a) - business intelligence|arbit",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estagiário(a) - Business Intelligence",
+   "company": "ARBIT",
+   "url": "https://br.indeed.com/viewjob?jk=14a9c06db60a724a",
+   "source": "indeed",
+   "score": 82,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "3d5771dfbb957a7c": {
+   "key": "analista people analytics|docol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista People Analytics",
+   "company": "Docol",
+   "url": "https://br.linkedin.com/jobs/view/analista-people-analytics-at-docol-4493047563",
+   "source": "linkedin",
+   "score": 82,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "3f1ec2bf1c74e9f8": {
+   "key": "analista de dados ii- foco em crm|central ailos",
+   "aliases": [
+    "analista de dados ii- foco em crm|cooperativa central ailos"
+   ],
+   "ext_keys": [
+    "ext:gupy:12903403"
+   ],
+   "title": "Analista de Dados II- Foco em CRM",
+   "company": "Central Ailos",
+   "url": "https://br.indeed.com/viewjob?jk=c4ef6fae6ef3df59",
+   "source": "indeed",
+   "score": 82,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "bf8c375dedc48769": {
+   "key": "estagiario(a) - privacidade de dados|ciee - centro de integracao empresa-escola",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12919585"
+   ],
+   "title": "Estagiário(a) - Privacidade de Dados",
+   "company": "CIEE - Centro de Integração Empresa-Escola",
+   "url": "https://ciee.gupy.io/job/eyJqb2JJZCI6MTI5MTk1ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 82,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "a1c54e80275cdc8e": {
+   "key": "analista de implementacao pleno - agentes ia|clinicorp solutions",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12915450"
+   ],
+   "title": "Analista de Implementação Pleno - Agentes IA",
+   "company": "Clinicorp Solutions",
+   "url": "https://br.indeed.com/viewjob?jk=d13c7fee1e3f7b50",
+   "source": "indeed",
+   "score": 81,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "154a402fa920f00a": {
+   "key": "pessoa engenheira de inteligencia artificial (ia) - pleno|bip",
+   "aliases": [
+    "pessoa engenheira de inteligencia artificial (ia) - pleno|bip brasil"
+   ],
+   "ext_keys": [
+    "ext:gupy:12913726"
+   ],
+   "title": "Pessoa Engenheira de Inteligência Artificial (IA) - PLENO",
+   "company": "BIP",
+   "url": "https://br.indeed.com/viewjob?jk=26951cc0869f3eb7",
+   "source": "indeed",
+   "score": 81,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "906988d85732435e": {
+   "key": "analista de automacao | enfase em clp|pollux",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Automação | Ênfase em CLP",
+   "company": "Pollux",
+   "url": "https://br.linkedin.com/jobs/view/analista-de-automa%C3%A7%C3%A3o-%C3%AAnfase-em-clp-at-pollux-automation-4492354912",
+   "source": "linkedin",
+   "score": 80,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "83610351c178b765": {
+   "key": "analista de dados – produtos e estrategia comercial|viacerta financeira",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12941708"
+   ],
+   "title": "Analista de Dados – Produtos e Estratégia Comercial",
+   "company": "Viacerta Financeira",
+   "url": "https://br.indeed.com/viewjob?jk=5ee71cfee6f4d656",
+   "source": "indeed",
+   "score": 80,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "89ba5cf00b6c0d11": {
+   "key": "engenheiro de ia / mlops - (69546)|evt",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro de IA / MLOps - (69546)",
+   "company": "EVT",
+   "url": "https://br.indeed.com/viewjob?jk=07e77da9d905e8a9",
+   "source": "indeed",
+   "score": 79,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "ecdc120c4e92be84": {
+   "key": "desenvolvedor(a) back-end laravel - junior (remoto)|vexpenses",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12949452"
+   ],
+   "title": "Desenvolvedor(a) Back-End Laravel - Júnior (Remoto)",
+   "company": "VExpenses",
+   "url": "https://br.indeed.com/viewjob?jk=4d2270f2f1422493",
+   "source": "indeed",
+   "score": 79,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "ef387dc92d0ddd38": {
+   "key": "software engineer i - genai (clt) | remoto|gran",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12879290"
+   ],
+   "title": "Software Engineer I - GenAI (CLT) | Remoto",
+   "company": "Gran",
+   "url": "https://br.indeed.com/viewjob?jk=890433afdbc309a3",
+   "source": "indeed",
+   "score": 78,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "a2674ae00ffd8198": {
+   "key": "consultor de qualidade e automacao de testes (arquitetura, devops & ia)|vivo (telefonica brasil)",
+   "aliases": [
+    "consultor de qualidade e automacao de testes (arquitetura, devops & ia)|vivo digital"
+   ],
+   "ext_keys": [
+    "ext:gupy:12938875"
+   ],
+   "title": "Consultor de Qualidade e Automação de Testes (Arquitetura, DevOps & IA)",
+   "company": "Vivo (Telefônica Brasil)",
+   "url": "https://br.indeed.com/viewjob?jk=0f92a0ea7773c594",
+   "source": "indeed",
+   "score": 78,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "6217b00fc239f4c1": {
+   "key": "analista web junior | wordpress, seo e cro | (webmaster)|joyn rh",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista Web Júnior | WordPress, SEO e CRO | (Webmaster)",
+   "company": "JOYn RH",
+   "url": "https://br.indeed.com/viewjob?jk=d6ef767bfe98432d",
+   "source": "indeed",
+   "score": 78,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "cb9251201fbcb657": {
+   "key": "data engineer pleno - sp ou rj|cadastra",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12917388"
+   ],
+   "title": "Data Engineer Pleno - SP ou RJ",
+   "company": "CADASTRA",
+   "url": "https://br.indeed.com/viewjob?jk=204363ae96f45cfb",
+   "source": "indeed",
+   "score": 77,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "1f2e3e67a02171f1": {
+   "key": "product advisor (data & analytics)|pantheon inc",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Product advisor (Data & Analytics)",
+   "company": "Pantheon Inc",
+   "url": "https://br.indeed.com/viewjob?jk=3147d1cfc1628168",
+   "source": "indeed",
+   "score": 77,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f88f4e119165c3fc": {
+   "key": "analista de business intelligence (bi)|tetra tech coffey consultoria e servicos ltda.",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Business Intelligence (BI)",
+   "company": "TETRA TECH COFFEY CONSULTORIA E SERVIÇOS LTDA.",
+   "url": "https://br.indeed.com/viewjob?jk=2d3af2f37ee0bb64",
+   "source": "indeed",
+   "score": 77,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "51113878c44a0051": {
+   "key": "data engineer (remote)|first american",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Data Engineer (Remote)",
+   "company": "First American",
+   "url": "https://www.linkedin.com/jobs/view/data-engineer-remote-at-first-american-4495219790",
+   "source": "linkedin",
+   "score": 77,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "3d51080c56e41b38": {
+   "key": "[job - 32794] ai engineer master, brazil|ci&t",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Job - 32794] AI Engineer Master, Brazil",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=f9efa6915d4e5feb",
+   "source": "indeed",
+   "score": 76,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8b3aed1abe757b9c": {
+   "key": "desenvolvedor(a) pleno(a)|neogrid carreiras",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12846752"
+   ],
+   "title": "Desenvolvedor(a) Pleno(a)",
+   "company": "Neogrid Carreiras",
+   "url": "https://br.indeed.com/viewjob?jk=32474f6fa0e2e651",
+   "source": "indeed",
+   "score": 74,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f9f15576ba352f9c": {
+   "key": "desenvolvedor de ia - centro (techperson)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "DESENVOLVEDOR DE IA - Centro (TechPerson)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=f7758b3416293e75",
+   "source": "indeed",
+   "score": 74,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "4dbe9d71c19f9354": {
+   "key": "pessoa desenvolvedora salesforce pleno (afirmativa para mulheres + lgbtqiapn+)|zallpy digital",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Pessoa Desenvolvedora Salesforce Pleno (Afirmativa para mulheres + LGBTQIAPN+)",
+   "company": "Zallpy Digital",
+   "url": "https://br.indeed.com/viewjob?jk=88a1bd6ef6c2ca09",
+   "source": "indeed",
+   "score": 74,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "a1f6b73eccb0cc9a": {
+   "key": "fullstack software engineer - latin america (brazil, colombia or peru)|zallpy digital",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Fullstack Software Engineer - Latin America (Brazil, Colômbia or Peru)",
+   "company": "Zallpy Digital",
+   "url": "https://br.indeed.com/viewjob?jk=155594ab895d3c53",
+   "source": "indeed",
+   "score": 74,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "83e301f4a96eb7c9": {
+   "key": "analista de infraestrutura em ti jr.|selbetti",
+   "aliases": [
+    "analista de infraestrutura em ti jr.|selbetti tecnologia"
+   ],
+   "ext_keys": [],
+   "title": "Analista de Infraestrutura em TI Jr.",
+   "company": "SELBETTI",
+   "url": "https://br.indeed.com/viewjob?jk=085317756cfbc3e6",
+   "source": "indeed",
+   "score": 74,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "5a129a514386d084": {
+   "key": "analista de business intelligence (incasa s/a)|jobbol",
+   "aliases": [
+    "analista de business intelligence|jobbol"
+   ],
+   "ext_keys": [],
+   "title": "ANALISTA DE BUSINESS INTELLIGENCE (Incasa S/A)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=c0c222492cdfa988",
+   "source": "indeed",
+   "score": 73,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "5a386d6985491620": {
+   "key": "administrador de banco de dados ii - foco em oracle, sql server e open source|central ailos",
+   "aliases": [
+    "administrador de banco de dados ii - foco em oracle, sql server e open source|cooperativa central ailos"
+   ],
+   "ext_keys": [
+    "ext:gupy:12874667"
+   ],
+   "title": "Administrador de Banco de Dados II - Foco em Oracle, SQL Server e Open Source",
+   "company": "Central Ailos",
+   "url": "https://br.indeed.com/viewjob?jk=665dc7a58569d17d",
+   "source": "indeed",
+   "score": 73,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "e43df17c1227de9a": {
+   "key": "profissional estagiario em automacao industrial|radix engenharia e software",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Profissional Estagiário em Automação Industrial",
+   "company": "Radix Engenharia e Software",
+   "url": "https://br.indeed.com/viewjob?jk=93223fa4f047197d",
+   "source": "indeed",
+   "score": 73,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "a1edc5071dbb48a8": {
+   "key": "aprendiz de key account - recife (pe)|philip morris international",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Aprendiz de Key Account - Recife (PE)",
+   "company": "Philip Morris International",
+   "url": "https://br.indeed.com/viewjob?jk=94403b57a0530d67",
+   "source": "indeed",
+   "score": 73,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8d4cec18a666c1c2": {
+   "key": "software developer i (mercado) - 12080|senior sistemas",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Software Developer I (Mercado) - 12080",
+   "company": "Senior Sistemas",
+   "url": "https://br.linkedin.com/jobs/view/software-developer-i-mercado-12080-at-senior-sistemas-4493446318",
+   "source": "linkedin",
+   "score": 73,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "5712b047594142d4": {
+   "key": "analista junior - operacoes e negocios (logistica restaurante)|ifood",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista Junior - Operações e Negócios (Logística Restaurante)",
+   "company": "iFood",
+   "url": "https://br.indeed.com/viewjob?jk=c0f5e33067f8adb5",
+   "source": "indeed",
+   "score": 73,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8abcf9184e08a7c1": {
+   "key": "programador - pleno|benner",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Programador - Pleno",
+   "company": "Benner",
+   "url": "https://br.linkedin.com/jobs/view/programador-pleno-at-benner-4495839531",
+   "source": "linkedin",
+   "score": 73,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "380c55e0c15b4c29": {
+   "key": "desenvolvedor full stack (com foco em ia e automacao)|supernova",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor Full Stack (com foco em IA e Automação)",
+   "company": "SuperNova",
+   "url": "https://br.indeed.com/viewjob?jk=362f6577d24c9163",
+   "source": "indeed",
+   "score": 72,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "b87926cb852ed7f4": {
+   "key": "analista de negocios jr | planejamento & operacoes|ifood",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Negócios Jr | Planejamento & Operações",
+   "company": "iFood",
+   "url": "https://br.indeed.com/viewjob?jk=942d2ba5f1e761b7",
+   "source": "indeed",
+   "score": 71,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "d13f47d72ea9f138": {
+   "key": "pessoa desenvolvedora typescript - pleno|fcamara",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12938955"
+   ],
+   "title": "Pessoa Desenvolvedora Typescript - Pleno",
+   "company": "FCamara",
+   "url": "https://br.indeed.com/viewjob?jk=6cd7e71ef61df168",
+   "source": "indeed",
+   "score": 71,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "09ea1ae53a164e02": {
+   "key": "hitss | desenvolvedor fullstack (java + angular)|hitss",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12937455"
+   ],
+   "title": "Hitss | Desenvolvedor Fullstack (JAVA + Angular)",
+   "company": "HITSS",
+   "url": "https://br.indeed.com/viewjob?jk=1c5d6e6a46a46ed0",
+   "source": "indeed",
+   "score": 71,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "e4eccd9c88de74bb": {
+   "key": "desenvolvedor(a) full stack java / angular – pleno|mirante tecnologia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor(a) Full Stack Java / Angular – Pleno",
+   "company": "Mirante Tecnologia",
+   "url": "https://br.indeed.com/viewjob?jk=052b0c60b39e71b6",
+   "source": "indeed",
+   "score": 71,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "83b106b88b4930d2": {
+   "key": "fullstack software engineer (remote)|joblet-ai",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Fullstack Software Engineer (Remote)",
+   "company": "Joblet-AI",
+   "url": "https://www.linkedin.com/jobs/view/fullstack-software-engineer-remote-at-joblet-ai-4495306435",
+   "source": "linkedin",
+   "score": 71,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "d98892e8eea81d41": {
+   "key": "software developer iv - delphi (tms) - 12055|senior sistemas",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Software Developer IV - Delphi (TMS) - 12055",
+   "company": "Senior Sistemas",
+   "url": "https://br.linkedin.com/jobs/view/software-developer-iv-delphi-tms-12055-at-senior-sistemas-4494916267",
+   "source": "linkedin",
+   "score": 70,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "296abc96aba5c5b5": {
+   "key": "396588 - blumenau - programador producao|weg",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12956132"
+   ],
+   "title": "396588 - BLUMENAU - PROGRAMADOR PRODUÇÃO",
+   "company": "WEG",
+   "url": "https://weg.gupy.io/job/eyJqb2JJZCI6MTI5NTYxMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 70,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "5b2245f225132270": {
+   "key": "analista de devops junior (ab gestao virtual)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE DEVOPS JÚNIOR (AB Gestão Virtual)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=9e004938859f1727",
+   "source": "indeed",
+   "score": 69,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "67b1273df3abef57": {
+   "key": "desenvolvedor fico pl|mirante tecnologia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor FICO Pl",
+   "company": "Mirante Tecnologia",
+   "url": "https://br.indeed.com/viewjob?jk=07c8bfbf1edc5bf4",
+   "source": "indeed",
+   "score": 68,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "4465cad4d712aceb": {
+   "key": "engenheiro(a) de dados e integracao|arbit",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro(a) de Dados e Integração",
+   "company": "ARBIT",
+   "url": "https://br.indeed.com/viewjob?jk=2b5c877193800b60",
+   "source": "indeed",
+   "score": 68,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "a8f3ff5219d390e5": {
+   "key": "desenvolvedor fico pleno|zallpy digital",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor FICO Pleno",
+   "company": "Zallpy Digital",
+   "url": "https://br.indeed.com/viewjob?jk=b981cdb9d0e30f99",
+   "source": "indeed",
+   "score": 68,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "464463f98543b269": {
+   "key": "software developer (levels i–iv)|3500 square llc",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Software Developer (Levels I–IV)",
+   "company": "3500 Square LLC",
+   "url": "https://br.indeed.com/viewjob?jk=d6e7cbb99d06bd3b",
+   "source": "indeed",
+   "score": 68,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8cddc1e71f808080": {
+   "key": "desenvolvedor fico pleno|evertec brasil",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor FICO Pleno",
+   "company": "Evertec Brasil",
+   "url": "https://br.indeed.com/viewjob?jk=c0bcd0ed1abaad48",
+   "source": "indeed",
+   "score": 68,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "1270007bf5a1585f": {
+   "key": "analista de implantacao | odisseia ai|odisseia ai",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Implantação | Odisseia AI",
+   "company": "Odisseia AI",
+   "url": "https://br.linkedin.com/jobs/view/analista-de-implanta%C3%A7%C3%A3o-odisseia-ai-at-odisseia-ai-4493852650",
+   "source": "linkedin",
+   "score": 68,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "4db747ee4140df4b": {
+   "key": "software developer iii - java (edocs) - 12074|senior sistemas",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Software Developer III - Java (eDocs) - 12074",
+   "company": "Senior Sistemas",
+   "url": "https://br.linkedin.com/jobs/view/software-developer-iii-java-edocs-12074-at-senior-sistemas-4493836473",
+   "source": "linkedin",
+   "score": 67,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "d3a32536481e7af7": {
+   "key": "desenvolvedor java|senior sistemas",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor Java",
+   "company": "Senior Sistemas",
+   "url": "https://br.linkedin.com/jobs/view/desenvolvedor-java-at-senior-sistemas-4495849392",
+   "source": "linkedin",
+   "score": 67,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8ab79a1473f0d918": {
+   "key": "engenheiro(a) full stack com ia aplicada|arbit",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro(a) Full Stack com IA Aplicada",
+   "company": "ARBIT",
+   "url": "https://br.indeed.com/viewjob?jk=5c8c616b8a322860",
+   "source": "indeed",
+   "score": 66,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "28178f811f9b1533": {
+   "key": "identity & access management analyst - junior (vaga afirmativa para pessoas com deficiencia)|grupo olx",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12545867"
+   ],
+   "title": "Identity & Access Management Analyst - Junior (Vaga Afirmativa para Pessoas com Deficiência)",
+   "company": "GRUPO OLX",
+   "url": "https://br.indeed.com/viewjob?jk=9c3ad74740991f7a",
+   "source": "indeed",
+   "score": 66,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "604f40f452165c41": {
+   "key": "engenheiro de gestao de projetos e desempenho bi (emthos engenharia)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ENGENHEIRO DE GESTÃO DE PROJETOS E DESEMPENHO BI (Emthos Engenharia)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=67b1fb777aa942db",
+   "source": "indeed",
+   "score": 65,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "622bc190487ae86e": {
+   "key": "administrador de banco de dados (oracle) pl|lighthouse solucoes em informatica ltda",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Administrador de Banco de Dados (Oracle) PL",
+   "company": "LIGHTHOUSE SOLUÇÕES EM INFORMÁTICA LTDA",
+   "url": "https://br.indeed.com/viewjob?jk=0bf953716722af6e",
+   "source": "indeed",
+   "score": 65,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "047064ff46009ac3": {
+   "key": "engenheiro(a) de analytics|arbit",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro(a) de Analytics",
+   "company": "ARBIT",
+   "url": "https://br.indeed.com/viewjob?jk=231d5fed1aa67b66",
+   "source": "indeed",
+   "score": 65,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "5b825b6d569c2cbe": {
+   "key": "developer full stack .net - pl.|ben fatto",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Developer Full Stack .Net - Pl.",
+   "company": "Ben Fatto",
+   "url": "https://br.indeed.com/viewjob?jk=1677cd6c2278bd61",
+   "source": "indeed",
+   "score": 65,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "b63550b68edabc8f": {
+   "key": "fullstack engineer - pleno (hub-team)|certta",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Fullstack Engineer - Pleno (hub-team)",
+   "company": "Certta",
+   "url": "https://br.indeed.com/viewjob?jk=5ec1ec96af3d936d",
+   "source": "indeed",
+   "score": 65,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f4e3688a52ea6d19": {
+   "key": "chief python full-stack developer (javascript, reactjs)|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Chief Python Full-Stack Developer (JavaScript, ReactJS)",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=2e72948fe38b5bb1",
+   "source": "indeed",
+   "score": 65,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "849299573ed33c58": {
+   "key": "analista de sales operations|kuper carreira e desenvolvimento ltda",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Sales Operations",
+   "company": "KUPER CARREIRA E DESENVOLVIMENTO LTDA",
+   "url": "https://br.indeed.com/viewjob?jk=e7822bf478625881",
+   "source": "indeed",
+   "score": 64,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "3323302ed9fba2a3": {
+   "key": "ai builders tech training program | formacao em tecnologia e ia|brivia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "AI Builders Tech Training Program | Formação em Tecnologia e IA",
+   "company": "Brivia",
+   "url": "https://br.indeed.com/viewjob?jk=d82482035b3136bd",
+   "source": "indeed",
+   "score": 63,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f5267c044f7d7db0": {
+   "key": "analista de infraestrutura pleno|professional work",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE INFRAESTRUTURA PLENO",
+   "company": "Professional Work",
+   "url": "https://br.indeed.com/viewjob?jk=004e5208c323e6dd",
+   "source": "indeed",
+   "score": 63,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "72e2134e58205fcc": {
+   "key": "front-end / full-stack developer - real-time 3d|formify",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Front-End / Full-Stack Developer - Real-Time 3D",
+   "company": "Formify",
+   "url": "https://br.indeed.com/viewjob?jk=5ffa7f240bb9b275",
+   "source": "indeed",
+   "score": 62,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "7b9c128c684e1628": {
+   "key": "hitss | administrador de banco de dados – teradata vantage|hitss brasil",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12942080"
+   ],
+   "title": "Hitss | Administrador de Banco de Dados – Teradata Vantage",
+   "company": "Hitss Brasil",
+   "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDIwODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 62,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "c8ad60dc9b9902ff": {
+   "key": "chief full stack security engineer|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Chief Full Stack Security Engineer",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=7a16aa4bc8ae12f2",
+   "source": "indeed",
+   "score": 62,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "6752eaea30412937": {
+   "key": "desenvolvedor de sw embarcado|cta smart",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor de SW Embarcado",
+   "company": "CTA Smart",
+   "url": "https://br.indeed.com/viewjob?jk=f9bda00c37ef51cf",
+   "source": "indeed",
+   "score": 62,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "4939db128b707d67": {
+   "key": "analista pleno de prevencao a fraudes (experiencia e retroalimentacao)|ifood",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista Pleno de Prevenção a Fraudes (Experiência e Retroalimentação)",
+   "company": "iFood",
+   "url": "https://br.indeed.com/viewjob?jk=2f7303f5def768c6",
+   "source": "indeed",
+   "score": 62,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "51cea25b29fc6203": {
+   "key": "support engineer (latam)|crewai",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Support Engineer (LATAM)",
+   "company": "crewAI",
+   "url": "https://br.indeed.com/viewjob?jk=00fd2390af6c4c54",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "13ccb9afb16db346": {
+   "key": "genia engineer|4solution group",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "GenIA Engineer",
+   "company": "4Solution Group",
+   "url": "https://br.indeed.com/viewjob?jk=f3c5dbe23279e4c8",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "c29ff39d63157111": {
+   "key": "customer operations analyst|bayer",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Customer Operations Analyst",
+   "company": "Bayer",
+   "url": "https://br.indeed.com/viewjob?jk=62303efa35a9ad04",
+   "source": "indeed",
+   "score": 59,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "143457bab6bcc5c2": {
+   "key": "software engineer iii|creditas",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12941280"
+   ],
+   "title": "SOFTWARE ENGINEER III",
+   "company": "Creditas",
+   "url": "https://br.indeed.com/viewjob?jk=fba6b6dcdd4cb333",
+   "source": "indeed",
+   "score": 59,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "d49f745f80d445ee": {
+   "key": "experienced full stack nuxt, vuejs and nodejs developer|omnicore-it",
+   "aliases": [
+    "experienced full stack nodejs and vuejs developer|omnicore-it",
+    "full stack nodejs and vuejs developer|omnicore-it"
+   ],
+   "ext_keys": [],
+   "title": "Experienced Full stack Nuxt, VueJS and NodeJS developer",
+   "company": "Omnicore-IT",
+   "url": "https://br.indeed.com/viewjob?jk=ef792949000eaf61",
+   "source": "indeed",
+   "score": 59,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "d7790044b79b727a": {
+   "key": "odoo expert developer|omnicore-it",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Odoo expert developer",
+   "company": "Omnicore-IT",
+   "url": "https://br.indeed.com/viewjob?jk=6fe3e38625c93ea1",
+   "source": "indeed",
+   "score": 59,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "55c60a99158de166": {
+   "key": "pessoa desenvolvedora fullstack kotlin/react iii - (gplan)|grupo boticario",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12943995"
+   ],
+   "title": "Pessoa Desenvolvedora Fullstack Kotlin/React III - (GPlan)",
+   "company": "Grupo Boticário",
+   "url": "https://br.indeed.com/viewjob?jk=6e4fee02194b8e8a",
+   "source": "indeed",
+   "score": 59,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "1f322c20a3d19799": {
+   "key": "forward deployed engineer (sao paulo)|crewai",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Forward Deployed Engineer (São Paulo)",
+   "company": "crewAI",
+   "url": "https://br.indeed.com/viewjob?jk=90b17bea5b0762cc",
+   "source": "indeed",
+   "score": 58,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "d6d35f41ec6c2b69": {
+   "key": "software engineer, agents [remote - us]|11x",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Software Engineer, Agents [REMOTE - US]",
+   "company": "11x",
+   "url": "https://www.linkedin.com/jobs/view/software-engineer-agents-remote-us-at-11x-4468376115",
+   "source": "linkedin",
+   "score": 56,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "078f44104a902a1e": {
+   "key": "analista de sales ops latam|buzzmonitor",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12929061"
+   ],
+   "title": "Analista de Sales OPS LATAM",
+   "company": "Buzzmonitor",
+   "url": "https://br.indeed.com/viewjob?jk=fb91540477b3f99c",
+   "source": "indeed",
+   "score": 56,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "27a114da64bbaa53": {
+   "key": "desenvolvedor mainframe cobol (foton informatica)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "DESENVOLVEDOR MAINFRAME COBOL (Fóton Informática)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=cc6aea9da41e40fd",
+   "source": "indeed",
+   "score": 56,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "6577d690d6d096e7": {
+   "key": "analista de sistemas pleno - victor konder (auora tecnologia)|jobbol",
+   "aliases": [
+    "analista de sistemas pleno|jobbol"
+   ],
+   "ext_keys": [],
+   "title": "ANALISTA DE SISTEMAS PLENO - Victor Konder (Auora Tecnologia)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=c06490f7e9c68d90",
+   "source": "indeed",
+   "score": 56,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "7574265011d6b9f0": {
+   "key": "desenvolvimento salesforce pleno (vaga afirmativa para mulheres e pessoas lgbtqiapn+)|ntconsult",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvimento Salesforce Pleno (Vaga afirmativa para mulheres e pessoas LGBTQIAPN+)",
+   "company": "NTconsult",
+   "url": "https://br.indeed.com/viewjob?jk=4dd1cf7eb4b74831",
+   "source": "indeed",
+   "score": 56,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "94f463d423b1eba2": {
+   "key": "analista devops pleno | remoto|sympla",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista DevOps Pleno | Remoto",
+   "company": "Sympla",
+   "url": "https://br.indeed.com/viewjob?jk=6b30738221aa112b",
+   "source": "indeed",
+   "score": 55,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "a17cced87653ccb8": {
+   "key": "database sre|concentrix",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Database SRE",
+   "company": "Concentrix",
+   "url": "https://br.indeed.com/viewjob?jk=d18bcbf10fbd3bfd",
+   "source": "indeed",
+   "score": 55,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "bfd34ce81efa3e2f": {
+   "key": "security engineer|cast ai",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Security Engineer",
+   "company": "CAST AI",
+   "url": "https://br.indeed.com/viewjob?jk=3bd0d7727dcf215c",
+   "source": "indeed",
+   "score": 55,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f485a0c868a04e60": {
+   "key": "analista de devops e infraestrutura|fast2 mine tecnologia e desenvolvimento de sistemas ltda",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de DevOps e Infraestrutura",
+   "company": "FAST2 MINE TECNOLOGIA E DESENVOLVIMENTO DE SISTEMAS LTDA",
+   "url": "https://br.indeed.com/viewjob?jk=65e59209015cd174",
+   "source": "indeed",
+   "score": 55,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "e214807f341a9dfc": {
+   "key": "analista de infraestrutura de ti|grupo cristina",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE INFRAESTRUTURA DE TI",
+   "company": "Grupo Cristina",
+   "url": "https://br.linkedin.com/jobs/view/analista-de-infraestrutura-de-ti-at-grupo-cristina-4493009273",
+   "source": "linkedin",
+   "score": 54,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "9aa10c5015d102ff": {
+   "key": "ingeniero de datos – databricks / pyspark|stefanini latam",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12940579"
+   ],
+   "title": "Ingeniero de Datos – Databricks / PySpark",
+   "company": "Stefanini Latam",
+   "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NDA1NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 53,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "fc2519d30190100c": {
+   "key": "consultor sap fi/co|nyx solucoes",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Consultor SAP FI/CO",
+   "company": "Nyx Solucoes",
+   "url": "https://br.linkedin.com/jobs/view/consultor-sap-fi-co-at-nyx-solucoes-4494651274",
+   "source": "linkedin",
+   "score": 53,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "84ba35f3e19c8644": {
+   "key": "account executive, enterprise (latam)|crewai",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Account Executive, Enterprise (LATAM)",
+   "company": "crewAI",
+   "url": "https://br.indeed.com/viewjob?jk=9d2c48e8594fa34b",
+   "source": "indeed",
+   "score": 52,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "bd9fde8764e70b18": {
+   "key": "analista de infraestrutura cloud pleno|darede",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12931276"
+   ],
+   "title": "Analista De Infraestrutura Cloud Pleno",
+   "company": "DAREDE",
+   "url": "https://br.indeed.com/viewjob?jk=5d99af93779d436c",
+   "source": "indeed",
+   "score": 52,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f73a9b95a1a0da25": {
+   "key": "executivo tecnico de negocios ii (erp) - 11986|senior sistemas",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Executivo Técnico de Negócios II (ERP) - 11986",
+   "company": "Senior Sistemas",
+   "url": "https://br.linkedin.com/jobs/view/executivo-t%C3%A9cnico-de-neg%C3%B3cios-ii-erp-11986-at-senior-sistemas-4493475049",
+   "source": "linkedin",
+   "score": 50,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "782498072db58b2a": {
+   "key": "acelera fde | sua experiencia pode acelerar uma nova carreira!|dataside",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Acelera FDE | Sua experiência pode acelerar uma nova carreira!",
+   "company": "Dataside",
+   "url": "https://br.indeed.com/viewjob?jk=946e2d8bb6708192",
+   "source": "indeed",
+   "score": 50,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "21ad409566821984": {
+   "key": "analista de seguranca da informacao (smart 4 system)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE SEGURANÇA DA INFORMAÇÃO (Smart 4 System)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=d3ea0ab18235deef",
+   "source": "indeed",
+   "score": 49,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "2c7cbc64ead4228f": {
+   "key": "pessoa desenvolvedora back-end senior | foco em ia|vagas simples dental",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12937095"
+   ],
+   "title": "Pessoa Desenvolvedora Back-end Sênior | Foco em IA",
+   "company": "Vagas Simples Dental",
+   "url": "https://br.indeed.com/viewjob?jk=723fea749068e883",
+   "source": "indeed",
+   "score": 49,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "457ce9d3948323d2": {
+   "key": "senior machine learning engineer – verve for advertisers (vfa)|verve",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Machine Learning Engineer – Verve for Advertisers (VFA)",
+   "company": "Verve",
+   "url": "https://br.indeed.com/viewjob?jk=6718519a28363d5a",
+   "source": "indeed",
+   "score": 49,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "40d4b7fcff67b36c": {
+   "key": "analista de negocios senior (projetos ops & bi)|ifood",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Negócios Sênior (Projetos OPS & BI)",
+   "company": "iFood",
+   "url": "https://br.indeed.com/viewjob?jk=fa1d60783cdb45fd",
+   "source": "indeed",
+   "score": 48,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "2104c3bc5bd923ef": {
+   "key": "data science senior (ml & ia generativa)|yandeh",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Data Science Sênior (ML & IA Generativa)",
+   "company": "Yandeh",
+   "url": "https://br.indeed.com/viewjob?jk=6b510e306086854e",
+   "source": "indeed",
+   "score": 48,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8951d84ca9164947": {
+   "key": "engenheiro de dados sr.|4solution group",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro de Dados Sr.",
+   "company": "4Solution Group",
+   "url": "https://br.indeed.com/viewjob?jk=3cca95433b5bd031",
+   "source": "indeed",
+   "score": 48,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "aeb78a625566c949": {
+   "key": "pessoa desenvolvedora de software senior|ntt data",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Pessoa Desenvolvedora de Software Sênior",
+   "company": "NTT DATA",
+   "url": "https://br.indeed.com/viewjob?jk=cc4f9041e897aab1",
+   "source": "indeed",
+   "score": 48,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8ce5b76d722e0351": {
+   "key": "engenheiro de ia | ia generativa & aws – senior|mirante tecnologia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro de IA | IA Generativa & AWS – Sênior",
+   "company": "Mirante Tecnologia",
+   "url": "https://br.indeed.com/viewjob?jk=dd594bcc44bc5d6e",
+   "source": "indeed",
+   "score": 47,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "772f07f833a40fbb": {
+   "key": "senior ai engineer|keyrus brazil",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior AI Engineer",
+   "company": "Keyrus Brazil",
+   "url": "https://br.indeed.com/viewjob?jk=b38ec62bf3f4eed5",
+   "source": "indeed",
+   "score": 47,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "ed981081206969c8": {
+   "key": "senior forward deployed engineer — full stack & ai|oowlish",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Forward Deployed Engineer — Full Stack & AI",
+   "company": "oowlish",
+   "url": "https://br.indeed.com/viewjob?jk=281a0516672337d3",
+   "source": "indeed",
+   "score": 46,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "a9ebd0e7aff2ef66": {
+   "key": "[job-32836] senior ai developer | java & artificial intelligence, brazil|ci&t",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Job-32836] Senior AI Developer | Java & Artificial Intelligence, Brazil",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=910e6abfb914b316",
+   "source": "indeed",
+   "score": 46,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "9de035cd39c00265": {
+   "key": "analista de desenvolvimento pleno|mycon",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12944136"
+   ],
+   "title": "Analista de Desenvolvimento Pleno",
+   "company": "MyCon",
+   "url": "https://br.indeed.com/viewjob?jk=ec855999e0aaad4f",
+   "source": "indeed",
+   "score": 46,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "186d12339b065310": {
+   "key": "analista de bi senior (foco em riscos)|unicred",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12879764"
+   ],
+   "title": "Analista de BI Sênior (Foco em Riscos)",
+   "company": "Unicred",
+   "url": "https://br.indeed.com/viewjob?jk=9df07f5c6cfb1539",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "1ba6501e48ac2003": {
+   "key": "senior forward deployed engineer — data engineering & ai|oowlish",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Forward Deployed Engineer — Data Engineering & AI",
+   "company": "oowlish",
+   "url": "https://br.indeed.com/viewjob?jk=6677c9e3bed061ee",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f8063781998ef92f": {
+   "key": "sap integration consultant|jamy interactive",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "SAP Integration Consultant",
+   "company": "JAMY INTERACTIVE",
+   "url": "https://br.indeed.com/viewjob?jk=cfd65e4c062348ca",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "cfbc6c5904f021c2": {
+   "key": "consultor sap fi (decision)|jobbol",
+   "aliases": [
+    "consultor sap fi|jobbol"
+   ],
+   "ext_keys": [],
+   "title": "CONSULTOR SAP FI (Decision)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=9cd34e6d6ce7c717",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "4e850379bc9b700b": {
+   "key": "consultor sap sd|ecommit",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Consultor SAP SD",
+   "company": "EcommIT",
+   "url": "https://br.indeed.com/viewjob?jk=241157d9c5c774dd",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "eead97e87ee8d362": {
+   "key": "sap srm / mm functional consultant | ams support|addvisor",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "SAP SRM / MM Functional Consultant | AMS Support",
+   "company": "Addvisor",
+   "url": "https://br.indeed.com/viewjob?jk=0e5f500d959e4496",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "c5f41f9456eb0b37": {
+   "key": "analista de sistemas e helpdesk pleno|iugu",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12892043"
+   ],
+   "title": "Analista de Sistemas e HelpDesk Pleno",
+   "company": "iugu",
+   "url": "https://br.indeed.com/viewjob?jk=bf01631abfca798f",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8348773ebb248459": {
+   "key": "senior data analyst - ai & data quality (healthcare data) - remote|ntt data north america",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Data Analyst - AI & Data Quality (Healthcare Data) - Remote",
+   "company": "NTT DATA North America",
+   "url": "https://www.linkedin.com/jobs/view/senior-data-analyst-ai-data-quality-healthcare-data-remote-at-ntt-data-north-america-4494609523",
+   "source": "linkedin",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "dcf5c90b072b64ed": {
+   "key": "especialista em ciencia de dados[prevencao a fraude] (home office)|somos bhs 💚",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12948326"
+   ],
+   "title": "Especialista em Ciência de Dados[Prevenção à Fraude] (Home Office)",
+   "company": "Somos BHS 💚",
+   "url": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTI5NDgzMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "05aeb533a74b5c9b": {
+   "key": "analista de planejamento sap pm (emthos engenharia)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE PLANEJAMENTO SAP PM (Emthos Engenharia)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=ee5ea6c32f70e387",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "16035b287fd7f012": {
+   "key": "consultor sap successfactors|insi",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Consultor SAP SUCCESSFACTORS",
+   "company": "Insi",
+   "url": "https://br.indeed.com/viewjob?jk=a8708501f1a9fd74",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "c86baec989659d85": {
+   "key": "consultor | consultora sap sd|capgemini",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "CONSULTOR | CONSULTORA SAP SD",
+   "company": "Capgemini",
+   "url": "https://br.indeed.com/viewjob?jk=b5f81d5e2bbf2f9a",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "2070c759d3eaa915": {
+   "key": "consultor | consultora sap is - u|capgemini",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "CONSULTOR | CONSULTORA SAP IS - U",
+   "company": "Capgemini",
+   "url": "https://br.indeed.com/viewjob?jk=31e9833e5b5e52c6",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "175b77a1908fd8e5": {
+   "key": "consultor sap idm/grc ac|insi",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Consultor SAP IDM/GRC AC",
+   "company": "Insi",
+   "url": "https://br.indeed.com/viewjob?jk=729bf5a08b4edd29",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "58b2db8a8c130859": {
+   "key": "consultor | consultora sap pp/qm|capgemini",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "CONSULTOR | CONSULTORA SAP PP/QM",
+   "company": "Capgemini",
+   "url": "https://br.indeed.com/viewjob?jk=c531f0018fbb32d8",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "5a9b5f0cbef501c3": {
+   "key": "consultor | consultora sap pm|capgemini",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "CONSULTOR | CONSULTORA SAP PM",
+   "company": "Capgemini",
+   "url": "https://br.indeed.com/viewjob?jk=46092a5fa6c16226",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "979c3b03c25b51bc": {
+   "key": "analista administracao vendas pl|tigre",
+   "aliases": [
+    "analista administracao vendas pl|grupo tigre"
+   ],
+   "ext_keys": [
+    "ext:gupy:12928832"
+   ],
+   "title": "Analista Administração Vendas PL",
+   "company": "Tigre",
+   "url": "https://br.indeed.com/viewjob?jk=85bf221825beec5f",
+   "source": "indeed",
+   "score": 44,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "85510352c26fc71b": {
+   "key": "[suporte] analista de suporte tecnico junior | corporativo (remoto) afirmativa para pessoas com deficiencia|totvs",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Suporte] Analista de Suporte Técnico Júnior | Corporativo (Remoto) afirmativa para pessoas com deficiência",
+   "company": "TOTVS",
+   "url": "https://br.indeed.com/viewjob?jk=71a670e471d28079",
+   "source": "indeed",
+   "score": 44,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "483aba5d730094ff": {
+   "key": "ai engineer | senior (hybrid/sp)|compass uol",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12945127"
+   ],
+   "title": "AI Engineer | Senior (Hybrid/SP)",
+   "company": "Compass Uol",
+   "url": "https://br.indeed.com/viewjob?jk=ba2f0797281bc20b",
+   "source": "indeed",
+   "score": 44,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "321c614ac0caa8a3": {
+   "key": "[tecnologia] desenvolvedor(a) backend senior | atendimento ia|contabilizei",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Tecnologia] Desenvolvedor(a) Backend Sênior | Atendimento IA",
+   "company": "CONTABILIZEI",
+   "url": "https://br.indeed.com/viewjob?jk=641a35528ddc4f75",
+   "source": "indeed",
+   "score": 43,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "55ad130953e8489c": {
+   "key": "consultor especialista em inteligencia artificial (florianopolis, sc)|3neuron",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Consultor Especialista em Inteligência Artificial (Florianópolis, SC)",
+   "company": "3NEURON",
+   "url": "https://br.indeed.com/viewjob?jk=3c3784e43ee4c798",
+   "source": "indeed",
+   "score": 43,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "ceee6524f9139fb8": {
+   "key": "tech lead python | produtos de ia|platform builders",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Tech Lead Python | Produtos de IA",
+   "company": "Platform Builders",
+   "url": "https://br.indeed.com/viewjob?jk=58bd14463877134b",
+   "source": "indeed",
+   "score": 43,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "c5f03a869f2ca8d5": {
+   "key": "[job-32610] senior developer (python/react/ai), brazil|ci&t",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Job-32610] Senior Developer (Python/React/AI), Brazil",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=765b22e25f21be56",
+   "source": "indeed",
+   "score": 43,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "95c78912e768574f": {
+   "key": "engenheiro(a) especialista de inteligencia artificial|ipiranga",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12938371"
+   ],
+   "title": "Engenheiro(a) Especialista de Inteligência Artificial",
+   "company": "Ipiranga",
+   "url": "https://br.indeed.com/viewjob?jk=9b529ef7b189f77d",
+   "source": "indeed",
+   "score": 43,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "200a6abb89117701": {
+   "key": "cientista de dados senior| remote|compass uol",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12924026"
+   ],
+   "title": "Cientista de Dados Sênior| Remote",
+   "company": "Compass Uol",
+   "url": "https://br.indeed.com/viewjob?jk=077e0e553128d0e6",
+   "source": "indeed",
+   "score": 42,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "1b821b7c00d1f578": {
+   "key": "desenvolvedor python senior|starta",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor Python Sênior",
+   "company": "STARTA",
+   "url": "https://br.indeed.com/viewjob?jk=4e30f8c13e4fd591",
+   "source": "indeed",
+   "score": 42,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "1f380cafc0a956bc": {
+   "key": "analista / desenvolvedor de bi pleno/senior (migracao tableau para power bi)|inex",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista / Desenvolvedor de BI Pleno/Sênior (Migração Tableau para Power BI)",
+   "company": "Inex",
+   "url": "https://br.indeed.com/viewjob?jk=32389f853165ab8e",
+   "source": "indeed",
+   "score": 42,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "75f3568c16a4357f": {
+   "key": "desenvolvedor(a) pleno a senior|licitar digital",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor(a) Pleno a Sênior",
+   "company": "Licitar Digital",
+   "url": "https://br.indeed.com/viewjob?jk=3f3c27afc9a95599",
+   "source": "indeed",
+   "score": 42,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "9669a972893912bb": {
+   "key": "3765: engenheiro(a) de dados senior — ingestao e modelagem|mazzatech",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "3765: Engenheiro(a) de Dados Sênior — Ingestão e Modelagem",
+   "company": "Mazzatech",
+   "url": "https://br.indeed.com/viewjob?jk=fddb04d260ed56a9",
+   "source": "indeed",
+   "score": 42,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "0508977a68454dc3": {
+   "key": "[job 32806] senior ai engineer, brazil|ci&t",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Job 32806] Senior AI Engineer, Brazil",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=efbf3ebb72c492d5",
+   "source": "indeed",
+   "score": 41,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "82f94e89224f9ec1": {
+   "key": "cientista de dados especialista|vetta tecnologia",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12924907"
+   ],
+   "title": "Cientista de Dados Especialista",
+   "company": "Vetta Tecnologia",
+   "url": "https://br.indeed.com/viewjob?jk=ad60d8cd5d24b9dd",
+   "source": "indeed",
+   "score": 39,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "16db2bbc44cdbab9": {
+   "key": "analista business intelligence sr, hibrida - sao paulo/sp|cogna",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12796979"
+   ],
+   "title": "ANALISTA BUSINESS INTELLIGENCE SR, HÍBRIDA - SÃO PAULO/SP",
+   "company": "Cogna",
+   "url": "https://br.indeed.com/viewjob?jk=8c4b80d62c068235",
+   "source": "indeed",
+   "score": 39,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f0391969bdf353f4": {
+   "key": "tech lead - data engineer (aws, gcp, azure)|dataside",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Tech Lead - Data Engineer (AWS, GCP, Azure)",
+   "company": "Dataside",
+   "url": "https://br.indeed.com/viewjob?jk=56e409aaaa0f8994",
+   "source": "indeed",
+   "score": 39,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "4ad458306b93108d": {
+   "key": "remote contractor - senior full-stack typescript developer|stack builders",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Remote Contractor - Senior Full-Stack TypeScript Developer",
+   "company": "Stack Builders",
+   "url": "https://br.indeed.com/viewjob?jk=f6add1611d7f832e",
+   "source": "indeed",
+   "score": 39,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "0228f4d511abac0f": {
+   "key": "engenheiro de dados senior|starta",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro de Dados Sênior",
+   "company": "STARTA",
+   "url": "https://br.indeed.com/viewjob?jk=c5ef4e738882eb29",
+   "source": "indeed",
+   "score": 39,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "1eb0fb0d35c82fc9": {
+   "key": "desenvolvedor de software full stack senior|yandeh",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor de Software Full Stack Sênior",
+   "company": "Yandeh",
+   "url": "https://br.indeed.com/viewjob?jk=2e6b03bed6b524df",
+   "source": "indeed",
+   "score": 39,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "6f9f979d69aad657": {
+   "key": "[job-32780 ] senior data visualization specialist (tableau)|ci&t",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Job-32780 ] Senior Data Visualization Specialist (Tableau)",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=a2989bcbcca56579",
+   "source": "indeed",
+   "score": 39,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "39507e7798606bd8": {
+   "key": "desenvolvedor fullstack mid/senior (java/angular/ia), brazil|ci&t",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor Fullstack Mid/Senior (Java/Angular/IA), Brazil",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=8679d4c27d073779",
+   "source": "indeed",
+   "score": 37,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "cb64d43352305c7a": {
+   "key": "chief cost optimization engineer (aws)|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Chief Cost Optimization Engineer (AWS)",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=4d7fd2fa8dbe5b9e",
+   "source": "indeed",
+   "score": 37,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "da8ebb28ba412428": {
+   "key": "senior sql developer|prove partners",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior SQL Developer",
+   "company": "PROVE Partners",
+   "url": "https://br.indeed.com/viewjob?jk=c1efee28ec060c62",
+   "source": "indeed",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "53be63946a16433c": {
+   "key": "[tecnologia] desenvolvedor(a) backend senior | canais conversacionais|contabilizei",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Tecnologia] Desenvolvedor(a) Backend Sênior | Canais Conversacionais",
+   "company": "CONTABILIZEI",
+   "url": "https://br.indeed.com/viewjob?jk=891f38c4fbde9f53",
+   "source": "indeed",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "c3f70d3299cbc5ca": {
+   "key": "analista desenvolvedor senior|funcional health tech",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12928988"
+   ],
+   "title": "ANALISTA DESENVOLVEDOR SENIOR",
+   "company": "Funcional Health Tech",
+   "url": "https://br.indeed.com/viewjob?jk=4808b0c4d7364afc",
+   "source": "indeed",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "65f9c1c269810cc6": {
+   "key": "senior system administrator / developer (sql server, .net, python)|pantheon inc",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior System Administrator / Developer (SQL Server, .NET, Python)",
+   "company": "Pantheon Inc",
+   "url": "https://br.indeed.com/viewjob?jk=1651718df345ef59",
+   "source": "indeed",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "7a04e2db33dfaec7": {
+   "key": "principal specialist data engineer (remote)|rtx",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Principal Specialist Data Engineer (Remote)",
+   "company": "RTX",
+   "url": "https://www.linkedin.com/jobs/view/principal-specialist-data-engineer-remote-at-rtx-4494164824",
+   "source": "linkedin",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "24fafd7497dcf628": {
+   "key": "senior qa automation engineer, data visualization and platform|sift stack, inc.",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior QA Automation Engineer, Data Visualization and Platform",
+   "company": "Sift Stack, Inc.",
+   "url": "https://br.indeed.com/viewjob?jk=f8d2d75fc90cd4f1",
+   "source": "indeed",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "99a64c79f806d63a": {
+   "key": "senior data devops engineer|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Data DevOps Engineer",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=0956cd84ef43061b",
+   "source": "indeed",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "99fd0eb8775c6705": {
+   "key": "lead data devops engineer|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Lead Data DevOps Engineer",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=aaedc61fb50d4e04",
+   "source": "indeed",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "041f3a68d3a71529": {
+   "key": "data engineer aws e databricks | sr (remote)|compass uol",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12952309"
+   ],
+   "title": "Data Engineer AWS e Databricks | SR (Remote)",
+   "company": "Compass Uol",
+   "url": "https://br.indeed.com/viewjob?jk=c0fcd4af493c3cf6",
+   "source": "indeed",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "ed90840a2b378e53": {
+   "key": "coordenador(a) de gente e gestao (estruturacao, generalista & ia)|sales rocket brasil",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "COORDENADOR(A) DE GENTE E GESTÃO (ESTRUTURAÇÃO, GENERALISTA & IA)",
+   "company": "Sales Rocket Brasil",
+   "url": "https://br.indeed.com/viewjob?jk=fcd5d556a9eea359",
+   "source": "indeed",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "94eee44a73042679": {
+   "key": "senior devops/sre engineer with kubernetes, terraform, aws and python|codilime",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior DevOps/SRE Engineer with Kubernetes, Terraform, AWS and python",
+   "company": "Codilime",
+   "url": "https://br.indeed.com/viewjob?jk=8a7ee9e9e6923078",
+   "source": "indeed",
+   "score": 36,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "5131be313bb7c1a5": {
+   "key": "03080/2026 - especialista de ensino iv - horista - docencia em estrutura de dados java|fiesc - federacao das industrias do estado de santa catarina",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "03080/2026 - Especialista de Ensino IV - Horista - Docência em Estrutura de dados Java",
+   "company": "FIESC - Federação das Indústrias do Estado de Santa Catarina",
+   "url": "https://br.linkedin.com/jobs/view/03080-2026-especialista-de-ensino-iv-horista-doc%C3%AAncia-em-estrutura-de-dados-java-at-fiesc-federa%C3%A7%C3%A3o-das-ind%C3%BAstrias-de-santa-catarina-4493950138",
+   "source": "linkedin",
+   "score": 35,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "cfc97e575fda6d28": {
+   "key": "senior ai agent engineer – banking (ai native)|talan",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior AI Agent Engineer – Banking (AI Native)",
+   "company": "Talan",
+   "url": "https://br.indeed.com/viewjob?jk=f97650fbb9dcaff6",
+   "source": "indeed",
+   "score": 35,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "e7886f44a0324638": {
+   "key": "analista de testes|bem promotora",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Testes",
+   "company": "bem promotora",
+   "url": "https://br.indeed.com/viewjob?jk=b1d75b880aa9e8e5",
+   "source": "indeed",
+   "score": 34,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "d02f809bd516ae0c": {
+   "key": "desenvolvedor python senior ia generativa (tiviati)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "DESENVOLVEDOR PYTHON SÊNIOR IA GENERATIVA (Tiviati)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=e35c00e16ea86404",
+   "source": "indeed",
+   "score": 34,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "72488ed15983d52e": {
+   "key": "full stack engineer java/react - pleno/senior|insi",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Full Stack Engineer Java/React - Pleno/Senior",
+   "company": "Insi",
+   "url": "https://br.indeed.com/viewjob?jk=2f61c1eb15e13854",
+   "source": "indeed",
+   "score": 33,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "698f29cf6a210b0d": {
+   "key": "desenvolvedor de software devops - senior|montreal | tecnologia e inovacao",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12937533"
+   ],
+   "title": "Desenvolvedor de Software DevOps - Sênior",
+   "company": "Montreal | Tecnologia e Inovação",
+   "url": "https://br.indeed.com/viewjob?jk=e9bcb94979249a8b",
+   "source": "indeed",
+   "score": 33,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "873eb5743dc7d1c6": {
+   "key": "senior .net fullstack engineer with vue.js|n-ix",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior .NET Fullstack Engineer with Vue.js",
+   "company": "N-iX",
+   "url": "https://br.indeed.com/viewjob?jk=1eb24a298d1548c8",
+   "source": "indeed",
+   "score": 33,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "2a64b0990b259903": {
+   "key": "staff engineer - plataforma de dados|akad seguros",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Staff Engineer - Plataforma de Dados",
+   "company": "Akad Seguros",
+   "url": "https://br.indeed.com/viewjob?jk=ecdeeaf1c7cbe2e2",
+   "source": "indeed",
+   "score": 33,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "0a1c2bc34305edd9": {
+   "key": "[job - 32611] senior full stack developer (python + react), brazil|ci&t",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Job - 32611] Senior Full Stack Developer (Python + React), Brazil",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=de4733c4d0053b6b",
+   "source": "indeed",
+   "score": 33,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "77696d2e85c69640": {
+   "key": "analista de governanca de dados sr – qualidade de dados|unicred",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12946123"
+   ],
+   "title": "Analista de Governança de Dados SR – Qualidade de Dados",
+   "company": "Unicred",
+   "url": "https://unicredbr.gupy.io/job/eyJqb2JJZCI6MTI5NDYxMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 33,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "c61fd32f4c1f476b": {
+   "key": "dba especialista|evertec brasil",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "DBA Especialista",
+   "company": "Evertec Brasil",
+   "url": "https://br.indeed.com/viewjob?jk=ff0ee798d0a8709f",
+   "source": "indeed",
+   "score": 33,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "6fee55923f5cb06c": {
+   "key": "especialista em arquitetura de solucoes ti|mooven",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Especialista em Arquitetura de Soluções TI",
+   "company": "Mooven",
+   "url": "https://br.indeed.com/viewjob?jk=820335c991f6ec0c",
+   "source": "indeed",
+   "score": 32,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "841521df85ad3fbb": {
+   "key": "senior cloud engineer|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Cloud Engineer",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=a12cca63c9ddf515",
+   "source": "indeed",
+   "score": 32,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "22a4ebcd0afe426c": {
+   "key": "senior sre / ai ops engineer|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior SRE / AI Ops Engineer",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=f9af5fcfe0af7bbf",
+   "source": "indeed",
+   "score": 31,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "88363d2bac229c06": {
+   "key": "lead sre / ai ops engineer|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Lead SRE / AI Ops Engineer",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=e14ceb1a1dca5ded",
+   "source": "indeed",
+   "score": 31,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "0f4547aa5a780d2a": {
+   "key": "dba i senior i remoto|csp tech",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "DBA I Sênior I Remoto",
+   "company": "CSP TECH",
+   "url": "https://br.indeed.com/viewjob?jk=abb6895bba8ae850",
+   "source": "indeed",
+   "score": 30,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "b79b6127fdc1df25": {
+   "key": "sr desenvolvimento full stack (java e react)|ilia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "SR Desenvolvimento Full Stack (Java e React)",
+   "company": "ília",
+   "url": "https://br.indeed.com/viewjob?jk=2805f0db42c31d56",
+   "source": "indeed",
+   "score": 30,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8eba9a353fde3138": {
+   "key": "senior python full-stack developer (javascript, reactjs)|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Python Full-Stack Developer (JavaScript, ReactJS)",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=e395f88aa8acfe95",
+   "source": "indeed",
+   "score": 30,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "200752d0b2e12a87": {
+   "key": "lead python full-stack developer (javascript, reactjs)|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Lead Python Full-Stack Developer (JavaScript, ReactJS)",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=cb2e373ec245a5a0",
+   "source": "indeed",
+   "score": 30,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "e1258fd5bad19a4a": {
+   "key": "desenvolvedor full-stack senior | tech lead - pj|asc solutions",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor Full-Stack Sênior | Tech Lead - PJ",
+   "company": "ASC SOLUTIONS",
+   "url": "https://br.indeed.com/viewjob?jk=f99a434332d14eed",
+   "source": "indeed",
+   "score": 30,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "32013da6dc1ee860": {
+   "key": "senior full stack engineer latam - backend focused|wizdaa",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Full Stack Engineer Latam - Backend Focused",
+   "company": "Wizdaa",
+   "url": "https://br.indeed.com/viewjob?jk=d18cc729c1800682",
+   "source": "indeed",
+   "score": 27,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "b26bae2e623b746f": {
+   "key": "desenvolvedor de software senior python aws (net2source)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "DESENVOLVEDOR DE SOFTWARE SÊNIOR PYTHON AWS (Net2Source)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=a3e9df360a60684e",
+   "source": "indeed",
+   "score": 27,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "da49f9292abf61ad": {
+   "key": "sr project manager - data|_coderio",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Sr Project Manager - Data",
+   "company": "_coderio",
+   "url": "https://br.indeed.com/viewjob?jk=7b5ae6f35802cf4a",
+   "source": "indeed",
+   "score": 27,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "856b1cd6f1daf2cd": {
+   "key": "senior full stack security engineer|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Full Stack Security Engineer",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=0c9406bdd8b8e1ff",
+   "source": "indeed",
+   "score": 27,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "5e9a1ebac9260af3": {
+   "key": "lead full stack security engineer|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Lead Full Stack Security Engineer",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=fd8e2e607ba3dcf3",
+   "source": "indeed",
+   "score": 27,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "13b1149ec25e9a76": {
+   "key": "analista de automacao de testes, senior|prime control",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE AUTOMAÇÃO DE TESTES, SÊNIOR",
+   "company": "prime control",
+   "url": "https://br.indeed.com/viewjob?jk=de512a005bd1d1a6",
+   "source": "indeed",
+   "score": 26,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "97ed0acb7314fc0d": {
+   "key": "especialista em ia para marketing (criacao + automacao)|uds tecnologia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Especialista em IA para Marketing (Criação + Automação)",
+   "company": "UDS Tecnologia",
+   "url": "https://br.indeed.com/viewjob?jk=b7ee9bf2d028c0e2",
+   "source": "indeed",
+   "score": 25,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "81f59274554f6ce7": {
+   "key": "senior c# / .net developer – applications & integrations|ntconsult",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior C# / .NET Developer – Applications & Integrations",
+   "company": "NTconsult",
+   "url": "https://br.indeed.com/viewjob?jk=88471d157259638a",
+   "source": "indeed",
+   "score": 24,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "10def2ae3c100ac9": {
+   "key": "[tecnologia] especialista de tecnologia (full stack - billing)|contabilizei",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Tecnologia] Especialista de Tecnologia (Full Stack - Billing)",
+   "company": "CONTABILIZEI",
+   "url": "https://br.indeed.com/viewjob?jk=ca27abbf42373896",
+   "source": "indeed",
+   "score": 24,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "2b7f2205345d1650": {
+   "key": "especialista de arquitetura i|betha sistemas",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ESPECIALISTA DE ARQUITETURA I",
+   "company": "Betha Sistemas",
+   "url": "https://br.indeed.com/viewjob?jk=a30c19437d2bc4ae",
+   "source": "indeed",
+   "score": 24,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "039ca06f9e91ac6f": {
+   "key": "business systems analyst (bsa) senior|indt innovation & tech services",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Business Systems Analyst (BSA) Sênior",
+   "company": "INDT INNOVATION & TECH SERVICES",
+   "url": "https://br.indeed.com/viewjob?jk=37684e18ab3f9fb7",
+   "source": "indeed",
+   "score": 23,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "290889f1ad49eca4": {
+   "key": "sr devops engineer|zallpy digital",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "SR DevOps Engineer",
+   "company": "Zallpy Digital",
+   "url": "https://br.indeed.com/viewjob?jk=cf1b50b65f8cad6f",
+   "source": "indeed",
+   "score": 23,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "50cfda33497de5a7": {
+   "key": "analista de requisitos senior|vertigo tecnologia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Requisitos Sênior",
+   "company": "Vertigo Tecnologia",
+   "url": "https://br.indeed.com/viewjob?jk=cd1132a863bc793c",
+   "source": "indeed",
+   "score": 21,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f90a02a03d719751": {
+   "key": "analista de planejamento de demanda senior [sao paulo/sp]|l'occitane",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12944155"
+   ],
+   "title": "Analista de Planejamento de Demanda Sênior [São Paulo/SP]",
+   "company": "L'Occitane",
+   "url": "https://br.indeed.com/viewjob?jk=1a28f2cc327db1d2",
+   "source": "indeed",
+   "score": 21,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "db77b89d6be4f3a8": {
+   "key": "software development engineer in test (sdet) lead|uber",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Software Development Engineer in Test (SDET) Lead",
+   "company": "Uber",
+   "url": "https://br.indeed.com/viewjob?jk=d5a19e90f1017d17",
+   "source": "indeed",
+   "score": 21,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "abfc8d0424e58331": {
+   "key": "senior devops engineer (100% remote, worldwide)|tether operations limited",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Devops Engineer (100% Remote, Worldwide)",
+   "company": "Tether Operations Limited",
+   "url": "https://br.indeed.com/viewjob?jk=5e76b8c3f9d59fb4",
+   "source": "indeed",
+   "score": 20,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "a5c9d821037c5cde": {
+   "key": "devops cloud engineer | mid-level/senior (remote)|compass uol",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12949485"
+   ],
+   "title": "DevOps Cloud Engineer | Mid-Level/Senior (Remote)",
+   "company": "Compass Uol",
+   "url": "https://br.indeed.com/viewjob?jk=5ad9a30fb1118a72",
+   "source": "indeed",
+   "score": 20,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "df7bb5fa4a87fb16": {
+   "key": "[job- 32816] sr/master aws devops engineer, brazil|ci&t",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Job- 32816] Sr/Master AWS DevOps Engineer, Brazil",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=835893798c8add45",
+   "source": "indeed",
+   "score": 20,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "5b556fd495891c5b": {
+   "key": "sre/especialista de confiabilidade senior [remoto]|ambev tech",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "SRE/Especialista de Confiabilidade Senior [REMOTO]",
+   "company": "Ambev Tech",
+   "url": "https://br.linkedin.com/jobs/view/sre-especialista-de-confiabilidade-senior-remoto-at-ambev-tech-4494019328",
+   "source": "linkedin",
+   "score": 19,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "e2ad02cb44388b93": {
+   "key": "lead de seguranca da informacao | alphaville - sp|platform builders",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Lead de Segurança da Informação | Alphaville - SP",
+   "company": "Platform Builders",
+   "url": "https://br.indeed.com/viewjob?jk=508a4b775c63a3ac",
+   "source": "indeed",
+   "score": 17,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "61f3ef9ef81b1a14": {
+   "key": "[job-32792] senior azure cloud engineer, brazil|ci&t",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Job-32792] Senior Azure Cloud Engineer, Brazil",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=130bc244da784d14",
+   "source": "indeed",
+   "score": 17,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f98864cd01b23bfc": {
+   "key": "[job - 32810] senior devops, brazil|ci&t",
+   "aliases": [
+    "[job-32715] senior devops (aws), brazil|ci&t"
+   ],
+   "ext_keys": [],
+   "title": "[Job - 32810] Senior DevOps, Brazil",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=3f811782ffec7697",
+   "source": "indeed",
+   "score": 17,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "fa32356d7c50d63c": {
+   "key": "executivo(a) de novos negocios — erp sankhya - especialista rh|artha gestao de negocios",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:1000020206"
+   ],
+   "title": "Executivo(a) de Novos Negócios — ERP Sankhya - Especialista RH",
+   "company": "Artha Gestao de Negocios",
+   "url": "https://vaga-ja.com/vagas/artha-gestao-de-negocios/executivoa-de-novos-negocios-erp-sankhya-especialista-rh",
+   "source": "gupy",
+   "score": 15,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "07e3f19c7ef45d71": {
+   "key": "technical account manager|yuno",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Technical Account Manager",
+   "company": "Yuno",
+   "url": "https://br.indeed.com/viewjob?jk=c15d0611d108755c",
+   "source": "indeed",
+   "score": 15,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "049a771d21e6536b": {
+   "key": "[tech] analista de desenvolvimento senior - progress openedge | datasul (remoto)|totvs",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Tech] Analista de Desenvolvimento Sênior - Progress OpenEdge | Datasul (Remoto)",
+   "company": "TOTVS",
+   "url": "https://br.indeed.com/viewjob?jk=a74cf01e0b8520e3",
+   "source": "indeed",
+   "score": 13,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "24d438759f29ae43": {
+   "key": "consultor(a) sap co senior|vetta tecnologia",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12924933"
+   ],
+   "title": "Consultor(a) SAP CO Sênior",
+   "company": "Vetta Tecnologia",
+   "url": "https://vetta.gupy.io/job/eyJqb2JJZCI6MTI5MjQ5MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "5b422036c8668f94": {
+   "key": "consultor sap sd senior (remoto)|stefanini group",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12849330"
+   ],
+   "title": "CONSULTOR SAP SD Senior (remoto)",
+   "company": "Stefanini Group",
+   "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4NDkzMzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8fb81093bc69338d": {
+   "key": "product analyst | senior (remote)|compass uol",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12930326"
+   ],
+   "title": "Product Analyst | Senior (Remote)",
+   "company": "Compass Uol",
+   "url": "https://br.indeed.com/viewjob?jk=bb34091e455494a2",
+   "source": "indeed",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "11bcbc37b6ecbca8": {
+   "key": "consultor sap fi – tax senior - diversos beneficios - (decision)|caderno nacional",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Consultor SAP FI – TAX Senior - Diversos benefícios - (DECISION)",
+   "company": "Caderno Nacional",
+   "url": "https://br.indeed.com/viewjob?jk=0df7a6dac3487a00",
+   "source": "indeed",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "3fe072df78b9bc22": {
+   "key": "653 - consultor(a) sap ewm sr|seidor",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "653 - Consultor(a) SAP EWM SR",
+   "company": "SEIDOR",
+   "url": "https://br.indeed.com/viewjob?jk=190b8465ec0816eb",
+   "source": "indeed",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "71256605cd26056d": {
+   "key": "consultor sap mm senior|verus brasil",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Consultor SAP MM Sênior",
+   "company": "Verus Brasil",
+   "url": "https://br.indeed.com/viewjob?jk=b9b4901376974249",
+   "source": "indeed",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f5ac5bb705e6e444": {
+   "key": "658- consultor (a) sap mm sr- s/4hana cloud public edition|seidor",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "658- Consultor (a) SAP MM SR- S/4HANA Cloud Public Edition",
+   "company": "SEIDOR",
+   "url": "https://br.indeed.com/viewjob?jk=b91e2991128b54fb",
+   "source": "indeed",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "f813f512c0a0eefe": {
+   "key": "657- consultor (a) sap fi sr- s/4hana cloud public edition|seidor",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "657- Consultor (a) SAP FI SR- S/4HANA Cloud Public Edition",
+   "company": "SEIDOR",
+   "url": "https://br.indeed.com/viewjob?jk=78f1da8b924a8001",
+   "source": "indeed",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "dcdd2852a19fcc86": {
+   "key": "659- consultor (a) sap sd sr - s/4hana cloud public edition|seidor",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "659- Consultor (a) SAP SD SR - S/4HANA Cloud Public Edition",
+   "company": "SEIDOR",
+   "url": "https://br.indeed.com/viewjob?jk=7b987fb6c1aebb7a",
+   "source": "indeed",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "a5925f55a9d85023": {
+   "key": "pessoa coordenadora erp sap e solucoes fiscais|yduqs - vagas tech",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12935284"
+   ],
+   "title": "PESSOA COORDENADORA ERP SAP E SOLUÇÕES FISCAIS",
+   "company": "YDUQS - Vagas Tech",
+   "url": "https://yduqstech.gupy.io/job/eyJqb2JJZCI6MTI5MzUyODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "4c5c88393d6cb9ea": {
+   "key": "consultor funcional sap mm senior -remoto|stefanini group",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12949400"
+   ],
+   "title": "CONSULTOR FUNCIONAL SAP MM SENIOR -REMOTO",
+   "company": "Stefanini Group",
+   "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NDk0MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "381d2f05713c94ae": {
+   "key": "consultor sap mm senior – reforma tributaria (taxbrj)|friend consulting",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12954392"
+   ],
+   "title": "Consultor SAP MM Sênior – Reforma Tributária (TAXBRJ)",
+   "company": "Friend Consulting",
+   "url": "https://friend.gupy.io/job/eyJqb2JJZCI6MTI5NTQzOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "9e0ae90f44f3f8ca": {
+   "key": "consultor sap mm senior – especialista em reforma tributaria|addvisor",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Consultor SAP MM Sênior – Especialista em Reforma Tributária",
+   "company": "Addvisor",
+   "url": "https://br.indeed.com/viewjob?jk=25f15691cb18be5a",
+   "source": "indeed",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "86295b3e2aa6c972": {
+   "key": "consultor funcional sap sd senior|addvisor",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Consultor Funcional SAP SD Senior",
+   "company": "Addvisor",
+   "url": "https://br.indeed.com/viewjob?jk=9def5ce5f5422a14",
+   "source": "indeed",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "dba1307b34b11967": {
+   "key": "sap successfactors employee central payroll (ecp) senior consultant|am53 tech recruitment",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant",
+   "company": "AM53 Tech Recruitment",
+   "url": "https://br.indeed.com/viewjob?jk=f682ca311ff559b9",
+   "source": "indeed",
+   "score": 10,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "1627f6a563e590b2": {
+   "key": "pessoa analista funcional senior|amcom",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Pessoa Analista Funcional Sênior",
+   "company": "AMcom",
+   "url": "https://br.indeed.com/viewjob?jk=bbf8fef8ac2a9b73",
+   "source": "indeed",
+   "score": 7,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "1452bfcf787def64": {
+   "key": "staff corporate network engineer | corpit|wellhub",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Staff Corporate Network Engineer | CorpIT",
+   "company": "Wellhub",
+   "url": "https://br.indeed.com/viewjob?jk=1e9eaaff71bb0adc",
+   "source": "indeed",
+   "score": 2,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "4ced280e11f1aabe": {
+   "key": "senior cost optimization engineer (aws)|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Senior Cost Optimization Engineer (AWS)",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=063b8c63010c7627",
+   "source": "indeed",
+   "score": 2,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "2541ecf6de14388a": {
+   "key": "lead cost optimization engineer (aws)|epam systems",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Lead Cost Optimization Engineer (AWS)",
+   "company": "EPAM Systems",
+   "url": "https://br.indeed.com/viewjob?jk=9080584c5df99adb",
+   "source": "indeed",
+   "score": 2,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "b035811858c9c7f8": {
+   "key": "product owner senior iii- tribo crm e cadastro|central ailos",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12928834"
+   ],
+   "title": "Product Owner Sênior III- Tribo CRM e Cadastro",
+   "company": "Central Ailos",
+   "url": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTI5Mjg4MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 0,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "460969c7752c8ae4": {
+   "key": "analista engenharia software sr (100% remoto)|vivo (telefonica brasil)",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12953357"
+   ],
+   "title": "Analista Engenharia Software Sr (100% Remoto)",
+   "company": "Vivo (Telefônica Brasil)",
+   "url": "https://br.indeed.com/viewjob?jk=9b82e263e2be088b",
+   "source": "indeed",
+   "score": 0,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "7c5f321ba3365687": {
+   "key": "[job 32790] senior engineering manager, cloud & idp|ci&t",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "[Job 32790] Senior Engineering Manager, Cloud & IDP",
+   "company": "Ci&T",
+   "url": "https://br.indeed.com/viewjob?jk=021bed109ca47053",
+   "source": "indeed",
+   "score": 0,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "932249888159c0e0": {
+   "key": "desenvolvedor(a) full stack junior/pleno|culture designer",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Desenvolvedor(a) Full Stack Júnior/Pleno",
+   "company": "Culture Designer",
+   "url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-full-stack-j%C3%BAnior-pleno-at-culture-designer-4495509844",
+   "source": "linkedin",
+   "score": 87,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "459d2398fa922992": {
+   "key": "engenheiro de software - qgestora - sc|quick soft tecnologia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro de Software - Qgestora - SC",
+   "company": "Quick Soft Tecnologia",
+   "url": "https://br.linkedin.com/jobs/view/engenheiro-de-software-qgestora-sc-at-quick-soft-tecnologia-4493475436",
+   "source": "linkedin",
+   "score": 85,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "2ec733debfa9cd6c": {
+   "key": "analista de desenvolvimento de software pleno (go/python)|experian",
+   "aliases": [
+    "analista de desenvolvimento de software pleno (go/python)|serasa experian"
+   ],
+   "ext_keys": [],
+   "title": "Analista de Desenvolvimento de Software Pleno (Go/Python)",
+   "company": "Experian",
+   "url": "https://br.indeed.com/viewjob?jk=db7f1fca193539af",
+   "source": "indeed",
+   "score": 79,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "023d3c099ed20a15": {
+   "key": "analista de ti - desenvolvedor full-stack|d1 fitness",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de TI - Desenvolvedor Full-Stack",
+   "company": "D1 Fitness",
+   "url": "https://br.indeed.com/viewjob?jk=bc3e8c8125adefa0",
+   "source": "indeed",
+   "score": 73,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "aaef873ed3b7ac23": {
+   "key": "analista de seguranca da informacao pl|nauterra brasil",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Segurança da informação PL",
+   "company": "Nauterra Brasil",
+   "url": "https://br.linkedin.com/jobs/view/analista-de-seguran%C3%A7a-da-informa%C3%A7%C3%A3o-pl-at-nauterra-brasil-4492633681",
+   "source": "linkedin",
+   "score": 57,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "b15dd13d8c311cb4": {
+   "key": "analista de infraestrutura - sc|quick soft tecnologia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Infraestrutura - SC",
+   "company": "Quick Soft Tecnologia",
+   "url": "https://br.linkedin.com/jobs/view/analista-de-infraestrutura-sc-at-quick-soft-tecnologia-4493481210",
+   "source": "linkedin",
+   "score": 57,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "320ea5cb1f12c53c": {
+   "key": "consultor sap fi|capitani group",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Consultor SAP FI",
+   "company": "Capitani Group",
+   "url": "https://br.linkedin.com/jobs/view/consultor-sap-fi-at-capitani-group-4493647709",
+   "source": "linkedin",
+   "score": 53,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "8f74c7ef03d8fbda": {
+   "key": "consultor sap mm (adejo)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "CONSULTOR SAP MM (Adejo)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=fad16b55c400f7fc",
+   "source": "indeed",
+   "score": 45,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "ed40fd18fa93d259": {
+   "key": "dba oracle senior - sc|quick soft tecnologia",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "DBA Oracle Sênior - SC",
+   "company": "Quick Soft Tecnologia",
+   "url": "https://br.linkedin.com/jobs/view/dba-oracle-s%C3%AAnior-sc-at-quick-soft-tecnologia-4493488033",
+   "source": "linkedin",
+   "score": 41,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
+  },
+  "7e5a2112e8309bf2": {
+   "key": "engenheiro(a) de ia/agentes sr|arbit",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro(a) de IA/Agentes Sr",
+   "company": "ARBIT",
+   "url": "https://br.indeed.com/viewjob?jk=cfafd874f8efc1f7",
+   "source": "indeed",
+   "score": 34,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27"
   }
  }
 }
